@@ -2,6 +2,19 @@
   "$schema": "schema/decision-models.v1.json",
   "decision_models": [
     {
+      "protocol": "google",
+      "prefixes": [
+        "gemini-decision-1"
+      ],
+      "pricing": {
+        "input": 0.1,
+        "output": 0.0,
+        "cache_write": 0.0,
+        "cache_read": 0.0
+      },
+      "source": "https://aistudio.google.com/docs/pricing#gemini-decision"
+    },
+    {
       "protocol": "openai",
       "prefixes": [
         "gpt-6-luna"

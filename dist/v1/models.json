@@ -1,8 +1,8 @@
 {
   "$schema": "schema.json",
   "format": 1,
-  "updated_at": "2026-11-10T11:10:57.347442588Z",
-  "content_sha256": "3d03ccefe86040501c96d05e1b7e41da5f213c3e41be8d08f1d322c61c9685a6",
+  "updated_at": "2026-11-17T22:10:09.728166968Z",
+  "content_sha256": "c8a631be9c076d494eebc0d5842e6522776e36ae0e268f7ef56fc2f24d9d71e7",
   "providers": [
     {
       "slug": "anthropic",
@@ -542,7 +542,8 @@
           "label": "gpt-6",
           "members": [
             "gpt-6-",
-            "gpt-6.1-"
+            "gpt-6.1-",
+            "gpt-6.2-"
           ]
         },
         {
@@ -555,10 +556,62 @@
       "models": [
         {
           "prefixes": [
-            "gpt-6-astra"
+            "gpt-6.2-astra"
           ],
           "small": false,
           "default": true,
+          "vision": true,
+          "family": "gpt",
+          "pricing": {
+            "input": 8.0,
+            "output": 40.0,
+            "cache_write": 10.0,
+            "cache_read": 0.4,
+            "fast": {
+              "input": 16.0,
+              "output": 80.0,
+              "cache_write": 20.0,
+              "cache_read": 0.8
+            },
+            "tiers": [
+              {
+                "above": 272000,
+                "input": 16.0,
+                "output": 60.0,
+                "cache_write": 20.0,
+                "cache_read": 0.8,
+                "fast": {
+                  "input": 32.0,
+                  "output": 120.0,
+                  "cache_write": 40.0,
+                  "cache_read": 1.6
+                }
+              }
+            ]
+          },
+          "max_output_tokens": 128000,
+          "context_window": 372000,
+          "reasoning_options": [
+            {
+              "type": "effort",
+              "values": [
+                "low",
+                "medium",
+                "high",
+                "xhigh",
+                "max"
+              ]
+            }
+          ],
+          "plan_context_window": 372000,
+          "note": "A request whose prompt runs past this many tokens bills in full at twice\nthe input and cache rates and one and a half times the output rate. The\nwide window sits above it, so the last stretch before compaction always\npays the long rate.\n\nWorking window for the long-context OpenAI models, gpt-5.6 and gpt-6.\nDeliberately below what the API accepts — gpt-6 advertises 1,050,000 —\nbecause the window is what caudra fills before compacting, and cost and\nlatency scale with it.\n\nOpenAI's API rejects reasoning effort `none` for gpt-6.2-astra and\ngpt-6.2-sol, as it does for gpt-6-astra and gpt-6.1-sol, so their effort\nlevels start at `low`.\n\ngpt-6.2-astra replaces gpt-6-astra as the large default. OpenAI presents\nit as its new frontier model and charges 20% less per input and output\ntoken. Fast mode costs twice the standard rate at each context length."
+        },
+        {
+          "prefixes": [
+            "gpt-6-astra"
+          ],
+          "small": false,
+          "default": false,
           "vision": true,
           "family": "gpt",
           "pricing": {
@@ -657,6 +710,58 @@
           ],
           "plan_context_window": 372000,
           "note": "A request whose prompt runs past this many tokens bills in full at twice\nthe input and cache rates and one and a half times the output rate. The\nwide window sits above it, so the last stretch before compaction always\npays the long rate.\n\nWorking window for the long-context OpenAI models, gpt-5.6 and gpt-6.\nDeliberately below what the API accepts — gpt-6 advertises 1,050,000 —\nbecause the window is what caudra fills before compacting, and cost and\nlatency scale with it.\n\nLevels these models declare, matching the models.dev catalog. Kept in the\ntable so a cold catalog still resolves an effort correctly, and so the Codex\nplan models the catalog has not reached resolve at all."
+        },
+        {
+          "prefixes": [
+            "gpt-6.2-sol"
+          ],
+          "small": false,
+          "default": false,
+          "vision": true,
+          "family": "gpt",
+          "pricing": {
+            "input": 2.0,
+            "output": 10.0,
+            "cache_write": 2.5,
+            "cache_read": 0.1,
+            "fast": {
+              "input": 4.0,
+              "output": 20.0,
+              "cache_write": 5.0,
+              "cache_read": 0.2
+            },
+            "tiers": [
+              {
+                "above": 272000,
+                "input": 4.0,
+                "output": 15.0,
+                "cache_write": 5.0,
+                "cache_read": 0.2,
+                "fast": {
+                  "input": 8.0,
+                  "output": 30.0,
+                  "cache_write": 10.0,
+                  "cache_read": 0.4
+                }
+              }
+            ]
+          },
+          "max_output_tokens": 128000,
+          "context_window": 372000,
+          "reasoning_options": [
+            {
+              "type": "effort",
+              "values": [
+                "low",
+                "medium",
+                "high",
+                "xhigh",
+                "max"
+              ]
+            }
+          ],
+          "plan_context_window": 372000,
+          "note": "A request whose prompt runs past this many tokens bills in full at twice\nthe input and cache rates and one and a half times the output rate. The\nwide window sits above it, so the last stretch before compaction always\npays the long rate.\n\nWorking window for the long-context OpenAI models, gpt-5.6 and gpt-6.\nDeliberately below what the API accepts — gpt-6 advertises 1,050,000 —\nbecause the window is what caudra fills before compacting, and cost and\nlatency scale with it.\n\nOpenAI's API rejects reasoning effort `none` for gpt-6.2-astra and\ngpt-6.2-sol, as it does for gpt-6-astra and gpt-6.1-sol, so their effort\nlevels start at `low`.\n\nKeeps gpt-6.1-sol's token prices."
         },
         {
           "prefixes": [

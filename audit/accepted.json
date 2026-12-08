@@ -398,6 +398,34 @@
       "field": "unlisted",
       "catalog": "2026-11-24",
       "reason": "Part of OpenAI's API for Healthcare, offered to healthcare customers rather than as a general model (https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare)."
+    },
+    {
+      "provider": "synthetic",
+      "model": "hf:Qwen/Qwen3.8-27B",
+      "field": "output",
+      "catalog": "3.6",
+      "reason": "Synthetic's own listing (https://api.synthetic.new/openai/v1/models) bills Qwen 3.8 27B at $0.45 input, $2.20 output and $0.09 cached, with 65,536 output tokens."
+    },
+    {
+      "provider": "synthetic",
+      "model": "hf:Qwen/Qwen3.8-27B",
+      "field": "cache_read",
+      "catalog": "0.45",
+      "reason": "Synthetic's own listing (https://api.synthetic.new/openai/v1/models) bills Qwen 3.8 27B at $0.45 input, $2.20 output and $0.09 cached, with 65,536 output tokens."
+    },
+    {
+      "provider": "synthetic",
+      "model": "hf:Qwen/Qwen3.8-27B",
+      "field": "max_output",
+      "catalog": "131072",
+      "reason": "Synthetic's own listing (https://api.synthetic.new/openai/v1/models) bills Qwen 3.8 27B at $0.45 input, $2.20 output and $0.09 cached, with 65,536 output tokens."
+    },
+    {
+      "provider": "synthetic",
+      "model": "hf:thinkingmachines/Inkling-2-Mini",
+      "field": "missing",
+      "catalog": "-",
+      "reason": "Synthetic lists Inkling 2 Mini on its own models endpoint (https://api.synthetic.new/openai/v1/models) and maps `syn:small:vision` to it; models.dev has not added it yet."
     }
   ],
   "caps": [

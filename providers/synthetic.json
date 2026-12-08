@@ -12,17 +12,17 @@
   "models": [
     {
       "prefixes": [
-        "hf:moonshotai/Kimi-K3"
+        "hf:moonshotai/Kimi-K3.1-Pro"
       ],
       "small": false,
       "default": true,
       "vision": true,
       "family": "synthetic",
       "pricing": {
-        "input": 3.0,
-        "output": 15.0,
+        "input": 2.0,
+        "output": 10.0,
         "cache_write": 0.0,
-        "cache_read": 0.45
+        "cache_read": 0.2
       },
       "max_output_tokens": 65536,
       "context_window": 524288,
@@ -36,7 +36,7 @@
           ]
         }
       ],
-      "note": "Each ladder is the model's `reasoning_parameters.efforts` on Synthetic's\n`/openai/v1/models`. A ladder without `none` cannot be switched off, so off\nasks for its lowest level."
+      "note": "Each ladder is the model's `reasoning_parameters.efforts` on Synthetic's\n`/openai/v1/models`. A ladder without `none` cannot be switched off, so off\nasks for its lowest level.\n\nKimi K3.1 Pro replaced Kimi K3 on Synthetic's listing and backs its\n`syn:large:vision` alias."
     },
     {
       "prefixes": [
@@ -120,34 +120,6 @@
             "high",
             "xhigh",
             "max"
-          ]
-        }
-      ]
-    },
-    {
-      "prefixes": [
-        "hf:nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4"
-      ],
-      "small": false,
-      "default": false,
-      "vision": false,
-      "family": "synthetic",
-      "pricing": {
-        "input": 0.3,
-        "output": 1.0,
-        "cache_write": 0.0,
-        "cache_read": 0.06
-      },
-      "max_output_tokens": 65536,
-      "context_window": 262144,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "none",
-            "low",
-            "medium",
-            "high"
           ]
         }
       ]
@@ -262,6 +234,34 @@
           ]
         }
       ]
+    },
+    {
+      "prefixes": [
+        "hf:thinkingmachines/Inkling-2-Mini"
+      ],
+      "small": true,
+      "default": false,
+      "vision": true,
+      "family": "synthetic",
+      "pricing": {
+        "input": 0.08,
+        "output": 0.4,
+        "cache_write": 0.0,
+        "cache_read": 0.02
+      },
+      "max_output_tokens": 65536,
+      "context_window": 1024000,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "xhigh"
+          ]
+        }
+      ],
+      "source": "https://api.synthetic.new/openai/v1/models"
     }
   ]
 }

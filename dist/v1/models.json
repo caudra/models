@@ -1,8 +1,8 @@
 {
   "$schema": "schema.json",
   "format": 1,
-  "updated_at": "2026-12-08T22:08:52.924421658Z",
-  "content_sha256": "d2b65168d90624a9a2299290652970c58bf0c250ade9b91cddca020769d597ee",
+  "updated_at": "2026-12-08T22:09:12.051558124Z",
+  "content_sha256": "2c5bfba3f4ae8f340f596f299005889f57dc1894f1f5cdafe1e2f57836c5a54f",
   "providers": [
     {
       "slug": "anthropic",
@@ -4636,7 +4636,8 @@
         },
         {
           "prefixes": [
-            "grok-4.5"
+            "grok-4.5",
+            "grok-build-latest"
           ],
           "small": false,
           "default": false,
@@ -4665,11 +4666,12 @@
               "values": [
                 "low",
                 "medium",
-                "high"
+                "high",
+                "xhigh"
               ]
             }
           ],
-          "note": "Once a prompt reaches this many tokens, xAI bills every token of the\nrequest at the long-context rate. A tier's `above` is exclusive, so the\ntiers sit one token below it."
+          "note": "Once a prompt reaches this many tokens, xAI bills every token of the\nrequest at the long-context rate. A tier's `above` is exclusive, so the\ntiers sit one token below it.\n\n`grok-build-latest` points at Grok 4.5, which also accepts `xhigh`\n(<https://docs.x.ai/developers/models/grok-4.5>)."
         },
         {
           "prefixes": [

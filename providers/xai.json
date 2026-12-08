@@ -88,7 +88,8 @@
     },
     {
       "prefixes": [
-        "grok-4.5"
+        "grok-4.5",
+        "grok-build-latest"
       ],
       "small": false,
       "default": false,
@@ -117,11 +118,12 @@
           "values": [
             "low",
             "medium",
-            "high"
+            "high",
+            "xhigh"
           ]
         }
       ],
-      "note": "Once a prompt reaches this many tokens, xAI bills every token of the\nrequest at the long-context rate. A tier's `above` is exclusive, so the\ntiers sit one token below it."
+      "note": "Once a prompt reaches this many tokens, xAI bills every token of the\nrequest at the long-context rate. A tier's `above` is exclusive, so the\ntiers sit one token below it.\n\n`grok-build-latest` points at Grok 4.5, which also accepts `xhigh`\n(<https://docs.x.ai/developers/models/grok-4.5>)."
     },
     {
       "prefixes": [

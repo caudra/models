@@ -176,6 +176,34 @@
       "reason": "Mistral's model pages say \"1M\" (https://docs.mistral.ai/models.md), and `/v1/models` reports the exact window at runtime."
     },
     {
+      "provider": "mistral",
+      "model": "ministral-3b-latest",
+      "field": "unlisted",
+      "catalog": "2025-12-02",
+      "reason": "A small edge model; Ministral 3 14B, which the table lists, covers the family (https://docs.mistral.ai/getting-started/models/models_overview/)."
+    },
+    {
+      "provider": "mistral",
+      "model": "ministral-8b-latest",
+      "field": "unlisted",
+      "catalog": "2025-12-02",
+      "reason": "A small edge model; Ministral 3 14B, which the table lists, covers the family (https://docs.mistral.ai/getting-started/models/models_overview/)."
+    },
+    {
+      "provider": "mistral",
+      "model": "mistral-large-latest",
+      "field": "context",
+      "catalog": "1048576",
+      "reason": "Mistral's model pages say \"1M\" (https://docs.mistral.ai/models.md), and `/v1/models` reports the exact window at runtime."
+    },
+    {
+      "provider": "mistral",
+      "model": "zai-glm-5-4",
+      "field": "context",
+      "catalog": "1048576",
+      "reason": "Mistral's model pages say \"1M\" (https://docs.mistral.ai/models.md), and `/v1/models` reports the exact window at runtime."
+    },
+    {
       "provider": "deepseek",
       "model": "deepseek-flash",
       "field": "context",

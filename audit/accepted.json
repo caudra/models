@@ -244,6 +244,83 @@
       "field": "tiers",
       "catalog": "above 200000: 2.5 / 5 / 0.4 / 0",
       "reason": "xAI bills a prompt of 200,000 tokens or more at the long-context rate (docs.x.ai/developers/models), and a tier's `above` is exclusive, so the table's sits at 199,999."
+    },
+    {
+      "provider": "zai",
+      "model": "glm-5.1",
+      "field": "context",
+      "catalog": "202752",
+      "reason": "Z.AI's model pages say 200K and count K as 1,000 (https://docs.z.ai/guides/llm/glm-5, https://docs.z.ai/guides/llm/glm-4.7)."
+    },
+    {
+      "provider": "zai",
+      "model": "glm-5",
+      "field": "context",
+      "catalog": "202752",
+      "reason": "Z.AI's model pages say 200K and count K as 1,000 (https://docs.z.ai/guides/llm/glm-5, https://docs.z.ai/guides/llm/glm-4.7)."
+    },
+    {
+      "provider": "zai",
+      "model": "glm-4.7",
+      "field": "context",
+      "catalog": "202752",
+      "reason": "Z.AI's model pages say 200K and count K as 1,000 (https://docs.z.ai/guides/llm/glm-5, https://docs.z.ai/guides/llm/glm-4.7)."
+    },
+    {
+      "provider": "zai",
+      "model": "glm-4.7-flashx",
+      "field": "context",
+      "catalog": "202752",
+      "reason": "Z.AI's model pages say 200K and count K as 1,000 (https://docs.z.ai/guides/llm/glm-5, https://docs.z.ai/guides/llm/glm-4.7)."
+    },
+    {
+      "provider": "zai",
+      "model": "glm-4.7-flash",
+      "field": "context",
+      "catalog": "202752",
+      "reason": "Z.AI's model pages say 200K and count K as 1,000 (https://docs.z.ai/guides/llm/glm-5, https://docs.z.ai/guides/llm/glm-4.7)."
+    },
+    {
+      "provider": "zai",
+      "model": "glm-4.6v",
+      "field": "context",
+      "catalog": "131072",
+      "reason": "Z.AI's GLM-4.6V page says 128K and counts K as 1,000 (https://docs.z.ai/guides/vlm/glm-4.6v)."
+    },
+    {
+      "provider": "zai",
+      "model": "glm-4.6v-flash",
+      "field": "context",
+      "catalog": "131072",
+      "reason": "Z.AI's GLM-4.6V page says 128K and counts K as 1,000 (https://docs.z.ai/guides/vlm/glm-4.6v)."
+    },
+    {
+      "provider": "zai",
+      "model": "glm-4.6v-flashx",
+      "field": "missing",
+      "catalog": "-",
+      "reason": "models.dev dropped it, but Z.AI's pricing page still lists it at the table's prices (https://docs.z.ai/guides/overview/pricing)."
+    },
+    {
+      "provider": "zai",
+      "model": "glm-4.5-airx",
+      "field": "missing",
+      "catalog": "-",
+      "reason": "models.dev dropped it, but Z.AI's pricing page still lists it at the table's prices (https://docs.z.ai/guides/overview/pricing)."
+    },
+    {
+      "provider": "zai",
+      "model": "glm-4.5-x",
+      "field": "missing",
+      "catalog": "-",
+      "reason": "models.dev dropped it, but Z.AI's pricing page still lists it at the table's prices (https://docs.z.ai/guides/overview/pricing)."
+    },
+    {
+      "provider": "zai",
+      "model": "glm-4-32b-0414-128k",
+      "field": "unlisted",
+      "catalog": "2025-04-14",
+      "reason": "An April 2025 text-only model with a 16K output cap; the glm-4.5 and later models the table lists cover the small lane (https://docs.z.ai/guides/llm/glm-4-32b-0414-128k)."
     }
   ],
   "caps": [

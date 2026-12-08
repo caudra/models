@@ -12,11 +12,30 @@
   "models": [
     {
       "prefixes": [
-        "glm-5.3"
+        "glm-5.4"
       ],
       "supports_thinking": true,
       "small": false,
       "default": true,
+      "vision": true,
+      "family": "glm",
+      "pricing": {
+        "input": 1.4,
+        "output": 4.4,
+        "cache_write": 0.0,
+        "cache_read": 0.26
+      },
+      "max_output_tokens": 131072,
+      "context_window": 1000000,
+      "note": "Z.AI's flagship since 2026-11-23, replacing glm-5.3 as the default. Thinking is always on, as with glm-5.3: Z.AI rejects requests that disable it. It reads images, video and files. Cached input storage is free for a limited time (https://docs.z.ai/guides/llm/glm-5.4, https://docs.z.ai/guides/overview/pricing)."
+    },
+    {
+      "prefixes": [
+        "glm-5.3"
+      ],
+      "supports_thinking": true,
+      "small": false,
+      "default": false,
       "vision": false,
       "family": "glm",
       "pricing": {

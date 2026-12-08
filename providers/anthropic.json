@@ -79,30 +79,6 @@
     },
     {
       "prefixes": [
-        "claude-sonnet-4-5"
-      ],
-      "small": false,
-      "default": false,
-      "vision": true,
-      "family": "claude",
-      "pricing": {
-        "input": 3.0,
-        "output": 15.0,
-        "cache_write": 3.75,
-        "cache_read": 0.3
-      },
-      "max_output_tokens": 64000,
-      "context_window": 200000,
-      "reasoning_options": [
-        {
-          "type": "budget_tokens",
-          "min": 1024
-        }
-      ],
-      "note": "Pre-effort models: a token budget is the only knob they take."
-    },
-    {
-      "prefixes": [
         "claude-sonnet-4-6"
       ],
       "small": false,
@@ -311,13 +287,7 @@
         "input": 5.0,
         "output": 25.0,
         "cache_write": 6.25,
-        "cache_read": 0.5,
-        "fast": {
-          "input": 10.0,
-          "output": 50.0,
-          "cache_write": 12.5,
-          "cache_read": 1.0
-        }
+        "cache_read": 0.5
       },
       "max_output_tokens": 128000,
       "context_window": 372000,
@@ -334,7 +304,7 @@
           ]
         }
       ],
-      "note": "Long-context models accept 1M tokens natively, with no beta header. This is\nthe working window we run them at, capped well below that ceiling to bound\ncost and latency, and aligned with `WIDE_PLAN_CONTEXT_WINDOW`. Unlike the\n200k entries, it is an *input* budget: `max_output_tokens` is granted on top\nof it rather than carved out of it.\n\nLevels these models declare, matching the models.dev catalog. Claude reasons\nunconditionally unless it declares a toggle, and no Claude model has ever\naccepted `minimal`, so the canonical fallback ladder would offer a level the\nAPI rejects."
+      "note": "Long-context models accept 1M tokens natively, with no beta header. This is\nthe working window we run them at, capped well below that ceiling to bound\ncost and latency, and aligned with `WIDE_PLAN_CONTEXT_WINDOW`. Unlike the\n200k entries, it is an *input* budget: `max_output_tokens` is granted on top\nof it rather than carved out of it.\n\nLevels these models declare, matching the models.dev catalog. Claude reasons\nunconditionally unless it declares a toggle, and no Claude model has ever\naccepted `minimal`, so the canonical fallback ladder would offer a level the\nAPI rejects.\n\nFast mode for Opus 4.8 was withdrawn on 2026-11-30\n(<https://platform.claude.com/docs/en/release-notes/overview>), so the entry\ncarries no fast price."
     },
     {
       "prefixes": [
@@ -513,11 +483,11 @@
   ],
   "availability": [
     {
-      "prefix": "claude-sonnet-4-5",
+      "prefix": "claude-opus-4-5",
       "during": {
-        "until": "2026-11-30"
+        "until": "2027-01-22"
       },
-      "note": "Shutdowns from <https://platform.claude.com/docs/en/about-claude/model-deprecations>.",
+      "note": "Shutdown from <https://platform.claude.com/docs/en/about-claude/model-deprecations>.",
       "source": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
     }
   ]

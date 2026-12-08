@@ -321,6 +321,27 @@
       "field": "unlisted",
       "catalog": "2025-04-14",
       "reason": "An April 2025 text-only model with a 16K output cap; the glm-4.5 and later models the table lists cover the small lane (https://docs.z.ai/guides/llm/glm-4-32b-0414-128k)."
+    },
+    {
+      "provider": "google",
+      "model": "gemini-4-carbon",
+      "field": "max_output",
+      "catalog": "32768",
+      "reason": "Google's model page gives Gemini 4 Carbon 65,536 output tokens per streaming request; models.dev prints the non-streaming limit (https://ai.google.dev/gemini-api/docs/models/gemini-4-carbon, https://ai.google.dev/gemini-api/docs/thinking#token-limits)."
+    },
+    {
+      "provider": "google",
+      "model": "gemini-2.5-flash-lite",
+      "field": "unlisted",
+      "catalog": "2025-07-22",
+      "reason": "Google opens the 2.5 models only to past users and sends new projects to Gemini 4 Hydrogen or 3.5 Flash-Lite, which the table lists (https://ai.google.dev/gemini-api/docs/deprecations, https://ai.google.dev/gemini-api/docs/models)."
+    },
+    {
+      "provider": "google",
+      "model": "gemini-flash-latest",
+      "field": "unlisted",
+      "catalog": "2026-09-02",
+      "reason": "A floating alias Google hot-swaps with each release (https://ai.google.dev/gemini-api/docs/models#latest); the table lists the models themselves."
     }
   ],
   "caps": [

@@ -12,10 +12,96 @@
   "models": [
     {
       "prefixes": [
-        "gemini-4-argon"
+        "gemini-4-carbon"
       ],
       "small": false,
       "default": true,
+      "vision": true,
+      "family": "gemini",
+      "pricing": {
+        "input": 4.0,
+        "output": 20.0,
+        "cache_write": 0.0,
+        "cache_read": 0.2
+      },
+      "max_output_tokens": 65536,
+      "context_window": 1048576,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high"
+          ]
+        }
+      ],
+      "note": "The output limit of every Gemini model in the table. On Gemini 4 it is the\nmost one streaming request returns. Asking for more starts long decode,\nwhich stops with `CONTINUATION` and expects the client to resume.\n\nGemini 4 and 3 take a `thinkingLevel` and cannot turn thinking off, so\n`off` runs at the lowest level. Carbon accepts low, medium and high.\n\nGoogle names Carbon as Argon's replacement and routes Argon's API requests\nto it from 2026-12-15, so it is the large default\n(https://ai.google.dev/gemini-api/docs/deprecations)."
+    },
+    {
+      "prefixes": [
+        "gemini-4-neon"
+      ],
+      "small": false,
+      "default": false,
+      "vision": true,
+      "family": "gemini",
+      "pricing": {
+        "input": 3.0,
+        "output": 15.0,
+        "cache_write": 0.0,
+        "cache_read": 0.15
+      },
+      "max_output_tokens": 65536,
+      "context_window": 1048576,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh"
+          ]
+        }
+      ],
+      "note": "The output limit of every Gemini model in the table. On Gemini 4 it is the\nmost one streaming request returns. Asking for more starts long decode,\nwhich stops with `CONTINUATION` and expects the client to resume.\n\nGemini 4 and 3 take a `thinkingLevel` and cannot turn thinking off, so\n`off` runs at the lowest level. Neon accepts low, medium, high and xhigh\n(https://ai.google.dev/gemini-api/docs/models/gemini-4-neon)."
+    },
+    {
+      "prefixes": [
+        "gemini-4-hydrogen"
+      ],
+      "small": false,
+      "default": false,
+      "vision": true,
+      "family": "gemini",
+      "pricing": {
+        "input": 1.5,
+        "output": 7.5,
+        "cache_write": 0.0,
+        "cache_read": 0.075
+      },
+      "max_output_tokens": 65536,
+      "context_window": 1048576,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh"
+          ]
+        }
+      ],
+      "note": "The output limit of every Gemini model in the table. On Gemini 4 it is the\nmost one streaming request returns. Asking for more starts long decode,\nwhich stops with `CONTINUATION` and expects the client to resume.\n\nGemini 4 and 3 take a `thinkingLevel` and cannot turn thinking off, so\n`off` runs at the lowest level. Hydrogen accepts low, medium, high and xhigh\n(https://ai.google.dev/gemini-api/docs/models/gemini-4-hydrogen)."
+    },
+    {
+      "prefixes": [
+        "gemini-4-argon"
+      ],
+      "small": false,
+      "default": false,
       "vision": true,
       "family": "gemini",
       "pricing": {
@@ -167,6 +253,16 @@
       },
       "note": "Introductory rates Google ends on a set day, from\n<https://ai.google.dev/gemini-api/docs/pricing>.",
       "source": "https://ai.google.dev/gemini-api/docs/pricing"
+    }
+  ],
+  "availability": [
+    {
+      "prefix": "gemini-4-argon",
+      "during": {
+        "until": "2026-12-15"
+      },
+      "note": "Google deprecated Gemini 4 Argon on 2026-12-01. From 2026-12-15 its API requests route to Gemini 4 Carbon at Carbon's rates.",
+      "source": "https://ai.google.dev/gemini-api/docs/deprecations"
     }
   ]
 }

@@ -2,13 +2,6 @@
   "accepted": [
     {
       "provider": "google",
-      "model": "gemini-2.5-computer-use-preview-10-2025",
-      "field": "unlisted",
-      "catalog": "2025-10-07",
-      "reason": "Retired July 28, 2026 per https://ai.google.dev/gemini-api/docs/deprecations. Keep the shutdown selector out of the table."
-    },
-    {
-      "provider": "google",
       "model": "deep-research-max-preview-04-2026",
       "field": "unlisted",
       "catalog": "2026-04-21",
@@ -23,38 +16,10 @@
     },
     {
       "provider": "google",
-      "model": "gemini-2.5-flash",
-      "field": "unlisted",
-      "catalog": "2025-06-17",
-      "reason": "Google limits the 2.5 models to past users and sends new projects to 3.8 Flash or 3.5 Flash-Lite (2026-09-18, https://ai.google.dev/gemini-api/docs/changelog)."
-    },
-    {
-      "provider": "google",
-      "model": "gemini-2.5-flash-lite",
-      "field": "unlisted",
-      "catalog": "2025-06-17",
-      "reason": "Google limits the 2.5 models to past users and sends new projects to 3.8 Flash or 3.5 Flash-Lite (2026-09-18, https://ai.google.dev/gemini-api/docs/changelog)."
-    },
-    {
-      "provider": "google",
-      "model": "gemini-2.5-pro",
-      "field": "unlisted",
-      "catalog": "2025-06-17",
-      "reason": "Google limits the 2.5 models to past users and sends new projects to 3.8 Flash or 3.5 Flash-Lite (2026-09-18, https://ai.google.dev/gemini-api/docs/changelog)."
-    },
-    {
-      "provider": "google",
       "model": "gemini-3-flash-preview",
       "field": "unlisted",
       "catalog": "2025-12-17",
       "reason": "A preview Google replaces with gemini-3.6-flash, which the table lists (https://ai.google.dev/gemini-api/docs/deprecations)."
-    },
-    {
-      "provider": "google",
-      "model": "gemini-3.1-flash-lite",
-      "field": "unlisted",
-      "catalog": "2026-05-07",
-      "reason": "Shuts down May 7, 2027; Google names gemini-3.5-flash-lite, which the table lists, as its replacement (https://ai.google.dev/gemini-api/docs/deprecations)."
     },
     {
       "provider": "google",
@@ -86,27 +51,6 @@
     },
     {
       "provider": "google",
-      "model": "gemini-3.5-flash",
-      "field": "unlisted",
-      "catalog": "2026-05-19",
-      "reason": "Deprecated 2026-10-08; the API serves its requests with gemini-3.6-flash, which the table lists (https://ai.google.dev/gemini-api/docs/deprecations)."
-    },
-    {
-      "provider": "google",
-      "model": "gemini-3.7-flash",
-      "field": "unlisted",
-      "catalog": "2026-08-13",
-      "reason": "Deprecated 2026-10-08; the API serves its requests with gemini-3.8-flash, which the table lists (https://ai.google.dev/gemini-api/docs/deprecations)."
-    },
-    {
-      "provider": "google",
-      "model": "gemini-flash-latest",
-      "field": "unlisted",
-      "catalog": "2026-08-13",
-      "reason": "A floating alias Google hot-swaps with each release (https://ai.google.dev/gemini-api/docs/models); the table lists the models themselves."
-    },
-    {
-      "provider": "google",
       "model": "gemini-flash-lite-latest",
       "field": "unlisted",
       "catalog": "2026-07-21",
@@ -134,97 +78,6 @@
       "reason": "An open-weight Gemma model the Gemini API also serves (2026-04-02, https://ai.google.dev/gemini-api/docs/changelog); the table lists Gemini models."
     },
     {
-      "provider": "openai",
-      "model": "gpt-4o",
-      "field": "unlisted",
-      "catalog": "2024-05-13",
-      "reason": "GPT-4o snapshots shut down Jan 14, 2027, replaced by gpt-6-luna, which the table lists (https://developers.openai.com/api/docs/deprecations)."
-    },
-    {
-      "provider": "openai",
-      "model": "gpt-4o-2024-08-06",
-      "field": "unlisted",
-      "catalog": "2024-08-06",
-      "reason": "GPT-4o snapshots shut down Jan 14, 2027, replaced by gpt-6-luna, which the table lists (https://developers.openai.com/api/docs/deprecations)."
-    },
-    {
-      "provider": "openai",
-      "model": "gpt-4o-2024-11-20",
-      "field": "unlisted",
-      "catalog": "2024-11-20",
-      "reason": "GPT-4o snapshots shut down Jan 14, 2027, replaced by gpt-6-luna, which the table lists (https://developers.openai.com/api/docs/deprecations)."
-    },
-    {
-      "provider": "openai",
-      "model": "gpt-4o-mini",
-      "field": "unlisted",
-      "catalog": "2024-07-18",
-      "reason": "GPT-4o snapshots shut down Jan 14, 2027, replaced by gpt-6-luna, which the table lists (https://developers.openai.com/api/docs/deprecations)."
-    },
-    {
-      "provider": "openai",
-      "model": "gpt-5",
-      "field": "unlisted",
-      "catalog": "2025-08-07",
-      "reason": "Deprecated, shuts down Dec 11, 2026, replaced by the gpt-5.6 models the table lists (https://developers.openai.com/api/docs/deprecations)."
-    },
-    {
-      "provider": "openai",
-      "model": "gpt-5-mini",
-      "field": "unlisted",
-      "catalog": "2025-08-07",
-      "reason": "Deprecated, shuts down Dec 11, 2026, replaced by the gpt-5.6 models the table lists (https://developers.openai.com/api/docs/deprecations)."
-    },
-    {
-      "provider": "openai",
-      "model": "gpt-5-nano",
-      "field": "unlisted",
-      "catalog": "2025-08-07",
-      "reason": "Deprecated, shuts down Dec 11, 2026, replaced by the gpt-5.6 models the table lists (https://developers.openai.com/api/docs/deprecations)."
-    },
-    {
-      "provider": "openai",
-      "model": "gpt-5-pro",
-      "field": "unlisted",
-      "catalog": "2025-10-06",
-      "reason": "Deprecated, shuts down Dec 11, 2026, replaced by the gpt-5.6 models the table lists (https://developers.openai.com/api/docs/deprecations)."
-    },
-    {
-      "provider": "openai",
-      "model": "gpt-5.1",
-      "field": "unlisted",
-      "catalog": "2025-11-13",
-      "reason": "Deprecated, shuts down Apr 1, 2027, replaced by gpt-6-sol, which the table lists (https://developers.openai.com/api/docs/deprecations)."
-    },
-    {
-      "provider": "openai",
-      "model": "gpt-5.3-codex-spark",
-      "field": "unlisted",
-      "catalog": "2026-02-05",
-      "reason": "A Codex research preview for ChatGPT Pro, absent from https://developers.openai.com/api/docs/models and the API pricing page."
-    },
-    {
-      "provider": "openai",
-      "model": "gpt-daybreak-blue-latest",
-      "field": "unlisted",
-      "catalog": "2026-08-07",
-      "reason": "A deprecated cyber alias of gpt-5.6-sol, which the table lists (https://developers.openai.com/api/docs/models/gpt-daybreak-blue-latest)."
-    },
-    {
-      "provider": "openai",
-      "model": "gpt-daybreak-red-latest",
-      "field": "unlisted",
-      "catalog": "2026-08-07",
-      "reason": "A deprecated alias of gpt-5.6-cyber, a model for authorized security research (https://developers.openai.com/api/docs/models/gpt-daybreak-red-latest)."
-    },
-    {
-      "provider": "openai",
-      "model": "gpt-realtime-2.1",
-      "field": "unlisted",
-      "catalog": "2026-07-06",
-      "reason": "A speech-to-speech model served only on the Realtime endpoint (https://developers.openai.com/api/docs/models/gpt-realtime-2.1)."
-    },
-    {
       "provider": "xai",
       "model": "grok-4.20-0309-non-reasoning",
       "field": "unlisted",
@@ -239,27 +92,6 @@
       "reason": "Superseded by grok-4.3 at the same price and window; xAI sends code to Grok 4.7 (https://docs.x.ai/developers/models)."
     },
     {
-      "provider": "xai",
-      "model": "grok-build-0.1",
-      "field": "unlisted",
-      "catalog": "2026-04-16",
-      "reason": "xAI says \"for everything else, including code, use Grok 4.7\", which the table lists (https://docs.x.ai/developers/models)."
-    },
-    {
-      "provider": "mistral",
-      "model": "codestral-2508",
-      "field": "unlisted",
-      "catalog": "2025-07-30",
-      "reason": "A code-completion (FIM) model; Mistral sends coding agents to Medium 3.5, which the table lists (https://docs.mistral.ai/models/codestral-25-08)."
-    },
-    {
-      "provider": "mistral",
-      "model": "codestral-latest",
-      "field": "unlisted",
-      "catalog": "2024-05-29",
-      "reason": "A code-completion (FIM) model; Mistral sends coding agents to Medium 3.5, which the table lists (https://docs.mistral.ai/models/codestral-25-08)."
-    },
-    {
       "provider": "mistral",
       "model": "ministral-3b-2512",
       "field": "unlisted",
@@ -268,23 +100,9 @@
     },
     {
       "provider": "mistral",
-      "model": "ministral-3b-latest",
-      "field": "unlisted",
-      "catalog": "2024-10-01",
-      "reason": "A small edge model; Ministral 3 14B, which the table lists, covers the family (https://docs.mistral.ai/getting-started/models/models_overview/)."
-    },
-    {
-      "provider": "mistral",
       "model": "ministral-8b-2512",
       "field": "unlisted",
       "catalog": "2025-12-02",
-      "reason": "A small edge model; Ministral 3 14B, which the table lists, covers the family (https://docs.mistral.ai/getting-started/models/models_overview/)."
-    },
-    {
-      "provider": "mistral",
-      "model": "ministral-8b-latest",
-      "field": "unlisted",
-      "catalog": "2024-10-01",
       "reason": "A small edge model; Ministral 3 14B, which the table lists, covers the family (https://docs.mistral.ai/getting-started/models/models_overview/)."
     },
     {
@@ -356,27 +174,6 @@
       "field": "context",
       "catalog": "1048576",
       "reason": "Mistral's model pages say \"1M\" (https://docs.mistral.ai/models.md), and `/v1/models` reports the exact window at runtime."
-    },
-    {
-      "provider": "mistral",
-      "model": "mistral-large-4-0-8",
-      "field": "unlisted",
-      "catalog": "2026-10-06",
-      "reason": "Not a Mistral model ID: Mistral names only mistral-large-4 and mistral-large-4-0 (https://docs.mistral.ai/models/mistral-large-4-0.md, https://docs.mistral.ai/models.md), and both resolve to the mistral-large-4 entry."
-    },
-    {
-      "provider": "zai",
-      "model": "glm-5",
-      "field": "context",
-      "catalog": "204800",
-      "reason": "Z.AI's model pages say 200K and count K as 1,000 (https://docs.z.ai/guides/llm/glm-5)."
-    },
-    {
-      "provider": "zai",
-      "model": "glm-4.7",
-      "field": "context",
-      "catalog": "204800",
-      "reason": "Z.AI's model pages say 200K and count K as 1,000 (https://docs.z.ai/guides/llm/glm-5)."
     },
     {
       "provider": "deepseek",
@@ -483,40 +280,46 @@
   ],
   "routing": [
     {
-      "provider": "hopper",
-      "field": "api",
-      "catalog": "https://api.withhopper.com/v1",
-      "reason": "Hopper serves an OpenAI-compatible API at https://api.withhopper.com/v1 and its quickstart exports the key as HOPPER_API_KEY (https://docs.withhopper.com/)."
-    },
-    {
-      "provider": "hopper",
+      "provider": "github-copilot",
       "field": "env",
-      "catalog": "HOPPER_API_KEY",
-      "reason": "Hopper serves an OpenAI-compatible API at https://api.withhopper.com/v1 and its quickstart exports the key as HOPPER_API_KEY (https://docs.withhopper.com/)."
+      "catalog": "COPILOT_GITHUB_TOKEN",
+      "reason": "Accepted by the maintainer on 2026-12-08. Caudra keeps its built-in Copilot routing for this protected row, so the catalog value has no effect at runtime."
     },
     {
-      "provider": "hopper",
-      "field": "npm",
-      "catalog": "@ai-sdk/openai-compatible",
-      "reason": "Hopper serves an OpenAI-compatible API at https://api.withhopper.com/v1 and its quickstart exports the key as HOPPER_API_KEY (https://docs.withhopper.com/)."
-    },
-    {
-      "provider": "wally",
+      "provider": "bailing",
       "field": "api",
-      "catalog": "https://inference.runanywhere.ai/v1",
-      "reason": "RunAnywhere serves Wally through an OpenAI-compatible API at https://inference.runanywhere.ai/v1 with a bearer Cloud key (https://docs.runanywhere.ai/wally-cloud/api). WALLY_API_KEY only names the variable Caudra reads the key from."
+      "catalog": "https://api.ant-ling.com/v1",
+      "reason": "Ant Ling's quickstart sets base_url=\"https://api.ant-ling.com/v1\" and its API reference calls the interface fully compatible with OpenAI chat/completions (https://developer.ant-ling.com/en/docs/getting-started/quickstart)."
     },
     {
-      "provider": "wally",
+      "provider": "hetzner",
+      "field": "api",
+      "catalog": "https://inference.hetzner.com/v1",
+      "reason": "Hetzner's inference docs give the API URL https://inference.hetzner.com/v1 (https://docs.hetzner.com/ai/inference-api/getting-started/creating-an-inference-token/)."
+    },
+    {
+      "provider": "inference",
+      "field": "api",
+      "catalog": "https://api.inference.net/v1",
+      "reason": "inference.net documents its synchronous API at https://api.inference.net/v1 (https://inference.net/docs/api-keys/, https://inference.net/docs/getting-started/)."
+    },
+    {
+      "provider": "sarvam",
+      "field": "api",
+      "catalog": "https://api.sarvam.ai/v2",
+      "reason": "Sarvam serves OpenAI-compatible chat completions at https://api.sarvam.ai/v2/chat/completions and calls V1 legacy (https://docs.sarvam.ai/api-reference/chat/chat-completions-v2)."
+    },
+    {
+      "provider": "tencent-token-plan",
+      "field": "api",
+      "catalog": "https://tokenhub.tencentmaas.com/plan/v3",
+      "reason": "Tencent Cloud's TokenHub client guides give the base URL https://tokenhub.tencentmaas.com/plan/v3 (https://cloud.tencent.com/document/product/1823/130072)."
+    },
+    {
+      "provider": "zenifra",
       "field": "env",
-      "catalog": "WALLY_API_KEY",
-      "reason": "RunAnywhere serves Wally through an OpenAI-compatible API at https://inference.runanywhere.ai/v1 with a bearer Cloud key (https://docs.runanywhere.ai/wally-cloud/api). WALLY_API_KEY only names the variable Caudra reads the key from."
-    },
-    {
-      "provider": "wally",
-      "field": "npm",
-      "catalog": "@ai-sdk/openai-compatible",
-      "reason": "RunAnywhere serves Wally through an OpenAI-compatible API at https://inference.runanywhere.ai/v1 with a bearer Cloud key (https://docs.runanywhere.ai/wally-cloud/api). WALLY_API_KEY only names the variable Caudra reads the key from."
+      "catalog": "ZENIFRA_AI_API_KEY, ZENIFRA_AI_KEY",
+      "reason": "Zenifra's docs read the key from ZENIFRA_AI_API_KEY (https://docs.zenifra.com/en/docs/ai/get-started); the catalog keeps ZENIFRA_AI_KEY as a fallback."
     }
   ]
 }

@@ -370,6 +370,34 @@
       "field": "unlisted",
       "catalog": "2026-09-02",
       "reason": "A floating alias Google hot-swaps with each release (https://ai.google.dev/gemini-api/docs/models#latest); the table lists the models themselves."
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-6-astra-healthcare",
+      "field": "unlisted",
+      "catalog": "2026-11-24",
+      "reason": "Part of OpenAI's API for Healthcare, offered to healthcare customers rather than as a general model (https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare)."
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-6.1-sol-healthcare",
+      "field": "unlisted",
+      "catalog": "2026-11-24",
+      "reason": "Part of OpenAI's API for Healthcare, offered to healthcare customers rather than as a general model (https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare)."
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-6.2-astra-healthcare",
+      "field": "unlisted",
+      "catalog": "2026-11-24",
+      "reason": "Part of OpenAI's API for Healthcare, offered to healthcare customers rather than as a general model (https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare)."
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-6.2-sol-healthcare",
+      "field": "unlisted",
+      "catalog": "2026-11-24",
+      "reason": "Part of OpenAI's API for Healthcare, offered to healthcare customers rather than as a general model (https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare)."
     }
   ],
   "caps": [

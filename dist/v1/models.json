@@ -1,8 +1,8 @@
 {
   "$schema": "schema.json",
   "format": 1,
-  "updated_at": "2026-12-08T22:11:19.167606896Z",
-  "content_sha256": "5b2ace32b6443939d20f906bc6ac92f446e9f2ef6a7eb8b68db4c59707ab12aa",
+  "updated_at": "2026-12-08T22:12:00.603789762Z",
+  "content_sha256": "e77baf33cd1b70ce524201ccddaccff44347df3f28650b2c8204bcf81ad24782",
   "providers": [
     {
       "slug": "anthropic",
@@ -1007,28 +1007,28 @@
           "vision": true,
           "family": "gpt",
           "pricing": {
-            "input": 4.0,
-            "output": 20.0,
-            "cache_write": 5.0,
-            "cache_read": 0.4,
+            "input": 5.0,
+            "output": 30.0,
+            "cache_write": 6.25,
+            "cache_read": 0.5,
             "fast": {
-              "input": 8.0,
-              "output": 40.0,
-              "cache_write": 10.0,
-              "cache_read": 0.8
+              "input": 10.0,
+              "output": 60.0,
+              "cache_write": 12.5,
+              "cache_read": 1.0
             },
             "tiers": [
               {
                 "above": 272000,
-                "input": 8.0,
-                "output": 30.0,
-                "cache_write": 10.0,
-                "cache_read": 0.8,
+                "input": 10.0,
+                "output": 45.0,
+                "cache_write": 12.5,
+                "cache_read": 1.0,
                 "fast": {
-                  "input": 16.0,
-                  "output": 60.0,
-                  "cache_write": 20.0,
-                  "cache_read": 1.6
+                  "input": 20.0,
+                  "output": 90.0,
+                  "cache_write": 25.0,
+                  "cache_read": 2.0
                 }
               }
             ]
@@ -1049,7 +1049,7 @@
             }
           ],
           "plan_context_window": 372000,
-          "note": "A request whose prompt runs past this many tokens bills in full at twice\nthe input and cache rates and one and a half times the output rate. The\nwide window sits above it, so the last stretch before compaction always\npays the long rate.\n\nWorking window for the long-context OpenAI models, gpt-5.6 and gpt-6.\nDeliberately below what the API accepts — gpt-6 advertises 1,050,000 —\nbecause the window is what caudra fills before compacting, and cost and\nlatency scale with it.\n\nLevels these models declare, matching the models.dev catalog. Kept in the\ntable so a cold catalog still resolves an effort correctly, and so the Codex\nplan models the catalog has not reached resolve at all.\n\nOpenAI's promotional rate, offered until 2026-11-30\n(https://platform.openai.com/docs/pricing). OpenAI has not published the\nregular rates, so no price period is scheduled yet."
+          "note": "A request whose prompt runs past this many tokens bills in full at twice\nthe input and cache rates and one and a half times the output rate. The\nwide window sits above it, so the last stretch before compaction always\npays the long rate.\n\nWorking window for the long-context OpenAI models, gpt-5.6 and gpt-6.\nDeliberately below what the API accepts — gpt-6 advertises 1,050,000 —\nbecause the window is what caudra fills before compacting, and cost and\nlatency scale with it.\n\nLevels these models declare, matching the models.dev catalog. Kept in the\ntable so a cold catalog still resolves an effort correctly, and so the Codex\nplan models the catalog has not reached resolve at all.\n\nOpenAI's regular rates since the launch promotion ended\n(https://platform.openai.com/docs/pricing)."
         },
         {
           "prefixes": [
@@ -1216,6 +1216,12 @@
             "output": 30.0,
             "cache_write": 0.0,
             "cache_read": 0.5,
+            "fast": {
+              "input": 12.5,
+              "output": 75.0,
+              "cache_write": 0.0,
+              "cache_read": 1.25
+            },
             "tiers": [
               {
                 "above": 272000,
@@ -1241,7 +1247,7 @@
             }
           ],
           "plan_context_window": 272000,
-          "note": "A request whose prompt runs past this many tokens bills in full at twice\nthe input and cache rates and one and a half times the output rate. The\nwide window sits above it, so the last stretch before compaction always\npays the long rate."
+          "note": "A request whose prompt runs past this many tokens bills in full at twice\nthe input and cache rates and one and a half times the output rate. The\nwide window sits above it, so the last stretch before compaction always\npays the long rate.\n\nOpenAI lists a Fast rate only for short prompts\n(https://platform.openai.com/docs/pricing), so the long tier has none."
         },
         {
           "prefixes": [
@@ -1417,7 +1423,6 @@
             {
               "type": "effort",
               "values": [
-                "none",
                 "low",
                 "medium",
                 "high",
@@ -1425,7 +1430,7 @@
               ]
             }
           ],
-          "note": "Priority processing, which fast mode requests, is listed on\nhttps://platform.openai.com/docs/pricing."
+          "note": "Priority processing, which fast mode requests, is listed on\nhttps://platform.openai.com/docs/pricing.\n\nThe model card lists `low`, `medium`, `high` and `xhigh`\n(https://developers.openai.com/api/docs/models/gpt-5.3-codex)."
         },
         {
           "prefixes": [

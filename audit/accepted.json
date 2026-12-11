@@ -123,14 +123,14 @@
       "provider": "zai",
       "model": "glm-5-turbo",
       "field": "unlisted",
-      "catalog": "2026-03-16",
+      "catalog": "2026-03-15",
       "reason": "No longer on Z.AI's pricing page or chat API model list (https://docs.z.ai/guides/overview/pricing)."
     },
     {
       "provider": "zai",
       "model": "glm-5v-turbo",
       "field": "unlisted",
-      "catalog": "2026-04-01",
+      "catalog": "2026-04-02",
       "reason": "No longer on Z.AI's pricing page or chat API model list (https://docs.z.ai/guides/overview/pricing)."
     },
     {

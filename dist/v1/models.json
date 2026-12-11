@@ -1,8 +1,8 @@
 {
   "$schema": "schema.json",
   "format": 1,
-  "updated_at": "2026-12-11T22:25:57.471870201Z",
-  "content_sha256": "4130044543c4a4db6147ca525ee75f4c30ea135c91d07f3243dce74081c43ed5",
+  "updated_at": "2026-12-11T22:26:27.097387817Z",
+  "content_sha256": "9230ab5579a97f18f98d26ee3270cf47d58fc2a5f53591080871eba1f9c718d2",
   "providers": [
     {
       "slug": "anthropic",
@@ -4628,15 +4628,15 @@
         },
         {
           "prefixes": [
-            "hf:deepseek-ai/DeepSeek-V4.1-Flash-1017"
+            "hf:Amazon-FMR/Ergo"
           ],
           "small": false,
           "default": false,
-          "vision": true,
+          "vision": false,
           "family": "synthetic",
           "pricing": {
-            "input": 0.6,
-            "output": 1.2,
+            "input": 1.0,
+            "output": 3.0,
             "cache_write": 0.0,
             "cache_read": 0.03
           },
@@ -4646,18 +4646,19 @@
             {
               "type": "effort",
               "values": [
-                "none",
                 "low",
+                "medium",
                 "high",
                 "xhigh",
                 "max"
               ]
             }
-          ]
+          ],
+          "source": "https://api.synthetic.new/openai/v1/models"
         },
         {
           "prefixes": [
-            "hf:deepseek-ai/DeepSeek-V4.1-Flash"
+            "hf:deepseek-ai/DeepSeek-V4.1-Flash-1017"
           ],
           "small": false,
           "default": false,

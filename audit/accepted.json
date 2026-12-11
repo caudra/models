@@ -460,48 +460,5 @@
       "reason": "xAI documents no text output limit for Grok 4.5 and later (docs.x.ai/developers/grok-4-7), so the table asks for at most this many."
     }
   ],
-  "routing": [
-    {
-      "provider": "github-copilot",
-      "field": "env",
-      "catalog": "COPILOT_GITHUB_TOKEN",
-      "reason": "Accepted by the maintainer on 2026-12-08. Caudra keeps its built-in Copilot routing for this protected row, so the catalog value has no effect at runtime."
-    },
-    {
-      "provider": "bailing",
-      "field": "api",
-      "catalog": "https://api.ant-ling.com/v1",
-      "reason": "Ant Ling's quickstart sets base_url=\"https://api.ant-ling.com/v1\" and its API reference calls the interface fully compatible with OpenAI chat/completions (https://developer.ant-ling.com/en/docs/getting-started/quickstart)."
-    },
-    {
-      "provider": "hetzner",
-      "field": "api",
-      "catalog": "https://inference.hetzner.com/v1",
-      "reason": "Hetzner's inference docs give the API URL https://inference.hetzner.com/v1 (https://docs.hetzner.com/ai/inference-api/getting-started/creating-an-inference-token/)."
-    },
-    {
-      "provider": "inference",
-      "field": "api",
-      "catalog": "https://api.inference.net/v1",
-      "reason": "inference.net documents its synchronous API at https://api.inference.net/v1 (https://inference.net/docs/api-keys/, https://inference.net/docs/getting-started/)."
-    },
-    {
-      "provider": "sarvam",
-      "field": "api",
-      "catalog": "https://api.sarvam.ai/v2",
-      "reason": "Sarvam serves OpenAI-compatible chat completions at https://api.sarvam.ai/v2/chat/completions and calls V1 legacy (https://docs.sarvam.ai/api-reference/chat/chat-completions-v2)."
-    },
-    {
-      "provider": "tencent-token-plan",
-      "field": "api",
-      "catalog": "https://tokenhub.tencentmaas.com/plan/v3",
-      "reason": "Tencent Cloud's TokenHub client guides give the base URL https://tokenhub.tencentmaas.com/plan/v3 (https://cloud.tencent.com/document/product/1823/130072)."
-    },
-    {
-      "provider": "zenifra",
-      "field": "env",
-      "catalog": "ZENIFRA_AI_API_KEY, ZENIFRA_AI_KEY",
-      "reason": "Zenifra's docs read the key from ZENIFRA_AI_API_KEY (https://docs.zenifra.com/en/docs/ai/get-started); the catalog keeps ZENIFRA_AI_KEY as a fallback."
-    }
-  ]
+  "routing": []
 }

@@ -253,6 +253,48 @@
       },
       "note": "Introductory rates Google ends on a set day, from\n<https://ai.google.dev/gemini-api/docs/pricing>.",
       "source": "https://ai.google.dev/gemini-api/docs/pricing"
+    },
+    {
+      "prefix": "gemini-4-carbon",
+      "during": {
+        "from": "2027-01-12"
+      },
+      "pricing": {
+        "input": 4.0,
+        "output": 20.0,
+        "cache_write": 5.0,
+        "cache_read": 0.2
+      },
+      "note": "From 2027-01-12 Google bills Gemini 4 cache writes at 1.25 times the base\ninput rate. Cache reads stay at 0.05 times\n(<https://ai.google.dev/gemini-api/docs/caching#gemini-4-caching-pricing-changes>).",
+      "source": "https://ai.google.dev/gemini-api/docs/caching#gemini-4-caching-pricing-changes"
+    },
+    {
+      "prefix": "gemini-4-neon",
+      "during": {
+        "from": "2027-01-12"
+      },
+      "pricing": {
+        "input": 3.0,
+        "output": 15.0,
+        "cache_write": 3.75,
+        "cache_read": 0.15
+      },
+      "note": "From 2027-01-12 Google bills Gemini 4 cache writes at 1.25 times the base\ninput rate. Cache reads stay at 0.05 times\n(<https://ai.google.dev/gemini-api/docs/caching#gemini-4-caching-pricing-changes>).",
+      "source": "https://ai.google.dev/gemini-api/docs/caching#gemini-4-caching-pricing-changes"
+    },
+    {
+      "prefix": "gemini-4-hydrogen",
+      "during": {
+        "from": "2027-01-12"
+      },
+      "pricing": {
+        "input": 1.5,
+        "output": 7.5,
+        "cache_write": 1.875,
+        "cache_read": 0.075
+      },
+      "note": "From 2027-01-12 Google bills Gemini 4 cache writes at 1.25 times the base\ninput rate. Cache reads stay at 0.05 times\n(<https://ai.google.dev/gemini-api/docs/caching#gemini-4-caching-pricing-changes>).",
+      "source": "https://ai.google.dev/gemini-api/docs/caching#gemini-4-caching-pricing-changes"
     }
   ],
   "availability": [

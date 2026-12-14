@@ -28,7 +28,7 @@ Run `make help` to list every target.
 1. Confirm the change on the provider's own page. The `model-updates` skill lists the sources and apply rules.
 2. Edit `providers/<slug>.json` with a `source` URL and a `note` for non-obvious choices. The `$schema` line gives editors completion and validation.
 3. Run `make build` to regenerate `dist/` and `schema/`.
-4. Run `make check` and `make test`.
+4. Run `make check`.
 5. Commit the provider file and the regenerated files, and open a pull request.
 
 `make check` fails when `dist/` or `schema/` does not match the sources, so a pull request that
@@ -86,66 +86,6 @@ each change under `routing` in `audit/accepted.json` with `provider` (the catalo
 `make check` fails while a change has no acceptance. A protected row is a built-in provider's
 catalog row, or a row that lists one of that row's environment keys. Caudra keeps its bundled
 routing for protected rows, so only a person accepts their changes.
-
-## Run model-watch
-
-The project automation owns the daily workflow. It syncs `origin/main`, runs `make import` and
-`make audit`, checks the provider pages in the skill, and commits confirmed changes per provider.
-It runs `make check` and `make test`, then pushes `model-watch/<UTC run date>` and opens or updates
-a PR with the report as its body. A person reviews and merges the PR.
-
-The session runs on autopilot and reads untrusted provider pages, so the run's limits must not
-depend on its prompt:
-
-- Protect `main` on GitHub. Require a pull request with an approving review and a passing `check`
-	workflow, block force pushes and deletion, and apply the rules to administrators.
-- Authenticate `gh` and Git with a token that can push branches and open pull requests, but cannot
-	merge, bypass branch protection, or administer the repository.
-- `.caudra/permissions.toml` denies the common forms of pushing `main`, force pushing, deleting
-	branches, `gh pr merge`, and `gh api`. It allows one push without a prompt,
-	`git push --set-upstream origin HEAD:refs/heads/model-watch/<branch>`, once you trust the
-	project's permissions in `/permissions`. Every other `git push` asks. Prefix rules cannot list
-	every spelling of a push, and autopilot may approve an ask once, so branch protection and the
-	token remain the guard.
-
-1. Use a dedicated clean checkout of this data repository. Its origin must be `github.com/caudra/models`.
-2. Install the pinned maintainer tool with `make tool`. Until the revision in `caudra.toml` is published, use `make tool CAUDRA_SRC=<caudra checkout>`.
-3. Install `gh` and authenticate it with the token described above.
-4. Enable experimental automations. Set `automations = true` under `[experimental]` in your global Caudra config.
-5. Start Caudra in that checkout with `caudra --autopilot` in Build mode. Review and trust `.caudra/permissions.toml` in `/permissions` and `.caudra/automations/model-watch.ts` in `/automations`.
-6. Arm it with `/automations arm model-watch {"first_since":"2026-10-01"}`. Choose your first survey date.
-
-Keep the session open. The schedule checks every 30 minutes and starts once a day from 07:00 UTC.
-Manual arming starts immediately. `start_hour`, `continuation_limit`, and `step_notice_hours`
-adjust the start hour, goal continuation limit, and stuck-step notice interval. A failed step
-halts until you resolve the problem and arm the script again. Editing the script requires
-renewed trust. `/automations disarm model-watch` stops it.
-
-The landing reply ends with `MODEL-WATCH LAND: PR <url>`, `MODEL-WATCH LAND: NOTHING`, or
-`MODEL-WATCH LAND: FAILED`. Before it reports a PR, the landing turn runs `gh pr view` and checks
-that the PR is open, from the run branch, and into `main`. The automation only reads the reply, so
-this check happens in the model's turn. A successful run advances the next survey's start date. Findings
-that need a person stay in the report rather than holding a goal open indefinitely.
-
-### Replay cases
-
-`make test` runs the pinned tool's
-`caudra-models replay .caudra/automations/model-watch.ts tests/model-watch.json` command.
-It validates and type-checks the script, smoke-runs its triggers, and checks every recorded firing without
-performing its actions. It does not call Git, `gh`, a model, or the network.
-
-The JSON file is an array of cases. Each has a `name`, `event`, initial `state`, `args`, and
-fixed `now_ms`. `event` uses Caudra's serialized automation event shape, including `$untrusted`
-tags on external text. `expected` holds the exact `end`, ordered journal `actions`, and final
-`state`. Messages are compared in full. HTTP calls have stubbed responses, Git comparisons return
-no repository, and topic filters match literal names in this runner.
-
-The cases preserve the old Rust tests' daily sequencing, scheduling, stalled-goal notices,
-failure recovery, and landing correlation. PR success replaces local-main fast-forward success.
-Local-main busy and stale handling no longer applies. PR failure and invalid-marker cases replace
-those paths. The `gh_disabled_halts` case checks a failed landing response without invoking `gh`.
-When changing a prompt or transition, review and update the affected expectations, then run
-`make test`. CI runs these offline tests, but it does not download or audit models.dev.
 
 ## Format rules for v1
 
@@ -222,12 +162,11 @@ To rotate the key:
 
 | Target | What it does |
 | --- | --- |
-| `make tool` | Builds Caudra's QuickJS guest and installs `caudra-models` into `.tools/bin`. Needs clang with the WebAssembly backend and `llvm-ar` |
+| `make tool` | Installs `caudra-models` into `.tools/bin` from the commit in `caudra.toml` |
 | `make check` | Validates the data, compares it with the published file at `PUBLISHED_REF` (default `origin/main`), and fails if `dist/` or `schema/` is stale |
 | `make build` | Writes `dist/` and `schema/`. `NOW=` sets the time for a changed snapshot |
 | `make import` | Downloads models.dev, rewrites `import/models-dev.json`, and builds |
 | `make audit` | Downloads models.dev and writes `reports/<UTC date>.md`. `MODELS_DEV=`, `SINCE=`, and `OUT=` override its inputs and output |
-| `make test` | Validates and replays model-watch without external actions |
 | `make hooks` | Installs a pre-commit hook that runs `make check` |
 
 ### Layout
@@ -241,15 +180,13 @@ To rotate the key:
 | `image-models.json` | The models behind `image_generate`, with their prices and capabilities, per image backend |
 | `import/models-dev.json` | The reviewed models.dev import |
 | `audit/accepted.json` | Accepted catalog differences, routing changes, and deliberate caps, each with a reason |
-| `.caudra/permissions.toml` | Shell rules for the model-watch session: the one allowed push and the denied pushes, deletions, and merges |
+| `.caudra/permissions.toml` | Shell rules that deny pushes to `main`, force pushes, branch deletions, and merges |
 | `.caudra/skills/model-updates/SKILL.md` | Provider sources, survey instructions, and apply rules |
-| `.caudra/automations/model-watch.ts` | The daily survey, update, and PR workflow |
-| `tests/model-watch.json` | Fixed automation events with expected outcomes, actions, and state |
 | `reports/` | Ignored audit and survey reports |
 | `schema/*.v1.json` | Generated JSON schemas for the authoring files and the snapshot |
 | `dist/v1/models.json` | The built snapshot |
 | `dist/v1/schema.json` | The snapshot's JSON schema |
-| `.github/workflows/` | `check` runs `make check` and `make test` on pull requests and on `main`. `publish` signs and uploads |
+| `.github/workflows/` | `check` runs `make check` on pull requests and on `main`. `publish` signs and uploads |
 
 ## License
 

@@ -2,6 +2,6 @@
 # channel in that commit's rust-toolchain.toml.
 [tool]
 git = "https://github.com/caudra/caudra"
-rev = "UNPINNED: set to the models-file commit once it is pushed"
-toolchain = "1.99.1"
+rev = "a3bb5c9d161ffa181c8ee4fd7973b9ab6e71bd92"
+toolchain = "1.100.1"
 features = ["cli"]

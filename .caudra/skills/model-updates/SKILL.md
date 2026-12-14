@@ -1,6 +1,6 @@
 ---
 name: model-updates
-description: Research and maintain Caudra's model data in providers/*.json and decision-models.json. Use for model-watch surveys, provider releases, prices, limits, defaults, thinking levels, and accepted models.dev divergences.
+description: Research and maintain Caudra's model data in providers/*.json and decision-models.json. Use for model surveys, provider releases, prices, limits, defaults, thinking levels, and accepted models.dev divergences.
 ---
 
 # Keep the model data current
@@ -80,6 +80,4 @@ The existing `api`, `plan_context_window`, and `supports_thinking` values reprod
 
 Run `make build` after each provider edit, then `make check`. Commit the provider and its generated files together. Use one commit per provider, with every source URL in the body. Decision models count as a provider. Commit the reviewed catalog import separately. Acceptance-only changes need no snapshot rebuild but must pass `make check`.
 
-Run `make test` before opening a PR. Run `make audit OUT=reports/<run date>-after.md` for a follow-up comparison. Neither the report nor downloaded `.tools/` files are committed. This repository does not update Caudra release notes or generated application docs.
-
-The model-watch automation pushes only its `model-watch/<UTC run date>` branch and opens or updates a PR with the complete report as its body. It never pushes main, force-pushes, or merges the PR.
+Run `make audit OUT=reports/<run date>-after.md` for a follow-up comparison. Neither the report nor downloaded `.tools/` files are committed. This repository does not update Caudra release notes or generated application docs.

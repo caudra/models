@@ -1,11 +1,10 @@
 version = 2
 
-# model-watch runs on autopilot and reads untrusted provider pages. Its only
-# push is the run branch. Branch protection on main and a token without merge
-# or bypass rights remain the real guard; these rules stop the obvious forms
-# before they reach GitHub.
+# Sessions here read untrusted provider pages. Branch protection on main and a
+# token without merge or bypass rights are the real guard. These rules stop the
+# obvious forms of pushing main, force pushing, deleting and merging before they
+# reach GitHub.
 [shell]
-allow = ["git push --set-upstream origin HEAD:refs/heads/model-watch/*"]
 ask = ["git push *"]
 deny = [
     "git push",

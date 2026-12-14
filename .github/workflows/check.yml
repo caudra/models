@@ -26,4 +26,3 @@ jobs:
       - run: make check
         env:
           PUBLISHED_REF: ${{ github.event_name == 'push' && github.event.before || 'origin/main' }}
-      - run: make test

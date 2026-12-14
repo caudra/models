@@ -1,8 +1,8 @@
 {
   "$schema": "schema.json",
   "format": 1,
-  "updated_at": "2026-12-11T22:26:27.097387817Z",
-  "content_sha256": "9230ab5579a97f18f98d26ee3270cf47d58fc2a5f53591080871eba1f9c718d2",
+  "updated_at": "2026-12-14T18:26:04.946714161Z",
+  "content_sha256": "b9eacc208f59e6d8308cc62e3e0bc7c61f4ef3e429a87941ab9f0625db442fdb",
   "providers": [
     {
       "slug": "anthropic",
@@ -15197,43 +15197,6 @@
           "last_updated": "2024-07-18",
           "tool_call": true
         },
-        "openai/gpt-5": {
-          "limit": {
-            "context": 400000,
-            "input": 272000,
-            "output": 128000
-          },
-          "cost": {
-            "input": 1.25,
-            "output": 10.0,
-            "cache_read": 0.125
-          },
-          "attachment": true,
-          "reasoning": true,
-          "modalities": {
-            "input": [
-              "text",
-              "image"
-            ],
-            "output": [
-              "text"
-            ]
-          },
-          "reasoning_options": [
-            {
-              "type": "effort",
-              "values": [
-                "minimal",
-                "low",
-                "medium",
-                "high"
-              ]
-            }
-          ],
-          "release_date": "2025-08-07",
-          "last_updated": "2025-08-07",
-          "tool_call": true
-        },
         "openai/gpt-5-1": {
           "limit": {
             "context": 400000,
@@ -15382,113 +15345,6 @@
           ],
           "release_date": "2026-04-23",
           "last_updated": "2026-04-23",
-          "tool_call": true
-        },
-        "openai/gpt-5-mini": {
-          "limit": {
-            "context": 400000,
-            "input": 272000,
-            "output": 128000
-          },
-          "cost": {
-            "input": 0.25,
-            "output": 2.0,
-            "cache_read": 0.025
-          },
-          "attachment": true,
-          "reasoning": true,
-          "modalities": {
-            "input": [
-              "text",
-              "image"
-            ],
-            "output": [
-              "text"
-            ]
-          },
-          "reasoning_options": [
-            {
-              "type": "effort",
-              "values": [
-                "minimal",
-                "low",
-                "medium",
-                "high"
-              ]
-            }
-          ],
-          "release_date": "2025-08-07",
-          "last_updated": "2025-08-07",
-          "tool_call": true
-        },
-        "openai/gpt-5-nano": {
-          "limit": {
-            "context": 400000,
-            "input": 272000,
-            "output": 128000
-          },
-          "cost": {
-            "input": 0.05,
-            "output": 0.4,
-            "cache_read": 0.005
-          },
-          "attachment": true,
-          "reasoning": true,
-          "modalities": {
-            "input": [
-              "text",
-              "image"
-            ],
-            "output": [
-              "text"
-            ]
-          },
-          "reasoning_options": [
-            {
-              "type": "effort",
-              "values": [
-                "minimal",
-                "low",
-                "medium",
-                "high"
-              ]
-            }
-          ],
-          "release_date": "2025-08-07",
-          "last_updated": "2025-08-07",
-          "tool_call": true
-        },
-        "openai/gpt-5-pro": {
-          "limit": {
-            "context": 400000,
-            "input": 272000,
-            "output": 272000
-          },
-          "cost": {
-            "input": 15.87,
-            "output": 126.96
-          },
-          "attachment": true,
-          "reasoning": true,
-          "modalities": {
-            "input": [
-              "text",
-              "image"
-            ],
-            "output": [
-              "text"
-            ]
-          },
-          "reasoning_options": [
-            {
-              "type": "effort",
-              "values": [
-                "high"
-              ]
-            }
-          ],
-          "release_date": "2025-10-06",
-          "last_updated": "2025-10-06",
           "tool_call": true
         },
         "openai/gpt-5.1-codex-max": {
@@ -17293,6 +17149,185 @@
       "npm": "@ai-sdk/openai-compatible",
       "api": "https://api.aixy-gateway.com/v1",
       "models": {
+        "alibaba/qwen3.8-flash": {
+          "limit": {
+            "context": 1000000,
+            "output": 131072
+          },
+          "cost": {
+            "input": 0.15,
+            "output": 0.47,
+            "cache_read": 0.016,
+            "cache_write": 0.2
+          },
+          "attachment": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image",
+              "video"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "reasoning_options": [
+            {
+              "type": "toggle"
+            },
+            {
+              "type": "effort",
+              "values": [
+                "low",
+                "medium",
+                "xhigh"
+              ]
+            },
+            {
+              "type": "budget_tokens",
+              "max": 262144
+            }
+          ],
+          "release_date": "2026-08-26",
+          "last_updated": "2026-08-26",
+          "tool_call": true
+        },
+        "alibaba/qwen3.8-max": {
+          "limit": {
+            "context": 1000000,
+            "output": 131072
+          },
+          "cost": {
+            "input": 2.0,
+            "output": 6.0,
+            "cache_read": 0.25,
+            "cache_write": 2.5
+          },
+          "attachment": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image",
+              "video",
+              "pdf"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "reasoning_options": [
+            {
+              "type": "toggle"
+            },
+            {
+              "type": "effort",
+              "values": [
+                "low",
+                "medium",
+                "xhigh"
+              ]
+            },
+            {
+              "type": "budget_tokens",
+              "min": 0,
+              "max": 262144
+            }
+          ],
+          "release_date": "2026-08-03",
+          "last_updated": "2026-08-03",
+          "tool_call": true
+        },
+        "alibaba/qwen4-35b-a3b": {
+          "limit": {
+            "context": 1000000,
+            "input": 991808,
+            "output": 262144
+          },
+          "cost": {
+            "input": 0.06,
+            "output": 0.36,
+            "cache_read": 0.003,
+            "cache_write": 0.075
+          },
+          "attachment": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image",
+              "video"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "reasoning_options": [
+            {
+              "type": "effort",
+              "values": [
+                "none",
+                "low",
+                "high",
+                "xhigh"
+              ]
+            },
+            {
+              "type": "budget_tokens",
+              "min": 1,
+              "max": 262144
+            }
+          ],
+          "release_date": "2026-12-04",
+          "last_updated": "2026-12-04",
+          "tool_call": true
+        },
+        "alibaba/qwen4-max": {
+          "limit": {
+            "context": 1000000,
+            "input": 991808,
+            "output": 262144
+          },
+          "cost": {
+            "input": 1.5,
+            "output": 4.5,
+            "cache_read": 0.075,
+            "cache_write": 1.875
+          },
+          "attachment": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image",
+              "video",
+              "pdf"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "reasoning_options": [
+            {
+              "type": "effort",
+              "values": [
+                "none",
+                "low",
+                "high",
+                "xhigh"
+              ]
+            },
+            {
+              "type": "budget_tokens",
+              "min": 1,
+              "max": 262144
+            }
+          ],
+          "release_date": "2026-11-16",
+          "last_updated": "2026-11-16",
+          "tool_call": true
+        },
         "anthropic/claude-fable-5-1": {
           "limit": {
             "context": 1000000,
@@ -17465,6 +17500,81 @@
           ],
           "release_date": "2026-09-28",
           "last_updated": "2026-09-28",
+          "tool_call": true
+        },
+        "deepseek/deepseek-flash": {
+          "limit": {
+            "context": 1048576,
+            "output": 393216
+          },
+          "cost": {
+            "input": 0.15,
+            "output": 0.6,
+            "cache_read": 0.003
+          },
+          "attachment": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "reasoning_options": [
+            {
+              "type": "toggle"
+            },
+            {
+              "type": "effort",
+              "values": [
+                "low",
+                "high",
+                "max"
+              ]
+            }
+          ],
+          "release_date": "2026-10-17",
+          "last_updated": "2026-10-17",
+          "tool_call": true
+        },
+        "deepseek/deepseek-v4-pro": {
+          "limit": {
+            "context": 1048576,
+            "output": 393216
+          },
+          "cost": {
+            "input": 0.66,
+            "output": 1.98,
+            "cache_read": 0.022
+          },
+          "attachment": false,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "reasoning_options": [
+            {
+              "type": "toggle"
+            },
+            {
+              "type": "effort",
+              "values": [
+                "low",
+                "high",
+                "max"
+              ]
+            }
+          ],
+          "release_date": "2026-08-13",
+          "last_updated": "2026-08-22",
           "tool_call": true
         },
         "gemini/gemini-3.8-flash": {
@@ -20160,7 +20270,8 @@
           "modalities": {
             "input": [
               "text",
-              "image"
+              "image",
+              "video"
             ],
             "output": [
               "text"
@@ -25482,6 +25593,41 @@
           "last_updated": "2026-04-02",
           "tool_call": true
         },
+        "Hy4-flash": {
+          "limit": {
+            "context": 1048320,
+            "input": 983040,
+            "output": 65536
+          },
+          "cost": {
+            "input": 0.0,
+            "output": 0.0,
+            "cache_read": 0.0
+          },
+          "attachment": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "reasoning_options": [
+            {
+              "type": "effort",
+              "values": [
+                "none",
+                "high"
+              ]
+            }
+          ],
+          "release_date": "2026-11-16",
+          "last_updated": "2026-11-16",
+          "tool_call": true
+        },
         "MiMo-V2.6-Flash": {
           "limit": {
             "context": 1048576,
@@ -28438,7 +28584,7 @@
         "deepseek-ai/DeepSeek-V4-Pro-0813": {
           "limit": {
             "context": 1048576,
-            "output": 262144
+            "output": 384000
           },
           "cost": {
             "input": 1.32,
@@ -28623,7 +28769,7 @@
         "meta-models/muse-spark-open": {
           "limit": {
             "context": 1048576,
-            "output": 1048576
+            "output": 131072
           },
           "cost": {
             "input": 1.25,
@@ -28660,7 +28806,7 @@
         "moonshotai/Kimi-K3": {
           "limit": {
             "context": 1048576,
-            "output": 262144
+            "output": 131072
           },
           "cost": {
             "input": 3.0,
@@ -28697,7 +28843,7 @@
         "moonshotai/Kimi-K3.1-Pro": {
           "limit": {
             "context": 1048576,
-            "output": 1048576
+            "output": 131072
           },
           "cost": {
             "input": 2.0,
@@ -28875,7 +29021,7 @@
         "zai-org/GLM-5.2": {
           "limit": {
             "context": 1048576,
-            "output": 262144
+            "output": 131072
           },
           "cost": {
             "input": 1.4,
@@ -28947,7 +29093,7 @@
         "zai-org/GLM-5.3": {
           "limit": {
             "context": 1048576,
-            "output": 262144
+            "output": 131072
           },
           "cost": {
             "input": 1.4,
@@ -28982,7 +29128,7 @@
         "zai-org/GLM-5.3-Fast": {
           "limit": {
             "context": 1048576,
-            "output": 262144
+            "output": 131072
           },
           "cost": {
             "input": 2.1,
@@ -29053,7 +29199,7 @@
         "zai-org/GLM-5.4": {
           "limit": {
             "context": 1048576,
-            "output": 262144
+            "output": 131072
           },
           "cost": {
             "input": 1.4,
@@ -30655,9 +30801,9 @@
             "output": 65536
           },
           "cost": {
-            "input": 0.039,
-            "output": 0.29,
-            "cache_read": 0.002925
+            "input": 0.029,
+            "output": 0.175,
+            "cache_read": 0.00145
           },
           "attachment": true,
           "reasoning": true,
@@ -32510,30 +32656,6 @@
           },
           "release_date": "2026-10-29",
           "last_updated": "2026-10-29",
-          "tool_call": false
-        },
-        "@cf/cloudflare/clef-2": {
-          "limit": {
-            "context": 65536,
-            "output": 65536
-          },
-          "cost": {
-            "input": 0.24,
-            "output": 0.0
-          },
-          "attachment": true,
-          "reasoning": false,
-          "modalities": {
-            "input": [
-              "text",
-              "image"
-            ],
-            "output": [
-              "text"
-            ]
-          },
-          "release_date": "2026-12-10",
-          "last_updated": "2026-12-10",
           "tool_call": false
         },
         "@cf/daily-co/phonellm-mini-alpha-2": {
@@ -35825,6 +35947,75 @@
           "last_updated": "2026-07-06",
           "tool_call": true
         },
+        "tencent/hy4": {
+          "limit": {
+            "context": 1024000,
+            "input": 983040,
+            "output": 65536
+          },
+          "cost": {
+            "input": 0.834,
+            "output": 2.501,
+            "cache_read": 0.042
+          },
+          "attachment": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "reasoning_options": [
+            {
+              "type": "effort",
+              "values": [
+                "high"
+              ]
+            }
+          ],
+          "release_date": "2026-11-04",
+          "last_updated": "2026-11-04",
+          "tool_call": true
+        },
+        "tencent/hy4-flash": {
+          "limit": {
+            "context": 1024000,
+            "input": 983040,
+            "output": 65536
+          },
+          "cost": {
+            "input": 0.07,
+            "output": 0.281,
+            "cache_read": 0.003
+          },
+          "attachment": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "reasoning_options": [
+            {
+              "type": "effort",
+              "values": [
+                "none",
+                "high"
+              ]
+            }
+          ],
+          "release_date": "2026-11-16",
+          "last_updated": "2026-11-16",
+          "tool_call": true
+        },
         "tencent/hy4-preview": {
           "limit": {
             "context": 1048576,
@@ -37172,8 +37363,8 @@
             "output": 384000
           },
           "cost": {
-            "input": 0.102,
-            "output": 0.613,
+            "input": 0.203,
+            "output": 0.609,
             "cache_read": 0.006
           },
           "attachment": true,
@@ -38775,13 +38966,13 @@
         },
         "kimi-k2.6": {
           "limit": {
-            "context": 256000,
+            "context": 262144,
             "output": 256000
           },
           "cost": {
-            "input": 0.475,
-            "output": 2.97,
-            "cache_read": 0.1
+            "input": 1.018,
+            "output": 4.288,
+            "cache_read": 0.164
           },
           "attachment": true,
           "reasoning": true,
@@ -38806,13 +38997,13 @@
         },
         "kimi-k2.7-code": {
           "limit": {
-            "context": 256000,
+            "context": 262144,
             "output": 256000
           },
           "cost": {
-            "input": 0.656,
-            "output": 3.3,
-            "cache_read": 0.18
+            "input": 0.643,
+            "output": 3.574,
+            "cache_read": 0.153
           },
           "attachment": true,
           "reasoning": true,
@@ -42268,6 +42459,56 @@
           "last_updated": "2026-11-17",
           "tool_call": true
         },
+        "openai/gpt-6.3-astra": {
+          "limit": {
+            "context": 1050000,
+            "input": 922000,
+            "output": 128000
+          },
+          "cost": {
+            "input": 8.0,
+            "output": 40.0,
+            "cache_read": 0.4,
+            "cache_write": 10.0,
+            "tiers": [
+              {
+                "input": 16.0,
+                "output": 60.0,
+                "cache_read": 0.8,
+                "cache_write": 20.0,
+                "tier": {
+                  "size": 272000
+                }
+              }
+            ]
+          },
+          "attachment": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "reasoning_options": [
+            {
+              "type": "effort",
+              "values": [
+                "low",
+                "medium",
+                "high",
+                "xhigh",
+                "max"
+              ]
+            }
+          ],
+          "release_date": "2026-12-11",
+          "last_updated": "2026-12-11",
+          "tool_call": true
+        },
         "qwen/qwen3.6-flash": {
           "limit": {
             "context": 1000000,
@@ -44888,6 +45129,43 @@
           "last_updated": "2026-10-17",
           "tool_call": true
         },
+        "databricks-deepseek-v4-1-flash-1017-fast": {
+          "limit": {
+            "context": 1000000,
+            "output": 384000
+          },
+          "cost": {
+            "input": 0.6,
+            "output": 2.4,
+            "cache_read": 0.014
+          },
+          "attachment": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "reasoning_options": [
+            {
+              "type": "effort",
+              "values": [
+                "none",
+                "low",
+                "high",
+                "xhigh",
+                "max"
+              ]
+            }
+          ],
+          "release_date": "2026-10-17",
+          "last_updated": "2026-10-17",
+          "tool_call": true
+        },
         "databricks-gemini-3-1-flash-lite": {
           "limit": {
             "context": 1048576,
@@ -45331,16 +45609,15 @@
           "last_updated": "2026-08-26",
           "tool_call": true
         },
-        "databricks-gpt-5": {
+        "databricks-glm-5-4": {
           "limit": {
-            "context": 400000,
-            "input": 272000,
-            "output": 128000
+            "context": 1048576,
+            "output": 262144
           },
           "cost": {
-            "input": 1.25,
-            "output": 10.0,
-            "cache_read": 0.125
+            "input": 1.4,
+            "output": 4.4,
+            "cache_read": 0.26
           },
           "attachment": true,
           "reasoning": true,
@@ -45357,16 +45634,14 @@
             {
               "type": "effort",
               "values": [
-                "minimal",
                 "low",
-                "medium",
-                "high"
+                "high",
+                "max"
               ]
             }
           ],
-          "release_date": "2025-08-07",
-          "last_updated": "2025-08-07",
-          "status": "deprecated",
+          "release_date": "2026-11-23",
+          "last_updated": "2026-11-23",
           "tool_call": true
         },
         "databricks-gpt-5-1": {
@@ -45841,82 +46116,6 @@
           ],
           "release_date": "2026-07-09",
           "last_updated": "2026-07-09",
-          "tool_call": true
-        },
-        "databricks-gpt-5-mini": {
-          "limit": {
-            "context": 400000,
-            "input": 272000,
-            "output": 128000
-          },
-          "cost": {
-            "input": 0.25,
-            "output": 2.0,
-            "cache_read": 0.025
-          },
-          "attachment": true,
-          "reasoning": true,
-          "modalities": {
-            "input": [
-              "text",
-              "image"
-            ],
-            "output": [
-              "text"
-            ]
-          },
-          "reasoning_options": [
-            {
-              "type": "effort",
-              "values": [
-                "minimal",
-                "low",
-                "medium",
-                "high"
-              ]
-            }
-          ],
-          "release_date": "2025-08-07",
-          "last_updated": "2025-08-07",
-          "status": "deprecated",
-          "tool_call": true
-        },
-        "databricks-gpt-5-nano": {
-          "limit": {
-            "context": 400000,
-            "input": 272000,
-            "output": 128000
-          },
-          "cost": {
-            "input": 0.05,
-            "output": 0.4,
-            "cache_read": 0.005
-          },
-          "attachment": true,
-          "reasoning": true,
-          "modalities": {
-            "input": [
-              "text",
-              "image"
-            ],
-            "output": [
-              "text"
-            ]
-          },
-          "reasoning_options": [
-            {
-              "type": "effort",
-              "values": [
-                "minimal",
-                "low",
-                "medium",
-                "high"
-              ]
-            }
-          ],
-          "release_date": "2025-08-07",
-          "last_updated": "2025-08-07",
-          "status": "deprecated",
           "tool_call": true
         },
         "databricks-gpt-6-1-sol": {
@@ -46395,6 +46594,42 @@
           "last_updated": "2026-10-23",
           "tool_call": true
         },
+        "databricks-kimi-k3-1-pro-fast": {
+          "limit": {
+            "context": 1048576,
+            "output": 1048576
+          },
+          "cost": {
+            "input": 4.0,
+            "output": 20.0,
+            "cache_read": 0.4
+          },
+          "attachment": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "reasoning_options": [
+            {
+              "type": "effort",
+              "values": [
+                "none",
+                "low",
+                "high",
+                "max"
+              ]
+            }
+          ],
+          "release_date": "2026-10-23",
+          "last_updated": "2026-10-23",
+          "tool_call": true
+        },
         "databricks-llama-4-maverick": {
           "limit": {
             "context": 1000000,
@@ -46760,8 +46995,8 @@
               ]
             }
           ],
-          "release_date": "2026-10-17",
-          "last_updated": "2026-10-17",
+          "release_date": "2026-12-14",
+          "last_updated": "2026-12-14",
           "tool_call": true
         },
         "deepseek-v4-flash": {
@@ -46798,8 +47033,8 @@
               ]
             }
           ],
-          "release_date": "2026-10-17",
-          "last_updated": "2026-10-17",
+          "release_date": "2026-12-14",
+          "last_updated": "2026-12-14",
           "status": "deprecated",
           "tool_call": true
         },
@@ -46837,8 +47072,8 @@
               ]
             }
           ],
-          "release_date": "2026-10-17",
-          "last_updated": "2026-10-17",
+          "release_date": "2026-12-14",
+          "last_updated": "2026-12-14",
           "status": "deprecated",
           "tool_call": true
         },
@@ -49550,6 +49785,54 @@
           ],
           "release_date": "2026-11-17",
           "last_updated": "2026-11-17",
+          "tool_call": true
+        },
+        "openai-gpt-6.3-astra": {
+          "limit": {
+            "context": 1050000,
+            "input": 922000,
+            "output": 128000
+          },
+          "cost": {
+            "input": 8.0,
+            "output": 40.0,
+            "cache_read": 0.4,
+            "tiers": [
+              {
+                "input": 16.0,
+                "output": 60.0,
+                "cache_read": 0.8,
+                "tier": {
+                  "size": 272000
+                }
+              }
+            ]
+          },
+          "attachment": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "reasoning_options": [
+            {
+              "type": "effort",
+              "values": [
+                "low",
+                "medium",
+                "high",
+                "xhigh",
+                "max"
+              ]
+            }
+          ],
+          "release_date": "2026-12-11",
+          "last_updated": "2026-12-11",
           "tool_call": true
         },
         "openai-gpt-image-1": {
@@ -53292,8 +53575,7 @@
         },
         "gpt-5-pro": {
           "limit": {
-            "context": 400000,
-            "input": 272000,
+            "context": 272000,
             "output": 272000
           },
           "cost": {
@@ -54231,6 +54513,56 @@
           "last_updated": "2026-09-22",
           "tool_call": true
         },
+        "gpt-6-luna-healthcare": {
+          "limit": {
+            "context": 1050000,
+            "input": 922000,
+            "output": 128000
+          },
+          "cost": {
+            "input": 0.1,
+            "output": 0.5,
+            "cache_read": 0.01,
+            "cache_write": 0.125,
+            "tiers": [
+              {
+                "input": 0.2,
+                "output": 0.75,
+                "cache_read": 0.02,
+                "cache_write": 0.25,
+                "tier": {
+                  "size": 272000
+                }
+              }
+            ]
+          },
+          "attachment": false,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "reasoning_options": [
+            {
+              "type": "effort",
+              "values": [
+                "none",
+                "low",
+                "medium",
+                "high",
+                "xhigh",
+                "max"
+              ]
+            }
+          ],
+          "release_date": "2026-12-11",
+          "last_updated": "2026-12-11",
+          "tool_call": false
+        },
         "gpt-6-sol": {
           "limit": {
             "context": 1050000,
@@ -54434,6 +54766,56 @@
           "last_updated": "2026-10-26",
           "tool_call": true
         },
+        "gpt-6.1-terra-healthcare": {
+          "limit": {
+            "context": 1050000,
+            "input": 922000,
+            "output": 128000
+          },
+          "cost": {
+            "input": 1.0,
+            "output": 5.0,
+            "cache_read": 0.05,
+            "cache_write": 1.25,
+            "tiers": [
+              {
+                "input": 2.0,
+                "output": 7.5,
+                "cache_read": 0.1,
+                "cache_write": 2.5,
+                "tier": {
+                  "size": 272000
+                }
+              }
+            ]
+          },
+          "attachment": false,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "reasoning_options": [
+            {
+              "type": "effort",
+              "values": [
+                "none",
+                "low",
+                "medium",
+                "high",
+                "xhigh",
+                "max"
+              ]
+            }
+          ],
+          "release_date": "2026-12-11",
+          "last_updated": "2026-12-11",
+          "tool_call": false
+        },
         "gpt-6.2-astra": {
           "limit": {
             "context": 1050000,
@@ -54635,6 +55017,107 @@
           "release_date": "2026-11-24",
           "last_updated": "2026-11-24",
           "tool_call": true
+        },
+        "gpt-6.3-astra": {
+          "limit": {
+            "context": 1050000,
+            "input": 922000,
+            "output": 128000
+          },
+          "cost": {
+            "input": 8.0,
+            "output": 40.0,
+            "cache_read": 0.4,
+            "cache_write": 10.0,
+            "tiers": [
+              {
+                "input": 16.0,
+                "output": 60.0,
+                "cache_read": 0.8,
+                "cache_write": 20.0,
+                "tier": {
+                  "size": 272000
+                }
+              }
+            ]
+          },
+          "attachment": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image",
+              "pdf",
+              "audio"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "reasoning_options": [
+            {
+              "type": "effort",
+              "values": [
+                "low",
+                "medium",
+                "high",
+                "xhigh",
+                "max"
+              ]
+            }
+          ],
+          "release_date": "2026-12-11",
+          "last_updated": "2026-12-11",
+          "tool_call": true
+        },
+        "gpt-6.3-astra-healthcare": {
+          "limit": {
+            "context": 1050000,
+            "input": 922000,
+            "output": 128000
+          },
+          "cost": {
+            "input": 8.0,
+            "output": 40.0,
+            "cache_read": 0.4,
+            "cache_write": 10.0,
+            "tiers": [
+              {
+                "input": 16.0,
+                "output": 60.0,
+                "cache_read": 0.8,
+                "cache_write": 20.0,
+                "tier": {
+                  "size": 272000
+                }
+              }
+            ]
+          },
+          "attachment": false,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "reasoning_options": [
+            {
+              "type": "effort",
+              "values": [
+                "low",
+                "medium",
+                "high",
+                "xhigh",
+                "max"
+              ]
+            }
+          ],
+          "release_date": "2026-12-11",
+          "last_updated": "2026-12-11",
+          "tool_call": false
         },
         "gpt-oss-120b": {
           "limit": {
@@ -55942,7 +56425,7 @@
         "magistral-medium-latest": {
           "limit": {
             "context": 262144,
-            "output": 16384
+            "output": 262144
           },
           "cost": {
             "input": 1.5,
@@ -55969,8 +56452,8 @@
               ]
             }
           ],
-          "release_date": "2025-03-17",
-          "last_updated": "2025-03-20",
+          "release_date": "2026-04-28",
+          "last_updated": "2026-04-28",
           "tool_call": true
         },
         "minimax-m2": {
@@ -56106,9 +56589,9 @@
             "output": 524288
           },
           "cost": {
-            "input": 0.075,
-            "output": 0.3,
-            "cache_read": 0.0075
+            "input": 0.135,
+            "output": 0.54,
+            "cache_read": 0.015
           },
           "attachment": true,
           "reasoning": true,
@@ -56399,7 +56882,7 @@
             "cache_read": 0.07
           },
           "attachment": true,
-          "reasoning": false,
+          "reasoning": true,
           "modalities": {
             "input": [
               "text",
@@ -56410,8 +56893,18 @@
               "text"
             ]
           },
-          "release_date": "2024-11-01",
-          "last_updated": "2025-12-02",
+          "reasoning_options": [
+            {
+              "type": "effort",
+              "values": [
+                "low",
+                "medium",
+                "high"
+              ]
+            }
+          ],
+          "release_date": "2026-10-05",
+          "last_updated": "2026-10-05",
           "tool_call": true
         },
         "mistral-medium-2604": {
@@ -57102,77 +57595,6 @@
           },
           "release_date": "2024-12-03",
           "last_updated": "2024-12-03",
-          "tool_call": true
-        },
-        "o3": {
-          "limit": {
-            "context": 200000,
-            "output": 100000
-          },
-          "cost": {
-            "input": 2.0,
-            "output": 8.0,
-            "cache_read": 0.5
-          },
-          "attachment": true,
-          "reasoning": true,
-          "modalities": {
-            "input": [
-              "text",
-              "image",
-              "pdf"
-            ],
-            "output": [
-              "text"
-            ]
-          },
-          "reasoning_options": [
-            {
-              "type": "effort",
-              "values": [
-                "low",
-                "medium",
-                "high"
-              ]
-            }
-          ],
-          "release_date": "2025-04-16",
-          "last_updated": "2025-04-16",
-          "tool_call": true
-        },
-        "o3-pro": {
-          "limit": {
-            "context": 200000,
-            "output": 100000
-          },
-          "cost": {
-            "input": 20.0,
-            "output": 80.0
-          },
-          "attachment": true,
-          "reasoning": true,
-          "modalities": {
-            "input": [
-              "text",
-              "pdf",
-              "image"
-            ],
-            "output": [
-              "text"
-            ]
-          },
-          "reasoning_options": [
-            {
-              "type": "effort",
-              "values": [
-                "low",
-                "medium",
-                "high"
-              ]
-            }
-          ],
-          "release_date": "2025-06-10",
-          "last_updated": "2025-06-10",
           "tool_call": true
         },
         "palmyra-vision-7b": {
@@ -65516,7 +65938,6 @@
           ],
           "release_date": "2026-06-04",
           "last_updated": "2026-06-04",
-          "status": "deprecated",
           "tool_call": true
         },
         "accounts/fireworks/models/nemotron-lightning-3p5-30b-a3b": {
@@ -65546,7 +65967,6 @@
           ],
           "release_date": "2026-08-11",
           "last_updated": "2026-08-11",
-          "status": "deprecated",
           "tool_call": true
         },
         "accounts/fireworks/models/qwen3p8-2p4t-a95b": {
@@ -67171,7 +67591,6 @@
           ],
           "release_date": "2026-06-04",
           "last_updated": "2026-06-04",
-          "status": "deprecated",
           "tool_call": true
         },
         "accounts/fireworks/routers/nemotron-lightning-3p5-30b-a3b-spot": {
@@ -67201,7 +67620,6 @@
           ],
           "release_date": "2026-08-11",
           "last_updated": "2026-08-11",
-          "status": "deprecated",
           "tool_call": true
         },
         "accounts/fireworks/routers/qwen-max-latest": {
@@ -70522,6 +70940,58 @@
           ],
           "release_date": "2026-11-17",
           "last_updated": "2026-11-17",
+          "tool_call": true
+        },
+        "gpt-6.3-astra": {
+          "limit": {
+            "context": 1050000,
+            "input": 922000,
+            "output": 128000
+          },
+          "cost": {
+            "input": 8.0,
+            "output": 40.0,
+            "cache_read": 0.4,
+            "cache_write": 10.0,
+            "tiers": [
+              {
+                "input": 16.0,
+                "output": 60.0,
+                "cache_read": 0.8,
+                "cache_write": 20.0,
+                "tier": {
+                  "size": 272000
+                }
+              }
+            ]
+          },
+          "provider": {},
+          "attachment": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image",
+              "pdf"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "reasoning_options": [
+            {
+              "type": "effort",
+              "values": [
+                "low",
+                "medium",
+                "high",
+                "xhigh",
+                "max"
+              ]
+            }
+          ],
+          "release_date": "2026-12-11",
+          "last_updated": "2026-12-11",
           "tool_call": true
         },
         "grok-4.5": {
@@ -77520,9 +77990,9 @@
             "output": 524288
           },
           "cost": {
-            "input": 0.05,
-            "output": 0.12,
-            "cache_read": 0.04
+            "input": 0.09,
+            "output": 0.45,
+            "cache_read": 0.0075
           },
           "attachment": true,
           "reasoning": true,
@@ -77653,8 +78123,8 @@
             "output": 32768
           },
           "cost": {
-            "input": 0.12,
-            "output": 0.24
+            "input": 0.18,
+            "output": 0.36
           },
           "attachment": false,
           "reasoning": true,
@@ -78412,9 +78882,9 @@
             "output": 131072
           },
           "cost": {
-            "input": 0.3,
-            "output": 0.27,
-            "cache_read": 0.02
+            "input": 0.25,
+            "output": 0.28,
+            "cache_read": 0.04
           },
           "attachment": true,
           "reasoning": true,
@@ -78713,9 +79183,9 @@
             "output": 393216
           },
           "cost": {
-            "input": 0.62375,
-            "output": 1.5016,
-            "cache_read": 0.22
+            "input": 0.82317,
+            "output": 1.5534,
+            "cache_read": 0.2
           },
           "attachment": false,
           "reasoning": true,
@@ -78818,9 +79288,9 @@
             "output": 384000
           },
           "cost": {
-            "input": 0.026,
-            "output": 0.26,
-            "cache_read": 0.0013
+            "input": 0.08,
+            "output": 0.1,
+            "cache_read": 0.006
           },
           "attachment": true,
           "reasoning": true,
@@ -78846,6 +79316,42 @@
           ],
           "release_date": "2026-10-17",
           "last_updated": "2026-10-17",
+          "tool_call": true
+        },
+        "deepseek-ai/DeepSeek-V4.1-Flash-1214": {
+          "limit": {
+            "context": 1048576,
+            "output": 384000
+          },
+          "cost": {
+            "input": 0.018,
+            "output": 0.45,
+            "cache_read": 0.0135
+          },
+          "attachment": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "reasoning_options": [
+            {
+              "type": "effort",
+              "values": [
+                "none",
+                "low",
+                "high",
+                "max"
+              ]
+            }
+          ],
+          "release_date": "2026-12-14",
+          "last_updated": "2026-12-14",
           "tool_call": true
         },
         "dphn/Dolphin-Mistral-24B-Venice-Edition": {
@@ -79313,9 +79819,9 @@
             "output": 131072
           },
           "cost": {
-            "input": 0.25,
-            "output": 1.1,
-            "cache_read": 0.03
+            "input": 0.13,
+            "output": 0.9,
+            "cache_read": 0.02
           },
           "attachment": true,
           "reasoning": true,
@@ -79521,9 +80027,9 @@
             "output": 1048576
           },
           "cost": {
-            "input": 0.45,
-            "output": 3.5,
-            "cache_read": 0.3
+            "input": 1.5,
+            "output": 7.5,
+            "cache_read": 0.15
           },
           "attachment": true,
           "reasoning": true,
@@ -79687,8 +80193,8 @@
             "output": 262144
           },
           "cost": {
-            "input": 0.025,
-            "output": 0.1,
+            "input": 0.02,
+            "output": 0.09,
             "cache_read": 0.005
           },
           "attachment": false,
@@ -80295,7 +80801,7 @@
           },
           "cost": {
             "input": 0.0356,
-            "output": 0.0784,
+            "output": 0.0815,
             "cache_read": 0.03
           },
           "attachment": true,
@@ -83819,7 +84325,7 @@
           },
           "cost": {
             "input": 0.9975,
-            "output": 4.2,
+            "output": 3.5,
             "cache_read": 0.16,
             "cache_write": 0.0
           },
@@ -83873,8 +84379,8 @@
           },
           "cost": {
             "input": 0.8,
-            "output": 2.47,
-            "cache_read": 0.0903,
+            "output": 2.6,
+            "cache_read": 0.0974,
             "cache_write": 0.0
           },
           "attachment": false,
@@ -83909,7 +84415,7 @@
           "cost": {
             "input": 0.12,
             "output": 0.5,
-            "cache_read": 0.04,
+            "cache_read": 0.03,
             "cache_write": 0.0
           },
           "attachment": false,
@@ -87951,11 +88457,10 @@
           "reasoning": true,
           "modalities": {
             "input": [
-              "text",
               "image",
-              "video",
-              "audio",
-              "pdf"
+              "pdf",
+              "text",
+              "video"
             ],
             "output": [
               "text"
@@ -88506,6 +89011,47 @@
           ],
           "release_date": "2026-11-17",
           "last_updated": "2026-11-17",
+          "tool_call": true
+        },
+        "gpt-6-3-astra": {
+          "limit": {
+            "context": 1050000,
+            "input": 922000,
+            "output": 128000
+          },
+          "cost": {
+            "input": 7.78,
+            "output": 38.89,
+            "cache_read": 0.3889,
+            "cache_write": 7.78
+          },
+          "attachment": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image",
+              "pdf",
+              "audio"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "reasoning_options": [
+            {
+              "type": "effort",
+              "values": [
+                "low",
+                "medium",
+                "high",
+                "xhigh",
+                "max"
+              ]
+            }
+          ],
+          "release_date": "2026-12-11",
+          "last_updated": "2026-12-11",
           "tool_call": true
         },
         "gpt-6-astra": {
@@ -89354,7 +89900,8 @@
           "modalities": {
             "input": [
               "text",
-              "image"
+              "image",
+              "video"
             ],
             "output": [
               "text"
@@ -92192,9 +92739,9 @@
             "output": 393216
           },
           "cost": {
-            "input": 0.61361,
-            "output": 1.5016,
-            "cache_read": 0.22
+            "input": 0.81303,
+            "output": 1.5534,
+            "cache_read": 0.2
           },
           "attachment": false,
           "reasoning": true,
@@ -92294,7 +92841,7 @@
         "deepseek/deepseek-v4.1-flash-1017": {
           "limit": {
             "context": 1048576,
-            "output": 384000
+            "output": 393216
           },
           "cost": {
             "input": 0.3,
@@ -94895,8 +95442,8 @@
             "output": 16384
           },
           "cost": {
-            "input": 0.144,
-            "output": 0.144
+            "input": 0.18,
+            "output": 0.18
           },
           "attachment": true,
           "reasoning": false,
@@ -95036,12 +95583,12 @@
         "meta/muse-glimmer-30b": {
           "limit": {
             "context": 131072,
-            "output": 16384
+            "output": 131072
           },
           "cost": {
-            "input": 0.25,
-            "output": 1.1,
-            "cache_read": 0.03
+            "input": 0.13,
+            "output": 0.9,
+            "cache_read": 0.02
           },
           "attachment": true,
           "reasoning": true,
@@ -95507,9 +96054,9 @@
             "output": 524288
           },
           "cost": {
-            "input": 0.05,
-            "output": 0.12,
-            "cache_read": 0.04
+            "input": 0.09,
+            "output": 0.45,
+            "cache_read": 0.0075
           },
           "attachment": true,
           "reasoning": true,
@@ -96692,13 +97239,13 @@
         },
         "nvidia/nemotron-3.5-lightning": {
           "limit": {
-            "context": 262144,
+            "context": 1048576,
             "output": 262144
           },
           "cost": {
             "input": 0.02,
-            "output": 0.096,
-            "cache_read": 0.01
+            "output": 0.09,
+            "cache_read": 0.005
           },
           "attachment": false,
           "reasoning": true,
@@ -99438,6 +99985,87 @@
           "last_updated": "2026-11-17",
           "tool_call": true
         },
+        "openai/gpt-6.3-astra": {
+          "limit": {
+            "context": 1050000,
+            "input": 922000,
+            "output": 128000
+          },
+          "cost": {
+            "input": 8.0,
+            "output": 40.0,
+            "cache_read": 0.4,
+            "cache_write": 10.0
+          },
+          "attachment": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image",
+              "pdf",
+              "audio"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "reasoning_options": [
+            {
+              "type": "effort",
+              "values": [
+                "low",
+                "medium",
+                "high",
+                "xhigh",
+                "max"
+              ]
+            }
+          ],
+          "release_date": "2026-12-11",
+          "last_updated": "2026-12-11",
+          "tool_call": true
+        },
+        "openai/gpt-6.3-astra-fast": {
+          "limit": {
+            "context": 1050000,
+            "input": 922000,
+            "output": 128000
+          },
+          "cost": {
+            "input": 16.0,
+            "output": 80.0,
+            "cache_read": 0.8,
+            "cache_write": 20.0
+          },
+          "attachment": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image",
+              "pdf"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "reasoning_options": [
+            {
+              "type": "effort",
+              "values": [
+                "low",
+                "medium",
+                "high",
+                "xhigh",
+                "max"
+              ]
+            }
+          ],
+          "release_date": "2026-12-11",
+          "last_updated": "2026-12-11",
+          "tool_call": true
+        },
         "openai/gpt-audio": {
           "limit": {
             "context": 128000,
@@ -99916,8 +100544,8 @@
             "output": 1048576
           },
           "cost": {
-            "input": 0.25,
-            "output": 1.0,
+            "input": 0.07,
+            "output": 0.5,
             "cache_read": 0.03
           },
           "attachment": true,
@@ -100666,8 +101294,8 @@
         },
         "qwen/qwen3-vl-235b-a22b-instruct": {
           "limit": {
-            "context": 131072,
-            "output": 32768
+            "context": 262144,
+            "output": 16384
           },
           "cost": {
             "input": 0.2,
@@ -100879,8 +101507,8 @@
         },
         "qwen/qwen3.5-397b-a17b": {
           "limit": {
-            "context": 262144,
-            "output": 81920
+            "context": 256000,
+            "output": 64000
           },
           "cost": {
             "input": 0.36,
@@ -100918,9 +101546,9 @@
             "output": 40960
           },
           "cost": {
-            "input": 0.041,
-            "output": 0.06,
-            "cache_read": 0.037
+            "input": 0.0425,
+            "output": 0.0625,
+            "cache_read": 0.03825
           },
           "attachment": true,
           "reasoning": true,
@@ -101136,7 +101764,7 @@
         "qwen/qwen3.6-27b": {
           "limit": {
             "context": 262144,
-            "output": 65536
+            "output": 81920
           },
           "cost": {
             "input": 0.249,
@@ -101451,8 +102079,8 @@
         },
         "qwen/qwen3.8-27b": {
           "limit": {
-            "context": 262144,
-            "output": 65536
+            "context": 1000000,
+            "output": 131072
           },
           "cost": {
             "input": 0.035,
@@ -101753,9 +102381,9 @@
             "output": 65536
           },
           "cost": {
-            "input": 0.039,
-            "output": 0.29,
-            "cache_read": 0.002925
+            "input": 0.029,
+            "output": 0.175,
+            "cache_read": 0.00145
           },
           "attachment": true,
           "reasoning": true,
@@ -102587,9 +103215,9 @@
             "output": 4194304
           },
           "cost": {
-            "input": 0.0,
-            "output": 0.0,
-            "cache_read": 0.0
+            "input": 0.1,
+            "output": 0.5,
+            "cache_read": 0.01
           },
           "attachment": true,
           "reasoning": true,
@@ -102898,8 +103526,8 @@
         },
         "thinkingmachines/inkling": {
           "limit": {
-            "context": 524288,
-            "output": 524288
+            "context": 1048576,
+            "output": 262144
           },
           "cost": {
             "input": 1.2,
@@ -103153,8 +103781,44 @@
               ]
             }
           ],
-          "release_date": "2026-11-24",
-          "last_updated": "2026-11-24",
+          "release_date": "2026-12-03",
+          "last_updated": "2026-12-03",
+          "tool_call": true
+        },
+        "upstage/solar-mini-4-5-free": {
+          "limit": {
+            "context": 524288,
+            "output": 131072
+          },
+          "cost": {
+            "input": 0.0,
+            "output": 0.0,
+            "cache_read": 0.0,
+            "cache_write": 0.0
+          },
+          "attachment": false,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "reasoning_options": [
+            {
+              "type": "effort",
+              "values": [
+                "none",
+                "low",
+                "medium",
+                "high"
+              ]
+            }
+          ],
+          "release_date": "2026-12-03",
+          "last_updated": "2026-12-03",
           "tool_call": true
         },
         "upstage/solar-pro-4-contributor": {
@@ -103954,9 +104618,9 @@
             "output": 131072
           },
           "cost": {
-            "input": 0.4,
-            "output": 1.75,
-            "cache_read": 0.08
+            "input": 0.6,
+            "output": 2.2,
+            "cache_read": 0.11
           },
           "attachment": false,
           "reasoning": true,
@@ -104120,9 +104784,9 @@
             "output": 131072
           },
           "cost": {
-            "input": 0.9394,
-            "output": 2.9524,
-            "cache_read": 0.17446
+            "input": 1.4,
+            "output": 4.4,
+            "cache_read": 0.26
           },
           "attachment": false,
           "reasoning": true,
@@ -104494,6 +105158,39 @@
           ],
           "release_date": "2026-09-23",
           "last_updated": "2026-09-23",
+          "tool_call": true
+        },
+        "z-ai/glm-5.3:free": {
+          "limit": {
+            "context": 1048576,
+            "output": 131072
+          },
+          "cost": {
+            "input": 0.0,
+            "output": 0.0
+          },
+          "attachment": false,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "reasoning_options": [
+            {
+              "type": "effort",
+              "values": [
+                "low",
+                "high",
+                "max"
+              ]
+            }
+          ],
+          "release_date": "2026-08-14",
+          "last_updated": "2026-08-14",
           "tool_call": true
         },
         "z-ai/glm-5.4": {
@@ -105104,8 +105801,8 @@
         },
         "~moonshotai/kimi-pro-latest": {
           "limit": {
-            "context": 1048576,
-            "output": 943718
+            "context": 770000,
+            "output": 693000
           },
           "cost": {
             "input": 4.0,
@@ -105157,7 +105854,8 @@
             "input": [
               "pdf",
               "image",
-              "text"
+              "text",
+              "audio"
             ],
             "output": [
               "text"
@@ -105463,6 +106161,40 @@
               "text",
               "image",
               "video"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "reasoning_options": [
+            {
+              "type": "effort",
+              "values": [
+                "low",
+                "high",
+                "max"
+              ]
+            }
+          ],
+          "release_date": "2026-08-19",
+          "last_updated": "2026-08-19",
+          "tool_call": true
+        },
+        "~z-ai/glm-latest:free": {
+          "limit": {
+            "context": 1048576,
+            "output": 943718
+          },
+          "cost": {
+            "input": 1.4,
+            "output": 4.4,
+            "cache_read": 0.26
+          },
+          "attachment": false,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text"
             ],
             "output": [
               "text"
@@ -109193,7 +109925,7 @@
         "glm-5.3-flashx": {
           "limit": {
             "context": 1048576,
-            "output": 1000000
+            "output": 131072
           },
           "cost": {
             "input": 0.37,
@@ -110568,6 +111300,47 @@
           ],
           "release_date": "2026-11-17",
           "last_updated": "2026-11-17",
+          "tool_call": true
+        },
+        "gpt-6.3-astra": {
+          "limit": {
+            "context": 1050000,
+            "input": 922000,
+            "output": 128000
+          },
+          "cost": {
+            "input": 8.0,
+            "output": 40.0,
+            "cache_read": 0.4,
+            "cache_write": 10.0
+          },
+          "attachment": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image",
+              "pdf",
+              "audio"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "reasoning_options": [
+            {
+              "type": "effort",
+              "values": [
+                "low",
+                "medium",
+                "high",
+                "xhigh",
+                "max"
+              ]
+            }
+          ],
+          "release_date": "2026-12-11",
+          "last_updated": "2026-12-11",
           "tool_call": true
         },
         "gpt-live-transcribe": {
@@ -112572,7 +113345,7 @@
             "output": 2.1
           },
           "attachment": true,
-          "reasoning": false,
+          "reasoning": true,
           "modalities": {
             "input": [
               "text",
@@ -112582,8 +113355,18 @@
               "text"
             ]
           },
-          "release_date": "2024-11-01",
-          "last_updated": "2025-12-02",
+          "reasoning_options": [
+            {
+              "type": "effort",
+              "values": [
+                "low",
+                "medium",
+                "high"
+              ]
+            }
+          ],
+          "release_date": "2026-10-05",
+          "last_updated": "2026-10-05",
           "tool_call": true
         },
         "mistral-medium-3-5": {
@@ -113212,7 +113995,7 @@
             "output": 0.1824
           },
           "attachment": false,
-          "reasoning": false,
+          "reasoning": true,
           "modalities": {
             "input": [
               "text"
@@ -113221,6 +114004,7 @@
               "text"
             ]
           },
+          "reasoning_options": [],
           "release_date": "2025-04-28",
           "last_updated": "2025-04-28",
           "tool_call": true
@@ -121314,9 +122098,9 @@
             "output": 262144
           },
           "cost": {
-            "input": 0.285,
-            "output": 1.14,
-            "cache_read": 0.0057
+            "input": 0.1425,
+            "output": 0.57,
+            "cache_read": 0.00285
           },
           "attachment": true,
           "reasoning": true,
@@ -121353,9 +122137,9 @@
             "output": 262144
           },
           "cost": {
-            "input": 0.285,
-            "output": 1.14,
-            "cache_read": 0.0057
+            "input": 0.1425,
+            "output": 0.57,
+            "cache_read": 0.00285
           },
           "attachment": true,
           "reasoning": true,
@@ -126049,6 +126833,43 @@
           "last_updated": "2026-08-26",
           "tool_call": true
         },
+        "mistral/glm-5.4": {
+          "limit": {
+            "context": 1048576,
+            "output": 131072
+          },
+          "cost": {
+            "input": 1.4,
+            "output": 4.4,
+            "cache_read": 0.14
+          },
+          "attachment": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image",
+              "video",
+              "pdf"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "reasoning_options": [
+            {
+              "type": "effort",
+              "values": [
+                "low",
+                "high",
+                "max"
+              ]
+            }
+          ],
+          "release_date": "2026-11-23",
+          "last_updated": "2026-11-23",
+          "tool_call": true
+        },
         "mistral/ministral-14b-2512": {
           "limit": {
             "context": 262144,
@@ -126200,8 +127021,8 @@
               ]
             }
           ],
-          "release_date": "2024-11-01",
-          "last_updated": "2025-12-02",
+          "release_date": "2026-10-05",
+          "last_updated": "2026-10-05",
           "tool_call": true
         },
         "mistral/mistral-medium-3-5": {
@@ -128814,6 +129635,47 @@
           ],
           "release_date": "2026-11-17",
           "last_updated": "2026-11-17",
+          "tool_call": true
+        },
+        "openai/gpt-6.3-astra": {
+          "limit": {
+            "context": 1050000,
+            "input": 922000,
+            "output": 128000
+          },
+          "cost": {
+            "input": 8.0,
+            "output": 40.0,
+            "cache_read": 0.4,
+            "cache_write": 10.0
+          },
+          "attachment": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image",
+              "pdf",
+              "audio"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "reasoning_options": [
+            {
+              "type": "effort",
+              "values": [
+                "low",
+                "medium",
+                "high",
+                "xhigh",
+                "max"
+              ]
+            }
+          ],
+          "release_date": "2026-12-11",
+          "last_updated": "2026-12-11",
           "tool_call": true
         },
         "openai/gpt-live-transcribe": {
@@ -137310,6 +138172,44 @@
       "npm": "@ai-sdk/anthropic",
       "api": "https://api.minimax.io/anthropic/v1",
       "models": {
+        "DeepSeek-Flash": {
+          "limit": {
+            "context": 1000000,
+            "output": 393216
+          },
+          "cost": {
+            "input": 0.15,
+            "output": 0.6,
+            "cache_read": 0.003
+          },
+          "attachment": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "reasoning_options": [
+            {
+              "type": "toggle"
+            },
+            {
+              "type": "effort",
+              "values": [
+                "low",
+                "high",
+                "max"
+              ]
+            }
+          ],
+          "release_date": "2026-12-14",
+          "last_updated": "2026-12-14",
+          "tool_call": true
+        },
         "MiniMax-M2": {
           "limit": {
             "context": 204800,
@@ -137564,7 +138464,8 @@
           "modalities": {
             "input": [
               "text",
-              "image"
+              "image",
+              "video"
             ],
             "output": [
               "text"
@@ -137585,6 +138486,44 @@
           "release_date": "2026-12-03",
           "last_updated": "2026-12-03",
           "tool_call": true
+        },
+        "MiniMax-M4-Highspeed": {
+          "limit": {
+            "context": 1000000,
+            "output": 262144
+          },
+          "cost": {
+            "input": 1.6,
+            "output": 6.2,
+            "cache_read": 0.1
+          },
+          "attachment": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image",
+              "video"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "reasoning_options": [
+            {
+              "type": "effort",
+              "values": [
+                "low",
+                "medium",
+                "high",
+                "xhigh",
+                "max"
+              ]
+            }
+          ],
+          "release_date": "2026-12-14",
+          "last_updated": "2026-12-14",
+          "tool_call": true
         }
       }
     },
@@ -137596,6 +138535,44 @@
       "npm": "@ai-sdk/anthropic",
       "api": "https://api.minimax.cn/anthropic/v1",
       "models": {
+        "DeepSeek-Flash": {
+          "limit": {
+            "context": 1000000,
+            "output": 393216
+          },
+          "cost": {
+            "input": 0.1498,
+            "output": 0.5993,
+            "cache_read": 0.003
+          },
+          "attachment": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "reasoning_options": [
+            {
+              "type": "toggle"
+            },
+            {
+              "type": "effort",
+              "values": [
+                "low",
+                "high",
+                "max"
+              ]
+            }
+          ],
+          "release_date": "2026-12-14",
+          "last_updated": "2026-12-14",
+          "tool_call": true
+        },
         "MiniMax-M2": {
           "limit": {
             "context": 204800,
@@ -137852,7 +138829,8 @@
           "modalities": {
             "input": [
               "text",
-              "image"
+              "image",
+              "video"
             ],
             "output": [
               "text"
@@ -137872,6 +138850,44 @@
           ],
           "release_date": "2026-12-03",
           "last_updated": "2026-12-03",
+          "tool_call": true
+        },
+        "MiniMax-M4-Highspeed": {
+          "limit": {
+            "context": 1000000,
+            "output": 262144
+          },
+          "cost": {
+            "input": 1.4981,
+            "output": 5.9925,
+            "cache_read": 0.0899
+          },
+          "attachment": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image",
+              "video"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "reasoning_options": [
+            {
+              "type": "effort",
+              "values": [
+                "low",
+                "medium",
+                "high",
+                "xhigh",
+                "max"
+              ]
+            }
+          ],
+          "release_date": "2026-12-14",
+          "last_updated": "2026-12-14",
           "tool_call": true
         }
       }
@@ -138172,7 +139188,8 @@
           "modalities": {
             "input": [
               "text",
-              "image"
+              "image",
+              "video"
             ],
             "output": [
               "text"
@@ -138492,7 +139509,8 @@
           "modalities": {
             "input": [
               "text",
-              "image"
+              "image",
+              "video"
             ],
             "output": [
               "text"
@@ -138643,8 +139661,8 @@
               ]
             }
           ],
-          "release_date": "2025-03-17",
-          "last_updated": "2025-03-20",
+          "release_date": "2026-04-28",
+          "last_updated": "2026-04-28",
           "status": "deprecated",
           "tool_call": true
         },
@@ -148523,9 +149541,9 @@
         },
         "doubao-seed-2-0-code-preview-260215": {
           "limit": {
-            "context": 256000,
-            "input": 256000,
-            "output": 128000
+            "context": 128000,
+            "input": 128000,
+            "output": 32000
           },
           "cost": {
             "input": 0.782,
@@ -150887,7 +151905,6 @@
             {
               "type": "effort",
               "values": [
-                "none",
                 "low",
                 "medium",
                 "high"
@@ -151110,8 +152127,8 @@
         },
         "inclusionai/ling-3.2-flash": {
           "limit": {
-            "context": 1048576,
-            "input": 1048576,
+            "context": 262144,
+            "input": 262144,
             "output": 262144
           },
           "cost": {
@@ -152348,32 +153365,6 @@
           "last_updated": "2024-04-15",
           "tool_call": false
         },
-        "minimax/minimax-01": {
-          "limit": {
-            "context": 1000192,
-            "input": 1000192,
-            "output": 16384
-          },
-          "cost": {
-            "input": 0.1394,
-            "output": 1.122,
-            "cache_read": 0.0697
-          },
-          "attachment": true,
-          "reasoning": false,
-          "modalities": {
-            "input": [
-              "text",
-              "pdf"
-            ],
-            "output": [
-              "text"
-            ]
-          },
-          "release_date": "2024-01-01",
-          "last_updated": "2025-01-15",
-          "tool_call": false
-        },
         "minimax/minimax-latest": {
           "limit": {
             "context": 512000,
@@ -152404,32 +153395,6 @@
           "release_date": "2026-05-03",
           "last_updated": "2026-05-03",
           "tool_call": true
-        },
-        "minimax/minimax-m2": {
-          "limit": {
-            "context": 200000,
-            "input": 200000,
-            "output": 131072
-          },
-          "cost": {
-            "input": 0.17,
-            "output": 1.53,
-            "cache_read": 0.085
-          },
-          "attachment": false,
-          "reasoning": true,
-          "modalities": {
-            "input": [
-              "text"
-            ],
-            "output": [
-              "text"
-            ]
-          },
-          "reasoning_options": [],
-          "release_date": "2025-10-27",
-          "last_updated": "2025-10-27",
-          "tool_call": false
         },
         "minimax/minimax-m2.1": {
           "limit": {
@@ -152639,6 +153604,44 @@
           ],
           "release_date": "2026-12-03",
           "last_updated": "2026-12-03",
+          "tool_call": true
+        },
+        "minimax/minimax-m4-highspeed": {
+          "limit": {
+            "context": 1000000,
+            "input": 1000000,
+            "output": 262144
+          },
+          "cost": {
+            "input": 1.6,
+            "output": 6.2,
+            "cache_read": 0.1
+          },
+          "attachment": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "reasoning_options": [
+            {
+              "type": "effort",
+              "values": [
+                "low",
+                "medium",
+                "high",
+                "xhigh",
+                "max"
+              ]
+            }
+          ],
+          "release_date": "2026-12-14",
+          "last_updated": "2026-12-14",
           "tool_call": true
         },
         "mistral-code-agent-latest": {
@@ -152867,31 +153870,6 @@
           "last_updated": "2025-12-02",
           "tool_call": false
         },
-        "mistralai/mistral-large": {
-          "limit": {
-            "context": 128000,
-            "input": 128000,
-            "output": 102400
-          },
-          "cost": {
-            "input": 2.006,
-            "output": 6.001,
-            "cache_read": 0.2
-          },
-          "attachment": false,
-          "reasoning": false,
-          "modalities": {
-            "input": [
-              "text"
-            ],
-            "output": [
-              "text"
-            ]
-          },
-          "release_date": "2024-02-26",
-          "last_updated": "2024-02-26",
-          "tool_call": false
-        },
         "mistralai/mistral-large-4": {
           "limit": {
             "context": 524288,
@@ -152926,32 +153904,6 @@
           "release_date": "2026-10-05",
           "last_updated": "2026-10-05",
           "tool_call": true
-        },
-        "mistralai/mistral-medium-3": {
-          "limit": {
-            "context": 131072,
-            "input": 131072,
-            "output": 32768
-          },
-          "cost": {
-            "input": 0.44,
-            "output": 2.2,
-            "cache_read": 0.044
-          },
-          "attachment": true,
-          "reasoning": false,
-          "modalities": {
-            "input": [
-              "text",
-              "image"
-            ],
-            "output": [
-              "text"
-            ]
-          },
-          "release_date": "2025-05-07",
-          "last_updated": "2025-05-07",
-          "tool_call": false
         },
         "mistralai/mistral-medium-3.5": {
           "limit": {
@@ -153046,31 +153998,6 @@
           },
           "release_date": "2024-07-18",
           "last_updated": "2024-07-18",
-          "tool_call": false
-        },
-        "mistralai/mistral-saba": {
-          "limit": {
-            "context": 32768,
-            "input": 32768,
-            "output": 26214
-          },
-          "cost": {
-            "input": 0.1989,
-            "output": 0.595,
-            "cache_read": 0.09945
-          },
-          "attachment": false,
-          "reasoning": false,
-          "modalities": {
-            "input": [
-              "text"
-            ],
-            "output": [
-              "text"
-            ]
-          },
-          "release_date": "2025-02-17",
-          "last_updated": "2025-02-17",
           "tool_call": false
         },
         "mistralai/mistral-small-24b-instruct-2501": {
@@ -153214,31 +154141,6 @@
           "last_updated": "2026-03-16",
           "tool_call": true
         },
-        "mistralai/mixtral-8x22b-instruct-v0.1": {
-          "limit": {
-            "context": 65536,
-            "input": 65536,
-            "output": 52428
-          },
-          "cost": {
-            "input": 2.0,
-            "output": 6.0,
-            "cache_read": 0.2
-          },
-          "attachment": false,
-          "reasoning": false,
-          "modalities": {
-            "input": [
-              "text"
-            ],
-            "output": [
-              "text"
-            ]
-          },
-          "release_date": "2024-04-17",
-          "last_updated": "2024-04-17",
-          "tool_call": false
-        },
         "mlabonne/NeuralDaredevil-8B-abliterated": {
           "limit": {
             "context": 8192,
@@ -153262,60 +154164,6 @@
           },
           "release_date": "2024-01-01",
           "last_updated": "2024-12-01",
-          "tool_call": false
-        },
-        "moondream/moondream3-preview": {
-          "limit": {
-            "context": 32000,
-            "input": 32000,
-            "output": 4096
-          },
-          "cost": {
-            "input": 0.3,
-            "output": 2.5,
-            "cache_read": 0.15
-          },
-          "attachment": true,
-          "reasoning": true,
-          "modalities": {
-            "input": [
-              "text",
-              "image"
-            ],
-            "output": [
-              "text"
-            ]
-          },
-          "reasoning_options": [],
-          "release_date": "2026-10-16",
-          "last_updated": "2026-10-16",
-          "tool_call": false
-        },
-        "moondream/moondream3.1-9b-a2b": {
-          "limit": {
-            "context": 32000,
-            "input": 32000,
-            "output": 4096
-          },
-          "cost": {
-            "input": 0.3,
-            "output": 2.5,
-            "cache_read": 0.15
-          },
-          "attachment": true,
-          "reasoning": true,
-          "modalities": {
-            "input": [
-              "text",
-              "image"
-            ],
-            "output": [
-              "text"
-            ]
-          },
-          "reasoning_options": [],
-          "release_date": "2026-07-07",
-          "last_updated": "2026-07-07",
           "tool_call": false
         },
         "moonshotai/Kimi-K2-Instruct-0905": {
@@ -153402,9 +154250,9 @@
             "output": 65536
           },
           "cost": {
-            "input": 0.662,
-            "output": 2.786,
-            "cache_read": 0.133
+            "input": 0.8,
+            "output": 3.7,
+            "cache_read": 0.16
           },
           "attachment": true,
           "reasoning": true,
@@ -153429,9 +154277,9 @@
             "output": 65536
           },
           "cost": {
-            "input": 0.662,
-            "output": 2.786,
-            "cache_read": 0.133
+            "input": 0.8,
+            "output": 3.7,
+            "cache_read": 0.16
           },
           "attachment": true,
           "reasoning": true,
@@ -153806,41 +154654,6 @@
           "reasoning_options": [],
           "release_date": "2026-05-12",
           "last_updated": "2026-05-12",
-          "tool_call": true
-        },
-        "nex-agi/nex-n2.6": {
-          "limit": {
-            "context": 262144,
-            "input": 262144,
-            "output": 262144
-          },
-          "cost": {
-            "input": 0.15,
-            "output": 0.5,
-            "cache_read": 0.03
-          },
-          "attachment": true,
-          "reasoning": true,
-          "modalities": {
-            "input": [
-              "text",
-              "image"
-            ],
-            "output": [
-              "text"
-            ]
-          },
-          "reasoning_options": [
-            {
-              "type": "effort",
-              "values": [
-                "medium",
-                "high"
-              ]
-            }
-          ],
-          "release_date": "2026-11-10",
-          "last_updated": "2026-11-10",
           "tool_call": true
         },
         "nodecode/cyber-v1": {
@@ -154341,44 +155154,6 @@
           "last_updated": "2024-07-18",
           "tool_call": true
         },
-        "openai/gpt-5": {
-          "limit": {
-            "context": 400000,
-            "input": 400000,
-            "output": 128000
-          },
-          "cost": {
-            "input": 1.25,
-            "output": 10.0,
-            "cache_read": 0.125
-          },
-          "attachment": true,
-          "reasoning": true,
-          "modalities": {
-            "input": [
-              "text",
-              "image",
-              "pdf"
-            ],
-            "output": [
-              "text"
-            ]
-          },
-          "reasoning_options": [
-            {
-              "type": "effort",
-              "values": [
-                "minimal",
-                "low",
-                "medium",
-                "high"
-              ]
-            }
-          ],
-          "release_date": "2025-08-07",
-          "last_updated": "2025-08-07",
-          "tool_call": true
-        },
         "openai/gpt-5-mini": {
           "limit": {
             "context": 400000,
@@ -154415,78 +155190,6 @@
           ],
           "release_date": "2025-08-07",
           "last_updated": "2025-08-07",
-          "tool_call": false
-        },
-        "openai/gpt-5-nano": {
-          "limit": {
-            "context": 400000,
-            "input": 400000,
-            "output": 128000
-          },
-          "cost": {
-            "input": 0.05,
-            "output": 0.4,
-            "cache_read": 0.005
-          },
-          "attachment": true,
-          "reasoning": true,
-          "modalities": {
-            "input": [
-              "text",
-              "image",
-              "pdf"
-            ],
-            "output": [
-              "text"
-            ]
-          },
-          "reasoning_options": [
-            {
-              "type": "effort",
-              "values": [
-                "minimal",
-                "low",
-                "medium",
-                "high"
-              ]
-            }
-          ],
-          "release_date": "2025-08-07",
-          "last_updated": "2025-08-07",
-          "tool_call": false
-        },
-        "openai/gpt-5-pro": {
-          "limit": {
-            "context": 400000,
-            "input": 400000,
-            "output": 128000
-          },
-          "cost": {
-            "input": 15.0,
-            "output": 120.0,
-            "cache_read": 1.5
-          },
-          "attachment": true,
-          "reasoning": true,
-          "modalities": {
-            "input": [
-              "text",
-              "image"
-            ],
-            "output": [
-              "text"
-            ]
-          },
-          "reasoning_options": [
-            {
-              "type": "effort",
-              "values": [
-                "high"
-              ]
-            }
-          ],
-          "release_date": "2025-10-06",
-          "last_updated": "2025-10-06",
           "tool_call": false
         },
         "openai/gpt-5.1": {
@@ -155753,6 +156456,46 @@
           "last_updated": "2026-11-17",
           "tool_call": true
         },
+        "openai/gpt-6.3-astra": {
+          "limit": {
+            "context": 922000,
+            "input": 922000,
+            "output": 128000
+          },
+          "cost": {
+            "input": 8.0,
+            "output": 40.0,
+            "cache_read": 0.4,
+            "cache_write": 10.0
+          },
+          "attachment": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image",
+              "pdf"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "reasoning_options": [
+            {
+              "type": "effort",
+              "values": [
+                "low",
+                "medium",
+                "high",
+                "xhigh",
+                "max"
+              ]
+            }
+          ],
+          "release_date": "2026-12-11",
+          "last_updated": "2026-12-11",
+          "tool_call": true
+        },
         "openai/gpt-astra-latest": {
           "limit": {
             "context": 1050000,
@@ -156132,41 +156875,6 @@
           ],
           "release_date": "2024-12-05",
           "last_updated": "2024-12-05",
-          "tool_call": false
-        },
-        "openai/o3": {
-          "limit": {
-            "context": 200000,
-            "input": 200000,
-            "output": 100000
-          },
-          "cost": {
-            "input": 2.0,
-            "output": 8.0,
-            "cache_read": 0.5
-          },
-          "attachment": false,
-          "reasoning": true,
-          "modalities": {
-            "input": [
-              "text"
-            ],
-            "output": [
-              "text"
-            ]
-          },
-          "reasoning_options": [
-            {
-              "type": "effort",
-              "values": [
-                "low",
-                "medium",
-                "high"
-              ]
-            }
-          ],
-          "release_date": "2025-04-16",
-          "last_updated": "2025-04-16",
           "tool_call": false
         },
         "orca/orcacyber-ergo-1.0": {
@@ -156825,87 +157533,6 @@
           "last_updated": "2026-10-30",
           "tool_call": true
         },
-        "ornith-ai/ornith-1.5-122b": {
-          "limit": {
-            "context": 262144,
-            "input": 262144,
-            "output": 32768
-          },
-          "cost": {
-            "input": 0.26,
-            "output": 2.08,
-            "cache_read": 0.07
-          },
-          "attachment": true,
-          "reasoning": true,
-          "modalities": {
-            "input": [
-              "text",
-              "image"
-            ],
-            "output": [
-              "text"
-            ]
-          },
-          "reasoning_options": [],
-          "release_date": "2026-10-20",
-          "last_updated": "2026-10-20",
-          "tool_call": true
-        },
-        "ornith-ai/ornith-1.5-35b-a3b": {
-          "limit": {
-            "context": 262144,
-            "input": 262144,
-            "output": 32768
-          },
-          "cost": {
-            "input": 0.1,
-            "output": 0.4,
-            "cache_read": 0.05
-          },
-          "attachment": true,
-          "reasoning": true,
-          "modalities": {
-            "input": [
-              "text",
-              "image"
-            ],
-            "output": [
-              "text"
-            ]
-          },
-          "reasoning_options": [],
-          "release_date": "2026-07-29",
-          "last_updated": "2026-08-20",
-          "tool_call": true
-        },
-        "ornith-ai/ornith-1.5-35b-a3b:thinking": {
-          "limit": {
-            "context": 262144,
-            "input": 262144,
-            "output": 32768
-          },
-          "cost": {
-            "input": 0.1,
-            "output": 0.4,
-            "cache_read": 0.05
-          },
-          "attachment": true,
-          "reasoning": true,
-          "modalities": {
-            "input": [
-              "text",
-              "image"
-            ],
-            "output": [
-              "text"
-            ]
-          },
-          "reasoning_options": [],
-          "release_date": "2026-07-29",
-          "last_updated": "2026-08-20",
-          "tool_call": true
-        },
         "paperinstruments/ultramarine-1-flash": {
           "limit": {
             "context": 1048576,
@@ -157468,31 +158095,6 @@
           },
           "release_date": "2025-07-21",
           "last_updated": "2025-07-21",
-          "tool_call": true
-        },
-        "qwen/qwen3-235b-a22b-thinking-2507": {
-          "limit": {
-            "context": 131072,
-            "input": 131072,
-            "output": 81920
-          },
-          "cost": {
-            "input": 0.3,
-            "output": 0.5,
-            "cache_read": 0.15
-          },
-          "attachment": false,
-          "reasoning": false,
-          "modalities": {
-            "input": [
-              "text"
-            ],
-            "output": [
-              "text"
-            ]
-          },
-          "release_date": "2025-07-25",
-          "last_updated": "2025-07-25",
           "tool_call": true
         },
         "qwen/qwen3-30b-a3b": {
@@ -158597,9 +159199,9 @@
             "output": 65536
           },
           "cost": {
-            "input": 0.15,
-            "output": 0.7,
-            "cache_read": 0.04
+            "input": 0.2,
+            "output": 1.4,
+            "cache_read": 0.02
           },
           "attachment": true,
           "reasoning": true,
@@ -158974,9 +159576,9 @@
             "output": 65536
           },
           "cost": {
-            "input": 0.15,
-            "output": 0.7,
-            "cache_read": 0.04
+            "input": 0.2,
+            "output": 1.4,
+            "cache_read": 0.02
           },
           "attachment": true,
           "reasoning": true,
@@ -159034,8 +159636,8 @@
         },
         "qwen/qwen3.8-max": {
           "limit": {
-            "context": 991000,
-            "input": 991000,
+            "context": 1000000,
+            "input": 1000000,
             "output": 65536
           },
           "cost": {
@@ -159142,8 +159744,8 @@
         },
         "qwen/qwen3.8-max:thinking": {
           "limit": {
-            "context": 991000,
-            "input": 991000,
+            "context": 1000000,
+            "input": 1000000,
             "output": 131072
           },
           "cost": {
@@ -160030,31 +160632,6 @@
           "release_date": "2025-04-13",
           "last_updated": "2025-04-13",
           "tool_call": false
-        },
-        "speakleash/bielik-11b-v3.0-instruct": {
-          "limit": {
-            "context": 32768,
-            "input": 32768,
-            "output": 32768
-          },
-          "cost": {
-            "input": 0.48,
-            "output": 0.48,
-            "cache_read": 0.24
-          },
-          "attachment": false,
-          "reasoning": false,
-          "modalities": {
-            "input": [
-              "text"
-            ],
-            "output": [
-              "text"
-            ]
-          },
-          "release_date": "2026-10-15",
-          "last_updated": "2026-10-15",
-          "tool_call": true
         },
         "stepfun/step-3.7-flash:thinking": {
           "limit": {
@@ -161099,78 +161676,6 @@
           ],
           "release_date": "2026-05-03",
           "last_updated": "2026-05-03",
-          "tool_call": true
-        },
-        "xiaomi/mimo-v2.5": {
-          "limit": {
-            "context": 1048576,
-            "input": 1048576,
-            "output": 131072
-          },
-          "cost": {
-            "input": 0.422,
-            "output": 2.11,
-            "cache_read": 0.0844,
-            "cache_write": 0.0
-          },
-          "attachment": true,
-          "reasoning": true,
-          "modalities": {
-            "input": [
-              "text",
-              "image"
-            ],
-            "output": [
-              "text"
-            ]
-          },
-          "reasoning_options": [
-            {
-              "type": "effort",
-              "values": [
-                "none",
-                "high"
-              ]
-            }
-          ],
-          "release_date": "2026-04-22",
-          "last_updated": "2026-04-22",
-          "tool_call": true
-        },
-        "xiaomi/mimo-v2.5:thinking": {
-          "limit": {
-            "context": 1048576,
-            "input": 1048576,
-            "output": 131072
-          },
-          "cost": {
-            "input": 0.422,
-            "output": 2.11,
-            "cache_read": 0.0844,
-            "cache_write": 0.0
-          },
-          "attachment": true,
-          "reasoning": true,
-          "modalities": {
-            "input": [
-              "text",
-              "image"
-            ],
-            "output": [
-              "text"
-            ]
-          },
-          "reasoning_options": [
-            {
-              "type": "effort",
-              "values": [
-                "none",
-                "high"
-              ]
-            }
-          ],
-          "release_date": "2026-04-22",
-          "last_updated": "2026-04-22",
           "tool_call": true
         },
         "xiaomi/mimo-v2.6-flash": {
@@ -164472,7 +164977,17 @@
           "cost": {
             "input": 8.0,
             "output": 40.0,
-            "cache_read": 0.4
+            "cache_read": 0.4,
+            "tiers": [
+              {
+                "input": 16.0,
+                "output": 60.0,
+                "cache_read": 0.8,
+                "tier": {
+                  "size": 272000
+                }
+              }
+            ]
           },
           "attachment": true,
           "reasoning": true,
@@ -164537,6 +165052,54 @@
           ],
           "release_date": "2026-11-17",
           "last_updated": "2026-11-17",
+          "tool_call": true
+        },
+        "openai/gpt-6.3-astra": {
+          "limit": {
+            "context": 1050000,
+            "input": 922000,
+            "output": 128000
+          },
+          "cost": {
+            "input": 8.0,
+            "output": 40.0,
+            "cache_read": 0.4,
+            "tiers": [
+              {
+                "input": 16.0,
+                "output": 60.0,
+                "cache_read": 0.8,
+                "tier": {
+                  "size": 272000
+                }
+              }
+            ]
+          },
+          "attachment": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "reasoning_options": [
+            {
+              "type": "effort",
+              "values": [
+                "low",
+                "medium",
+                "high",
+                "xhigh",
+                "max"
+              ]
+            }
+          ],
+          "release_date": "2026-12-11",
+          "last_updated": "2026-12-11",
           "tool_call": true
         },
         "openai/whisper-large-v3": {
@@ -171531,7 +172094,7 @@
         },
         "nvidia/ising-calibration-1.5-31b": {
           "limit": {
-            "context": 262144,
+            "context": 131072,
             "output": 32768
           },
           "cost": {
@@ -171702,7 +172265,7 @@
         },
         "nvidia/nemotron-3.5-content-safety": {
           "limit": {
-            "context": 128000,
+            "context": 131072,
             "output": 8192
           },
           "cost": {
@@ -174126,7 +174689,8 @@
           "modalities": {
             "input": [
               "text",
-              "image"
+              "image",
+              "video"
             ],
             "output": [
               "text"
@@ -174272,7 +174836,7 @@
           },
           "cost": {
             "input": 2.0,
-            "output": 11.0,
+            "output": 10.0,
             "cache_read": 0.2
           },
           "attachment": true,
@@ -175295,6 +175859,58 @@
           "last_updated": "2026-11-17",
           "tool_call": true
         },
+        "openai/gpt-6.3-astra": {
+          "limit": {
+            "context": 1050000,
+            "input": 922000,
+            "output": 128000
+          },
+          "cost": {
+            "input": 8.4,
+            "output": 42.0,
+            "cache_read": 0.42,
+            "cache_write": 10.5,
+            "tiers": [
+              {
+                "input": 16.8,
+                "output": 63.0,
+                "cache_read": 0.84,
+                "cache_write": 21.0,
+                "tier": {
+                  "size": 272000
+                }
+              }
+            ]
+          },
+          "provider": {},
+          "attachment": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image",
+              "pdf"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "reasoning_options": [
+            {
+              "type": "effort",
+              "values": [
+                "low",
+                "medium",
+                "high",
+                "xhigh",
+                "max"
+              ]
+            }
+          ],
+          "release_date": "2026-12-11",
+          "last_updated": "2026-12-11",
+          "tool_call": true
+        },
         "qwen/qwen-flash": {
           "limit": {
             "context": 1000000,
@@ -175882,7 +176498,7 @@
             }
           ],
           "release_date": "2026-06-23",
-          "last_updated": "2026-06-23",
+          "last_updated": "2026-11-05",
           "tool_call": true
         },
         "x-ai/grok-4.1-fast": {
@@ -177627,154 +178243,6 @@
           "status": "deprecated",
           "tool_call": true
         },
-        "gpt-5": {
-          "limit": {
-            "context": 400000,
-            "input": 272000,
-            "output": 128000
-          },
-          "cost": {
-            "input": 1.25,
-            "output": 10.0,
-            "cache_read": 0.125
-          },
-          "attachment": true,
-          "reasoning": true,
-          "modalities": {
-            "input": [
-              "text",
-              "image"
-            ],
-            "output": [
-              "text"
-            ]
-          },
-          "reasoning_options": [
-            {
-              "type": "effort",
-              "values": [
-                "minimal",
-                "low",
-                "medium",
-                "high"
-              ]
-            }
-          ],
-          "release_date": "2025-08-07",
-          "last_updated": "2025-08-07",
-          "status": "deprecated",
-          "tool_call": true
-        },
-        "gpt-5-mini": {
-          "limit": {
-            "context": 400000,
-            "input": 272000,
-            "output": 128000
-          },
-          "cost": {
-            "input": 0.25,
-            "output": 2.0,
-            "cache_read": 0.025
-          },
-          "attachment": true,
-          "reasoning": true,
-          "modalities": {
-            "input": [
-              "text",
-              "image"
-            ],
-            "output": [
-              "text"
-            ]
-          },
-          "reasoning_options": [
-            {
-              "type": "effort",
-              "values": [
-                "minimal",
-                "low",
-                "medium",
-                "high"
-              ]
-            }
-          ],
-          "release_date": "2025-08-07",
-          "last_updated": "2025-08-07",
-          "status": "deprecated",
-          "tool_call": true
-        },
-        "gpt-5-nano": {
-          "limit": {
-            "context": 400000,
-            "input": 272000,
-            "output": 128000
-          },
-          "cost": {
-            "input": 0.05,
-            "output": 0.4,
-            "cache_read": 0.005
-          },
-          "attachment": true,
-          "reasoning": true,
-          "modalities": {
-            "input": [
-              "text",
-              "image"
-            ],
-            "output": [
-              "text"
-            ]
-          },
-          "reasoning_options": [
-            {
-              "type": "effort",
-              "values": [
-                "minimal",
-                "low",
-                "medium",
-                "high"
-              ]
-            }
-          ],
-          "release_date": "2025-08-07",
-          "last_updated": "2025-08-07",
-          "status": "deprecated",
-          "tool_call": true
-        },
-        "gpt-5-pro": {
-          "limit": {
-            "context": 400000,
-            "input": 272000,
-            "output": 272000
-          },
-          "cost": {
-            "input": 15.0,
-            "output": 120.0
-          },
-          "attachment": true,
-          "reasoning": true,
-          "modalities": {
-            "input": [
-              "text",
-              "image"
-            ],
-            "output": [
-              "text"
-            ]
-          },
-          "reasoning_options": [
-            {
-              "type": "effort",
-              "values": [
-                "high"
-              ]
-            }
-          ],
-          "release_date": "2025-10-06",
-          "last_updated": "2025-10-06",
-          "status": "deprecated",
-          "tool_call": true
-        },
         "gpt-5.1": {
           "limit": {
             "context": 400000,
@@ -178550,6 +179018,58 @@
           "last_updated": "2026-09-22",
           "tool_call": true
         },
+        "gpt-6-luna-healthcare": {
+          "limit": {
+            "context": 1050000,
+            "input": 922000,
+            "output": 128000
+          },
+          "cost": {
+            "input": 0.1,
+            "output": 0.5,
+            "cache_read": 0.01,
+            "cache_write": 0.125,
+            "tiers": [
+              {
+                "input": 0.2,
+                "output": 0.75,
+                "cache_read": 0.02,
+                "cache_write": 0.25,
+                "tier": {
+                  "size": 272000
+                }
+              }
+            ]
+          },
+          "attachment": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image",
+              "pdf"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "reasoning_options": [
+            {
+              "type": "effort",
+              "values": [
+                "none",
+                "low",
+                "medium",
+                "high",
+                "xhigh",
+                "max"
+              ]
+            }
+          ],
+          "release_date": "2026-12-11",
+          "last_updated": "2026-12-11",
+          "tool_call": true
+        },
         "gpt-6-sol": {
           "limit": {
             "context": 1050000,
@@ -178752,6 +179272,58 @@
           ],
           "release_date": "2026-10-26",
           "last_updated": "2026-10-26",
+          "tool_call": true
+        },
+        "gpt-6.1-terra-healthcare": {
+          "limit": {
+            "context": 1050000,
+            "input": 922000,
+            "output": 128000
+          },
+          "cost": {
+            "input": 1.0,
+            "output": 5.0,
+            "cache_read": 0.05,
+            "cache_write": 1.25,
+            "tiers": [
+              {
+                "input": 2.0,
+                "output": 7.5,
+                "cache_read": 0.1,
+                "cache_write": 2.5,
+                "tier": {
+                  "size": 272000
+                }
+              }
+            ]
+          },
+          "attachment": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image",
+              "pdf"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "reasoning_options": [
+            {
+              "type": "effort",
+              "values": [
+                "none",
+                "low",
+                "medium",
+                "high",
+                "xhigh",
+                "max"
+              ]
+            }
+          ],
+          "release_date": "2026-12-11",
+          "last_updated": "2026-12-11",
           "tool_call": true
         },
         "gpt-6.2-astra": {
@@ -179010,6 +179582,58 @@
           "last_updated": "2026-12-11",
           "tool_call": true
         },
+        "gpt-6.3-astra-healthcare": {
+          "limit": {
+            "context": 1050000,
+            "input": 922000,
+            "output": 128000
+          },
+          "cost": {
+            "input": 8.0,
+            "output": 40.0,
+            "cache_read": 0.4,
+            "cache_write": 10.0,
+            "tiers": [
+              {
+                "input": 16.0,
+                "output": 60.0,
+                "cache_read": 0.8,
+                "cache_write": 20.0,
+                "tier": {
+                  "size": 272000
+                }
+              }
+            ]
+          },
+          "attachment": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image",
+              "pdf",
+              "audio"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "reasoning_options": [
+            {
+              "type": "effort",
+              "values": [
+                "low",
+                "medium",
+                "high",
+                "xhigh",
+                "max"
+              ]
+            }
+          ],
+          "release_date": "2026-12-11",
+          "last_updated": "2026-12-11",
+          "tool_call": true
+        },
         "gpt-daybreak-blue-latest": {
           "limit": {
             "context": 1050000,
@@ -179125,78 +179749,6 @@
           "last_updated": "2026-04-21",
           "status": "deprecated",
           "tool_call": false
-        },
-        "o3": {
-          "limit": {
-            "context": 200000,
-            "output": 100000
-          },
-          "cost": {
-            "input": 2.0,
-            "output": 8.0,
-            "cache_read": 0.5
-          },
-          "attachment": true,
-          "reasoning": true,
-          "modalities": {
-            "input": [
-              "text",
-              "image",
-              "pdf"
-            ],
-            "output": [
-              "text"
-            ]
-          },
-          "reasoning_options": [
-            {
-              "type": "effort",
-              "values": [
-                "low",
-                "medium",
-                "high"
-              ]
-            }
-          ],
-          "release_date": "2025-04-16",
-          "last_updated": "2025-04-16",
-          "status": "deprecated",
-          "tool_call": true
-        },
-        "o3-pro": {
-          "limit": {
-            "context": 200000,
-            "output": 100000
-          },
-          "cost": {
-            "input": 20.0,
-            "output": 80.0
-          },
-          "attachment": true,
-          "reasoning": true,
-          "modalities": {
-            "input": [
-              "text",
-              "image"
-            ],
-            "output": [
-              "text"
-            ]
-          },
-          "reasoning_options": [
-            {
-              "type": "effort",
-              "values": [
-                "low",
-                "medium",
-                "high"
-              ]
-            }
-          ],
-          "release_date": "2025-06-10",
-          "last_updated": "2025-06-10",
-          "status": "deprecated",
-          "tool_call": true
         },
         "text-embedding-3-large": {
           "limit": {
@@ -180380,8 +180932,8 @@
               ]
             }
           ],
-          "release_date": "2026-10-17",
-          "last_updated": "2026-10-17",
+          "release_date": "2026-12-14",
+          "last_updated": "2026-12-14",
           "tool_call": true
         },
         "deepseek-v4.1-flash-free": {
@@ -184830,6 +185382,7 @@
           ],
           "release_date": "2026-11-26",
           "last_updated": "2026-11-26",
+          "status": "deprecated",
           "tool_call": true
         },
         "space-bunny-free": {
@@ -185375,8 +185928,8 @@
               ]
             }
           ],
-          "release_date": "2026-10-17",
-          "last_updated": "2026-10-17",
+          "release_date": "2026-12-14",
+          "last_updated": "2026-12-14",
           "tool_call": true
         },
         "gemini-4-argon": {
@@ -186437,7 +186990,8 @@
           "modalities": {
             "input": [
               "text",
-              "image"
+              "image",
+              "video"
             ],
             "output": [
               "text"
@@ -187289,9 +187843,9 @@
             "output": 131072
           },
           "cost": {
-            "input": 0.765,
-            "output": 2.385,
-            "cache_read": 0.025628
+            "input": 0.6375,
+            "output": 1.9875,
+            "cache_read": 0.021356
           },
           "attachment": false,
           "reasoning": true,
@@ -187694,18 +188248,7 @@
             "input": 5.0,
             "output": 25.0,
             "cache_read": 0.5,
-            "cache_write": 6.25,
-            "tiers": [
-              {
-                "input": 10.0,
-                "output": 37.5,
-                "cache_read": 1.0,
-                "cache_write": 12.5,
-                "tier": {
-                  "size": 200000
-                }
-              }
-            ]
+            "cache_write": 6.25
           },
           "attachment": true,
           "reasoning": true,
@@ -187747,18 +188290,7 @@
             "input": 5.0,
             "output": 25.0,
             "cache_read": 0.5,
-            "cache_write": 6.25,
-            "tiers": [
-              {
-                "input": 10.0,
-                "output": 37.5,
-                "cache_read": 1.0,
-                "cache_write": 12.5,
-                "tier": {
-                  "size": 200000
-                }
-              }
-            ]
+            "cache_write": 6.25
           },
           "attachment": true,
           "reasoning": true,
@@ -187960,18 +188492,7 @@
             "input": 3.0,
             "output": 15.0,
             "cache_read": 0.3,
-            "cache_write": 3.75,
-            "tiers": [
-              {
-                "input": 6.0,
-                "output": 22.5,
-                "cache_read": 0.6,
-                "cache_write": 7.5,
-                "tier": {
-                  "size": 200000
-                }
-              }
-            ]
+            "cache_write": 3.75
           },
           "attachment": true,
           "reasoning": true,
@@ -188740,9 +189261,9 @@
             "output": 393216
           },
           "cost": {
-            "input": 0.60347,
-            "output": 1.5016,
-            "cache_read": 0.22
+            "input": 0.81303,
+            "output": 1.5534,
+            "cache_read": 0.2
           },
           "attachment": false,
           "reasoning": true,
@@ -188842,12 +189363,12 @@
         "deepseek/deepseek-v4.1-flash-1017": {
           "limit": {
             "context": 1048576,
-            "output": 384000
+            "output": 393216
           },
           "cost": {
-            "input": 0.045,
-            "output": 0.25,
-            "cache_read": 0.0025
+            "input": 0.15,
+            "output": 0.6,
+            "cache_read": 0.003
           },
           "attachment": true,
           "reasoning": true,
@@ -188909,6 +189430,42 @@
           ],
           "release_date": "2026-10-17",
           "last_updated": "2026-10-17",
+          "tool_call": true
+        },
+        "deepseek/deepseek-v4.1-flash-1214": {
+          "limit": {
+            "context": 1048576,
+            "output": 393216
+          },
+          "cost": {
+            "input": 0.15,
+            "output": 0.6,
+            "cache_read": 0.003
+          },
+          "attachment": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "reasoning_options": [
+            {
+              "type": "effort",
+              "values": [
+                "none",
+                "low",
+                "high",
+                "max"
+              ]
+            }
+          ],
+          "release_date": "2026-12-14",
+          "last_updated": "2026-12-14",
           "tool_call": true
         },
         "elorian/glimpse": {
@@ -190525,6 +191082,7 @@
           ],
           "release_date": "2026-11-19",
           "last_updated": "2026-11-19",
+          "status": "deprecated",
           "tool_call": true
         },
         "inference-net/schematron-v2-small": {
@@ -190930,12 +191488,12 @@
         "meta/muse-glimmer-30b": {
           "limit": {
             "context": 131072,
-            "output": 16384
+            "output": 131072
           },
           "cost": {
-            "input": 0.3,
-            "output": 1.2,
-            "cache_read": 0.04
+            "input": 0.13,
+            "output": 0.9,
+            "cache_read": 0.02
           },
           "attachment": true,
           "reasoning": true,
@@ -191887,9 +192445,9 @@
             "output": 1048576
           },
           "cost": {
-            "input": 0.192,
-            "output": 15.9,
-            "cache_read": 0.182
+            "input": 1.5,
+            "output": 7.5,
+            "cache_read": 0.15
           },
           "attachment": true,
           "reasoning": true,
@@ -191924,7 +192482,7 @@
             "output": 770000
           },
           "cost": {
-            "input": 0.253,
+            "input": 0.21,
             "output": 8.1,
             "cache_read": 0.18
           },
@@ -192237,8 +192795,8 @@
             "output": 262144
           },
           "cost": {
-            "input": 0.025,
-            "output": 0.1,
+            "input": 0.02,
+            "output": 0.09,
             "cache_read": 0.005
           },
           "attachment": false,
@@ -194334,6 +194892,58 @@
           "last_updated": "2026-11-17",
           "tool_call": true
         },
+        "openai/gpt-6.3-astra": {
+          "limit": {
+            "context": 1050000,
+            "input": 922000,
+            "output": 128000
+          },
+          "cost": {
+            "input": 8.0,
+            "output": 40.0,
+            "cache_read": 0.4,
+            "cache_write": 10.0,
+            "tiers": [
+              {
+                "input": 16.0,
+                "output": 60.0,
+                "cache_read": 0.8,
+                "cache_write": 20.0,
+                "tier": {
+                  "size": 272000
+                }
+              }
+            ]
+          },
+          "attachment": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image",
+              "pdf",
+              "audio"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "reasoning_options": [
+            {
+              "type": "effort",
+              "values": [
+                "low",
+                "medium",
+                "high",
+                "xhigh",
+                "max"
+              ]
+            }
+          ],
+          "release_date": "2026-12-11",
+          "last_updated": "2026-12-11",
+          "tool_call": true
+        },
         "openai/gpt-audio": {
           "limit": {
             "context": 128000,
@@ -195282,12 +195892,12 @@
         "qwen/qwen3-vl-235b-a22b-instruct": {
           "limit": {
             "context": 262144,
-            "output": 32768
+            "output": 16384
           },
           "cost": {
-            "input": 0.21,
-            "output": 1.9,
-            "cache_read": 0.1
+            "input": 0.2,
+            "output": 0.88,
+            "cache_read": 0.11
           },
           "attachment": true,
           "reasoning": false,
@@ -195478,12 +196088,12 @@
         "qwen/qwen3.5-397b-a17b": {
           "limit": {
             "context": 262144,
-            "output": 81920
+            "output": 64000
           },
           "cost": {
-            "input": 0.45,
-            "output": 3.0,
-            "cache_read": 0.22
+            "input": 0.6,
+            "output": 3.6,
+            "cache_read": 0.12
           },
           "attachment": true,
           "reasoning": true,
@@ -195512,9 +196122,9 @@
             "output": 40960
           },
           "cost": {
-            "input": 0.085,
-            "output": 0.125,
-            "cache_read": 0.0765
+            "input": 0.082,
+            "output": 0.12,
+            "cache_read": 0.073
           },
           "attachment": true,
           "reasoning": true,
@@ -195651,12 +196261,11 @@
         "qwen/qwen3.6-27b": {
           "limit": {
             "context": 262144,
-            "output": 65536
+            "output": 81920
           },
           "cost": {
-            "input": 0.249,
-            "output": 2.43,
-            "cache_read": 0.09462
+            "input": 0.32,
+            "output": 3.2
           },
           "attachment": true,
           "reasoning": true,
@@ -195915,16 +196524,16 @@
             "output": 131072
           },
           "cost": {
-            "input": 0.2208,
-            "output": 0.8808,
-            "cache_read": 0.0448,
-            "cache_write": 0.2752,
+            "input": 0.32,
+            "output": 1.28,
+            "cache_read": 0.064,
+            "cache_write": 0.4,
             "tiers": [
               {
-                "input": 0.6608,
-                "output": 2.6408,
-                "cache_read": 0.1328,
-                "cache_write": 0.8256,
+                "input": 0.96,
+                "output": 3.84,
+                "cache_read": 0.192,
+                "cache_write": 1.2,
                 "tier": {
                   "size": 256000
                 }
@@ -195988,12 +196597,12 @@
         "qwen/qwen3.8-27b": {
           "limit": {
             "context": 1024000,
-            "output": 65536
+            "output": 131072
           },
           "cost": {
-            "input": 0.04,
-            "output": 1.35,
-            "cache_read": 0.018
+            "input": 0.45,
+            "output": 3.0,
+            "cache_read": 0.1
           },
           "attachment": true,
           "reasoning": true,
@@ -196065,10 +196674,10 @@
             "output": 131072
           },
           "cost": {
-            "input": 0.113,
-            "output": 0.382,
-            "cache_read": 0.014,
-            "cache_write": 0.177
+            "input": 0.15,
+            "output": 0.47,
+            "cache_read": 0.016,
+            "cache_write": 0.2
           },
           "attachment": true,
           "reasoning": true,
@@ -196102,7 +196711,8 @@
           "cost": {
             "input": 2.0,
             "output": 6.0,
-            "cache_read": 0.25
+            "cache_read": 0.25,
+            "cache_write": 2.5
           },
           "attachment": true,
           "reasoning": true,
@@ -196248,9 +196858,9 @@
             "output": 65536
           },
           "cost": {
-            "input": 0.039,
-            "output": 0.29,
-            "cache_read": 0.002925
+            "input": 0.029,
+            "output": 0.175,
+            "cache_read": 0.00145
           },
           "attachment": true,
           "reasoning": true,
@@ -196383,9 +196993,9 @@
             "output": 131072
           },
           "cost": {
-            "input": 0.3,
+            "input": 0.25,
             "output": 1.0,
-            "cache_read": 0.04
+            "cache_read": 0.05
           },
           "attachment": false,
           "reasoning": true,
@@ -197082,12 +197692,12 @@
         "thinkingmachines/inkling": {
           "limit": {
             "context": 1048576,
-            "output": 524288
+            "output": 262144
           },
           "cost": {
-            "input": 1.25,
-            "output": 5.0625,
-            "cache_read": 0.2125
+            "input": 1.2,
+            "output": 5.0,
+            "cache_read": 0.27
           },
           "attachment": true,
           "reasoning": true,
@@ -197124,9 +197734,9 @@
             "output": 65536
           },
           "cost": {
-            "input": 0.06,
-            "output": 0.24,
-            "cache_read": 0.012
+            "input": 0.075,
+            "output": 0.3,
+            "cache_read": 0.015
           },
           "attachment": true,
           "reasoning": true,
@@ -197200,8 +197810,8 @@
             "output": 262144
           },
           "cost": {
-            "input": 0.15,
-            "output": 0.5,
+            "input": 0.3,
+            "output": 1.0,
             "cache_read": 0.03
           },
           "attachment": true,
@@ -197991,9 +198601,9 @@
             "output": 131072
           },
           "cost": {
-            "input": 0.4,
-            "output": 1.75,
-            "cache_read": 0.08
+            "input": 0.6,
+            "output": 2.2,
+            "cache_read": 0.11
           },
           "attachment": false,
           "reasoning": true,
@@ -198012,6 +198622,7 @@
           ],
           "release_date": "2025-12-22",
           "last_updated": "2025-12-22",
+          "status": "deprecated",
           "tool_call": true
         },
         "z-ai/glm-4.7-flash": {
@@ -198106,9 +198717,9 @@
             "output": 131072
           },
           "cost": {
-            "input": 0.9394,
-            "output": 2.9524,
-            "cache_read": 0.17446
+            "input": 1.4,
+            "output": 4.4,
+            "cache_read": 0.26
           },
           "attachment": false,
           "reasoning": true,
@@ -198164,9 +198775,9 @@
             "output": 131072
           },
           "cost": {
-            "input": 0.007,
-            "output": 5.8,
-            "cache_read": 0.006
+            "input": 0.62,
+            "output": 2.42,
+            "cache_read": 0.14
           },
           "attachment": false,
           "reasoning": true,
@@ -198232,8 +198843,8 @@
             "output": 131072
           },
           "cost": {
-            "input": 0.105,
-            "output": 0.34,
+            "input": 0.074,
+            "output": 0.24,
             "cache_read": 0.02
           },
           "attachment": true,
@@ -198402,6 +199013,39 @@
           ],
           "release_date": "2026-09-23",
           "last_updated": "2026-09-23",
+          "tool_call": true
+        },
+        "z-ai/glm-5.3:free": {
+          "limit": {
+            "context": 1048576,
+            "output": 131072
+          },
+          "cost": {
+            "input": 0.0,
+            "output": 0.0
+          },
+          "attachment": false,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "reasoning_options": [
+            {
+              "type": "effort",
+              "values": [
+                "low",
+                "high",
+                "max"
+              ]
+            }
+          ],
+          "release_date": "2026-08-14",
+          "last_updated": "2026-08-14",
           "tool_call": true
         },
         "z-ai/glm-5.4": {
@@ -198949,17 +199593,7 @@
             "input": 4.0,
             "output": 20.0,
             "cache_read": 0.2,
-            "cache_write": 0.375,
-            "tiers": [
-              {
-                "input": 4.0,
-                "output": 18.0,
-                "cache_read": 0.4,
-                "tier": {
-                  "size": 200000
-                }
-              }
-            ]
+            "cache_write": 0.375
           },
           "attachment": true,
           "reasoning": true,
@@ -199029,12 +199663,12 @@
         "~moonshotai/kimi-pro-latest": {
           "limit": {
             "context": 1048576,
-            "output": 943718
+            "output": 693000
           },
           "cost": {
-            "input": 0.2403,
-            "output": 8.1523,
-            "cache_read": 0.2
+            "input": 0.21,
+            "output": 8.1,
+            "cache_read": 0.18
           },
           "attachment": true,
           "reasoning": true,
@@ -199091,7 +199725,8 @@
             "input": [
               "pdf",
               "image",
-              "text"
+              "text",
+              "audio"
             ],
             "output": [
               "text"
@@ -199359,7 +199994,7 @@
           },
           "cost": {
             "input": 0.0356,
-            "output": 0.0784,
+            "output": 0.0815,
             "cache_read": 0.03
           },
           "attachment": true,
@@ -203400,7 +204035,8 @@
           "modalities": {
             "input": [
               "text",
-              "image"
+              "image",
+              "video"
             ],
             "output": [
               "text"
@@ -204755,6 +205391,56 @@
           ],
           "release_date": "2026-11-17",
           "last_updated": "2026-11-17",
+          "tool_call": true
+        },
+        "openai/gpt-6.3-astra": {
+          "limit": {
+            "context": 1050000,
+            "input": 922000,
+            "output": 128000
+          },
+          "cost": {
+            "input": 8.0,
+            "output": 40.0,
+            "cache_read": 0.4,
+            "cache_write": 10.0,
+            "tiers": [
+              {
+                "input": 16.0,
+                "output": 60.0,
+                "cache_read": 0.8,
+                "tier": {
+                  "size": 272000
+                }
+              }
+            ]
+          },
+          "attachment": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image",
+              "pdf"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "reasoning_options": [
+            {
+              "type": "effort",
+              "values": [
+                "low",
+                "medium",
+                "high",
+                "xhigh",
+                "max"
+              ]
+            }
+          ],
+          "release_date": "2026-12-11",
+          "last_updated": "2026-12-11",
           "tool_call": true
         },
         "orcarouter/auto": {
@@ -222703,6 +223389,58 @@
           "last_updated": "2026-11-17",
           "tool_call": true
         },
+        "gpt-6.3-astra": {
+          "limit": {
+            "context": 1050000,
+            "input": 922000,
+            "output": 128000
+          },
+          "cost": {
+            "input": 8.0,
+            "output": 40.0,
+            "cache_read": 0.4,
+            "cache_write": 10.0,
+            "tiers": [
+              {
+                "input": 16.0,
+                "output": 60.0,
+                "cache_read": 0.8,
+                "cache_write": 20.0,
+                "tier": {
+                  "size": 272001
+                }
+              }
+            ]
+          },
+          "attachment": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image",
+              "pdf",
+              "audio"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "reasoning_options": [
+            {
+              "type": "effort",
+              "values": [
+                "none",
+                "low",
+                "medium",
+                "high",
+                "max"
+              ]
+            }
+          ],
+          "release_date": "2026-12-11",
+          "last_updated": "2026-12-11",
+          "tool_call": true
+        },
         "grok-4.2-beta": {
           "limit": {
             "context": 2000000,
@@ -227216,6 +227954,41 @@
           ],
           "release_date": "2026-08-26",
           "last_updated": "2026-08-26",
+          "tool_call": true
+        },
+        "GLM-5.4": {
+          "limit": {
+            "context": 1048576,
+            "output": 131072
+          },
+          "cost": {
+            "input": 1.4,
+            "output": 4.4,
+            "cache_read": 0.26
+          },
+          "attachment": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "reasoning_options": [
+            {
+              "type": "effort",
+              "values": [
+                "low",
+                "high",
+                "max"
+              ]
+            }
+          ],
+          "release_date": "2026-11-23",
+          "last_updated": "2026-11-23",
           "tool_call": true
         },
         "Kimi-K2.7-Code": {
@@ -234304,6 +235077,42 @@
       "npm": "@ai-sdk/openai-compatible",
       "api": "https://api.synthetic.new/openai/v1",
       "models": {
+        "hf:Amazon-FMR/Ergo": {
+          "limit": {
+            "context": 524288,
+            "output": 65536
+          },
+          "cost": {
+            "input": 1.0,
+            "output": 3.0,
+            "cache_read": 0.03
+          },
+          "attachment": false,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "reasoning_options": [
+            {
+              "type": "effort",
+              "values": [
+                "low",
+                "medium",
+                "high",
+                "xhigh",
+                "max"
+              ]
+            }
+          ],
+          "release_date": "2026-12-01",
+          "last_updated": "2026-12-01",
+          "tool_call": true
+        },
         "hf:Qwen/Qwen3.8-27B": {
           "limit": {
             "context": 262144,
@@ -237580,41 +238389,8 @@
               ]
             }
           ],
-          "release_date": "2026-10-17",
-          "last_updated": "2026-10-17",
-          "tool_call": true
-        },
-        "deepseek/deepseek-v4-pro": {
-          "limit": {
-            "context": 1000000,
-            "output": 384000
-          },
-          "attachment": false,
-          "reasoning": true,
-          "modalities": {
-            "input": [
-              "text"
-            ],
-            "output": [
-              "text"
-            ]
-          },
-          "reasoning_options": [
-            {
-              "type": "toggle"
-            },
-            {
-              "type": "effort",
-              "values": [
-                "low",
-                "high",
-                "max"
-              ]
-            }
-          ],
-          "release_date": "2026-08-13",
-          "last_updated": "2026-08-22",
-          "status": "deprecated",
+          "release_date": "2026-12-14",
+          "last_updated": "2026-12-14",
           "tool_call": true
         },
         "glm-5-2": {
@@ -237956,41 +238732,6 @@
           "last_updated": "2026-11-16",
           "tool_call": true
         },
-        "hy4-preview": {
-          "limit": {
-            "context": 1048576,
-            "input": 983040,
-            "output": 65536
-          },
-          "cost": {
-            "input": 0.898298,
-            "output": 2.694894,
-            "cache_read": 0.044915
-          },
-          "attachment": false,
-          "reasoning": true,
-          "modalities": {
-            "input": [
-              "text"
-            ],
-            "output": [
-              "text"
-            ]
-          },
-          "reasoning_options": [
-            {
-              "type": "effort",
-              "values": [
-                "none",
-                "high"
-              ]
-            }
-          ],
-          "release_date": "2026-08-28",
-          "last_updated": "2026-08-28",
-          "status": "deprecated",
-          "tool_call": true
-        },
         "kimi-k2.7-code": {
           "limit": {
             "context": 262144,
@@ -238259,7 +239000,8 @@
           "modalities": {
             "input": [
               "text",
-              "image"
+              "image",
+              "video"
             ],
             "output": [
               "text"
@@ -238550,8 +239292,8 @@
               ]
             }
           ],
-          "release_date": "2026-10-17",
-          "last_updated": "2026-10-17",
+          "release_date": "2026-12-14",
+          "last_updated": "2026-12-14",
           "tool_call": true
         },
         "deepseek/deepseek-v4-pro": {
@@ -238947,41 +239689,6 @@
           "last_updated": "2026-11-16",
           "tool_call": true
         },
-        "hy4-preview": {
-          "limit": {
-            "context": 1048576,
-            "input": 983040,
-            "output": 65536
-          },
-          "cost": {
-            "input": 0.834,
-            "output": 2.501,
-            "cache_read": 0.042
-          },
-          "attachment": false,
-          "reasoning": true,
-          "modalities": {
-            "input": [
-              "text"
-            ],
-            "output": [
-              "text"
-            ]
-          },
-          "reasoning_options": [
-            {
-              "type": "effort",
-              "values": [
-                "none",
-                "high"
-              ]
-            }
-          ],
-          "release_date": "2026-08-28",
-          "last_updated": "2026-08-28",
-          "status": "deprecated",
-          "tool_call": true
-        },
         "kimi-k2.6": {
           "limit": {
             "context": 262144,
@@ -239218,35 +239925,6 @@
           "last_updated": "2026-10-23",
           "tool_call": true
         },
-        "mimo-v2.5-pro": {
-          "limit": {
-            "context": 1048576,
-            "output": 131072
-          },
-          "cost": {
-            "input": 0.435,
-            "output": 0.87,
-            "cache_read": 0.0036
-          },
-          "attachment": false,
-          "reasoning": true,
-          "modalities": {
-            "input": [
-              "text"
-            ],
-            "output": [
-              "text"
-            ]
-          },
-          "reasoning_options": [
-            {
-              "type": "toggle"
-            }
-          ],
-          "release_date": "2026-04-22",
-          "last_updated": "2026-04-22",
-          "tool_call": true
-        },
         "mimo-v2.6-flash": {
           "limit": {
             "context": 1048576,
@@ -239403,7 +240081,8 @@
           "modalities": {
             "input": [
               "text",
-              "image"
+              "image",
+              "video"
             ],
             "output": [
               "text"
@@ -239423,6 +240102,44 @@
           ],
           "release_date": "2026-12-03",
           "last_updated": "2026-12-03",
+          "tool_call": true
+        },
+        "minimax-m4-highspeed": {
+          "limit": {
+            "context": 1000000,
+            "output": 262144
+          },
+          "cost": {
+            "input": 1.6,
+            "output": 6.2,
+            "cache_read": 0.1
+          },
+          "attachment": true,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text",
+              "image",
+              "video"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "reasoning_options": [
+            {
+              "type": "effort",
+              "values": [
+                "low",
+                "medium",
+                "high",
+                "xhigh",
+                "max"
+              ]
+            }
+          ],
+          "release_date": "2026-12-14",
+          "last_updated": "2026-12-14",
           "tool_call": true
         },
         "step-5": {
@@ -241982,6 +242699,54 @@
           "last_updated": "2026-11-20",
           "tool_call": true
         },
+        "thinkingmachines/Inkling-2-Mini-Base": {
+          "limit": {
+            "context": 524288,
+            "output": 65536
+          },
+          "cost": {
+            "input": 0.15,
+            "output": 0.5,
+            "cache_read": 0.015
+          },
+          "attachment": false,
+          "reasoning": false,
+          "modalities": {
+            "input": [
+              "text"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "release_date": "2026-12-11",
+          "last_updated": "2026-12-11",
+          "tool_call": false
+        },
+        "thinkingmachines/Inkling-2-Mini-Base:peft:262144": {
+          "limit": {
+            "context": 524288,
+            "output": 65536
+          },
+          "cost": {
+            "input": 0.15,
+            "output": 0.5,
+            "cache_read": 0.015
+          },
+          "attachment": false,
+          "reasoning": false,
+          "modalities": {
+            "input": [
+              "text"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "release_date": "2026-12-11",
+          "last_updated": "2026-12-11",
+          "tool_call": false
+        },
         "thinkingmachines/Inkling-2-Mini:peft:262144": {
           "limit": {
             "context": 1048576,
@@ -243540,6 +244305,32 @@
           "last_updated": "2026-10-17",
           "tool_call": true
         },
+        "umans-ergo": {
+          "limit": {
+            "context": 1048576,
+            "output": 131071
+          },
+          "cost": {
+            "input": 1.0,
+            "output": 3.0,
+            "cache_read": 0.03,
+            "cache_write": 1.25
+          },
+          "attachment": false,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "reasoning_options": [],
+          "release_date": "2026-12-01",
+          "last_updated": "2026-12-01",
+          "tool_call": true
+        },
         "umans-flash": {
           "limit": {
             "context": 262144,
@@ -243890,6 +244681,32 @@
           ],
           "release_date": "2026-10-17",
           "last_updated": "2026-10-17",
+          "tool_call": true
+        },
+        "umans-ergo": {
+          "limit": {
+            "context": 1048576,
+            "output": 131071
+          },
+          "cost": {
+            "input": 0.0,
+            "output": 0.0,
+            "cache_read": 0.0,
+            "cache_write": 0.0
+          },
+          "attachment": false,
+          "reasoning": true,
+          "modalities": {
+            "input": [
+              "text"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "reasoning_options": [],
+          "release_date": "2026-12-01",
+          "last_updated": "2026-12-01",
           "tool_call": true
         },
         "umans-flash": {
@@ -245627,7 +246444,7 @@
             }
           ],
           "release_date": "2026-06-23",
-          "last_updated": "2026-06-23",
+          "last_updated": "2026-11-05",
           "tool_call": true
         },
         "doubao-seed-translation-250915": {
@@ -246098,7 +246915,7 @@
             }
           ],
           "release_date": "2026-06-23",
-          "last_updated": "2026-06-23",
+          "last_updated": "2026-11-05",
           "tool_call": true
         },
         "glm-5.3": {

@@ -426,13 +426,6 @@
       "field": "missing",
       "catalog": "-",
       "reason": "Synthetic lists Inkling 2 Mini on its own models endpoint (https://api.synthetic.new/openai/v1/models) and maps `syn:small:vision` to it; models.dev has not added it yet."
-    },
-    {
-      "provider": "synthetic",
-      "model": "hf:Amazon-FMR/Ergo",
-      "field": "missing",
-      "catalog": "-",
-      "reason": "Synthetic lists Amazon Ergo on its own models endpoint (https://api.synthetic.new/openai/v1/models); models.dev has not added it yet."
     }
   ],
   "caps": [

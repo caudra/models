@@ -426,6 +426,27 @@
       "field": "missing",
       "catalog": "-",
       "reason": "Synthetic lists Inkling 2 Mini on its own models endpoint (https://api.synthetic.new/openai/v1/models) and maps `syn:small:vision` to it; models.dev has not added it yet."
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-6.3-astra-healthcare",
+      "field": "unlisted",
+      "catalog": "2026-12-11",
+      "reason": "Part of OpenAI's API for Healthcare, offered to healthcare customers rather than as a general model (https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare)."
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-6.1-terra-healthcare",
+      "field": "unlisted",
+      "catalog": "2026-12-11",
+      "reason": "Part of OpenAI's API for Healthcare, offered to healthcare customers rather than as a general model (https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare)."
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-6-luna-healthcare",
+      "field": "unlisted",
+      "catalog": "2026-12-11",
+      "reason": "Part of OpenAI's API for Healthcare, offered to healthcare customers rather than as a general model (https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare)."
     }
   ],
   "caps": [

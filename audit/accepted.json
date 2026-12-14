@@ -219,13 +219,6 @@
     },
     {
       "provider": "copilot",
-      "model": "gemini-3.8-flash",
-      "field": "max_output",
-      "catalog": "64000",
-      "reason": "GitHub publishes no output limit (https://docs.github.com/en/copilot/reference/ai-models/supported-models); Copilot's `/models` replaces it at runtime."
-    },
-    {
-      "provider": "copilot",
       "model": "claude-sonnet-4.6",
       "field": "max_output",
       "catalog": "32000",

@@ -1,8 +1,8 @@
 {
   "$schema": "schema.json",
   "format": 1,
-  "updated_at": "2026-12-14T18:26:04.946714161Z",
-  "content_sha256": "b9eacc208f59e6d8308cc62e3e0bc7c61f4ef3e429a87941ab9f0625db442fdb",
+  "updated_at": "2026-12-14T18:29:26.282290763Z",
+  "content_sha256": "d705d1ac2a7f680a364129f342ecd7fd27e2b2449f231e50501f36958ba7d16d",
   "providers": [
     {
       "slug": "anthropic",
@@ -513,7 +513,8 @@
           "members": [
             "gpt-6-",
             "gpt-6.1-",
-            "gpt-6.2-"
+            "gpt-6.2-",
+            "gpt-6.3-"
           ]
         },
         {

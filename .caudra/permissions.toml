@@ -3,7 +3,8 @@ version = 2
 # Sessions here read untrusted provider pages. Branch protection on main and a
 # token without merge or bypass rights are the real guard. These rules allow a
 # plain `git push origin main` and stop other forms of pushing main, force
-# pushing, deleting and merging before they reach GitHub.
+# pushing and merging before they reach GitHub. Deleting a branch with
+# `git push origin --delete <branch>` asks first. Deleting main is denied.
 [shell]
 allow = ["git push origin main"]
 ask = ["git push *"]
@@ -31,7 +32,8 @@ deny = [
     "git push --all *",
     "git push --delete *",
     "git push -d *",
-    "git push origin --delete *",
+    "git push origin --delete main *",
+    "git push origin --delete refs/heads/main *",
     "git push origin -d *",
     "git branch -D *",
     "git branch -d *",

@@ -180,7 +180,7 @@ To rotate the key:
 | `image-models.json` | The models behind `image_generate`, with their prices and capabilities, per image backend |
 | `import/models-dev.json` | The reviewed models.dev import |
 | `audit/accepted.json` | Accepted catalog differences, routing changes, and deliberate caps, each with a reason |
-| `.caudra/permissions.toml` | Shell rules that deny pushes to `main`, force pushes, branch deletions, and merges |
+| `.caudra/permissions.toml` | Shell rules that allow a plain `git push origin main` and deny other pushes to `main`, force pushes, branch deletions, and merges |
 | `.caudra/skills/model-updates/SKILL.md` | Provider sources, survey instructions, and apply rules |
 | `reports/` | Ignored audit and survey reports |
 | `schema/*.v1.json` | Generated JSON schemas for the authoring files and the snapshot |

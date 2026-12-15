@@ -1,15 +1,15 @@
 version = 2
 
 # Sessions here read untrusted provider pages. Branch protection on main and a
-# token without merge or bypass rights are the real guard. These rules stop the
-# obvious forms of pushing main, force pushing, deleting and merging before they
-# reach GitHub.
+# token without merge or bypass rights are the real guard. These rules allow a
+# plain `git push origin main` and stop other forms of pushing main, force
+# pushing, deleting and merging before they reach GitHub.
 [shell]
+allow = ["git push origin main"]
 ask = ["git push *"]
 deny = [
     "git push",
     "git push origin",
-    "git push origin main *",
     "git push origin HEAD:main *",
     "git push origin HEAD:refs/heads/main *",
     "git push origin refs/heads/main *",

@@ -87,6 +87,35 @@ each change under `routing` in `audit/accepted.json` with `provider` (the catalo
 catalog row, or a row that lists one of that row's environment keys. Caudra keeps its bundled
 routing for protected rows, so only a person accepts their changes.
 
+## Run the daily survey
+
+`.caudra/hooks/model-watch.ts` is a Caudra hook. Once a day at 07:00 UTC it sets the session's
+goal to a survey that follows the `model-updates` skill: it imports and audits models.dev, reads the
+skill's sources, commits confirmed changes on `main` one provider at a time, and writes
+`reports/<UTC date>.md`. The goal tells the session not to push, but `.caudra/permissions.toml`
+allows `git push origin main`, so only that instruction stops it. Review the commits, then push
+`main` yourself.
+
+A hook belongs to one session and fires only while that session is open. Arm it from a Caudra
+session in this checkout, in Auto or autopilot so the survey's commands run without prompts:
+
+```js
+await hooks.arm({
+	name: "model-watch",
+	on: [{ kind: "schedule", cron: "0 7 * * *" }, { kind: "goal_finished" }],
+	action: { source: { file: ".caudra/hooks/model-watch.ts" } },
+	args: { first_since: "2026-12-14", continuation_limit: 30 },
+	limits: { max_per_hour: 4, max_turns_per_hour: 2 },
+	timezone: "UTC",
+	expires: "30d",
+});
+```
+
+`first_since` is the first survey's start date. A survey whose goal ends `met` moves the next
+start date to its own run date. Any other ending leaves it, so the next run covers the same days.
+A day with a run already started, or a session busy with another goal, is skipped.
+`hooks.disarm("model-watch")` stops it, and a hook expires after at most 30 days.
+
 ## Format rules for v1
 
 Every Caudra release that reads v1 must keep working with every later v1 file.
@@ -180,8 +209,9 @@ To rotate the key:
 | `image-models.json` | The models behind `image_generate`, with their prices and capabilities, per image backend |
 | `import/models-dev.json` | The reviewed models.dev import |
 | `audit/accepted.json` | Accepted catalog differences, routing changes, and deliberate caps, each with a reason |
-| `.caudra/permissions.toml` | Shell rules that allow a plain `git push origin main` and deny other pushes to `main`, force pushes, branch deletions, and merges |
+| `.caudra/permissions.toml` | Shell rules that allow a plain `git push origin main` and deny other pushes to `main`, deleting `main`, force pushes, and merges |
 | `.caudra/skills/model-updates/SKILL.md` | Provider sources, survey instructions, and apply rules |
+| `.caudra/hooks/model-watch.ts` | The hook that starts the daily survey |
 | `reports/` | Ignored audit and survey reports |
 | `schema/*.v1.json` | Generated JSON schemas for the authoring files and the snapshot |
 | `dist/v1/models.json` | The built snapshot |

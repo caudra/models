@@ -1,8 +1,8 @@
 {
   "$schema": "schema.json",
   "format": 1,
-  "updated_at": "2026-12-14T18:29:48.858643772Z",
-  "content_sha256": "526a7a61b61948d5d8cfe4cc1a420cc052e6ad59b9e27818bcef6db314f9f157",
+  "updated_at": "2026-12-16T08:14:33.019247689Z",
+  "content_sha256": "b17ce3ef7459784794a913b6cbfc538ac08a4aa8c9182eba567ad932b61464e4",
   "providers": [
     {
       "slug": "anthropic",
@@ -4736,6 +4736,19 @@
     }
   ],
   "decision_models": [
+    {
+      "protocol": "google",
+      "prefixes": [
+        "gemini-decision-2"
+      ],
+      "pricing": {
+        "input": 0.1,
+        "output": 0.0,
+        "cache_write": 0.0,
+        "cache_read": 0.0
+      },
+      "source": "https://aistudio.google.com/docs/pricing#gemini-decision-2"
+    },
     {
       "protocol": "google",
       "prefixes": [

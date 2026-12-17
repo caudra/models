@@ -1,8 +1,8 @@
 {
   "$schema": "schema.json",
   "format": 1,
-  "updated_at": "2026-12-17T07:05:15.811606045Z",
-  "content_sha256": "38712bdb9ea789e05874d5d4456e48016ce57734c996a4dba2b22837eb9d4a86",
+  "updated_at": "2026-12-17T07:06:03.398463976Z",
+  "content_sha256": "97fca3e7907cff3ee42f286635ce5924999a933dd1ce95ccd4ad75321303cd87",
   "providers": [
     {
       "slug": "anthropic",
@@ -2606,6 +2606,62 @@
               ]
             }
           ]
+        },
+        {
+          "prefixes": [
+            "kimi-k3.1-pro"
+          ],
+          "small": false,
+          "default": false,
+          "vision": true,
+          "family": "generic",
+          "pricing": {
+            "input": 2.0,
+            "output": 10.0,
+            "cache_write": 0.0,
+            "cache_read": 0.2
+          },
+          "max_output_tokens": 100000,
+          "context_window": 200000,
+          "reasoning_options": [
+            {
+              "type": "effort",
+              "values": [
+                "low",
+                "high",
+                "max"
+              ]
+            }
+          ],
+          "source": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/"
+        },
+        {
+          "prefixes": [
+            "kimi-k3"
+          ],
+          "small": false,
+          "default": false,
+          "vision": true,
+          "family": "generic",
+          "pricing": {
+            "input": 3.0,
+            "output": 15.0,
+            "cache_write": 0.0,
+            "cache_read": 0.3
+          },
+          "max_output_tokens": 100000,
+          "context_window": 200000,
+          "reasoning_options": [
+            {
+              "type": "effort",
+              "values": [
+                "low",
+                "high",
+                "max"
+              ]
+            }
+          ],
+          "source": "https://docs.github.com/en/copilot/reference/copilot-billing/models-and-pricing"
         }
       ],
       "availability": [
@@ -2616,6 +2672,14 @@
           },
           "note": "Shutdown of the cloud model from <https://blog.github.com/changelog/2026-11-17-upcoming-deprecation-of-mai-code-1-1-flash-in-december/>.",
           "source": "https://blog.github.com/changelog/2026-11-17-upcoming-deprecation-of-mai-code-1-1-flash-in-december/"
+        },
+        {
+          "prefix": "kimi-k3",
+          "during": {
+            "until": "2026-12-18"
+          },
+          "note": "GitHub moved Kimi K3's deprecation from 2026-12-14 to 2026-12-18 (<https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/>).",
+          "source": "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/"
         }
       ]
     },
@@ -3445,6 +3509,62 @@
               ]
             }
           ]
+        },
+        {
+          "prefixes": [
+            "kimi-k3.1-pro"
+          ],
+          "small": false,
+          "default": false,
+          "vision": true,
+          "family": "generic",
+          "pricing": {
+            "input": 2.0,
+            "output": 10.0,
+            "cache_write": 0.0,
+            "cache_read": 0.2
+          },
+          "max_output_tokens": 100000,
+          "context_window": 200000,
+          "reasoning_options": [
+            {
+              "type": "effort",
+              "values": [
+                "low",
+                "high",
+                "max"
+              ]
+            }
+          ],
+          "source": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/"
+        },
+        {
+          "prefixes": [
+            "kimi-k3"
+          ],
+          "small": false,
+          "default": false,
+          "vision": true,
+          "family": "generic",
+          "pricing": {
+            "input": 3.0,
+            "output": 15.0,
+            "cache_write": 0.0,
+            "cache_read": 0.3
+          },
+          "max_output_tokens": 100000,
+          "context_window": 200000,
+          "reasoning_options": [
+            {
+              "type": "effort",
+              "values": [
+                "low",
+                "high",
+                "max"
+              ]
+            }
+          ],
+          "source": "https://docs.github.com/en/copilot/reference/copilot-billing/models-and-pricing"
         }
       ],
       "availability": [
@@ -3455,6 +3575,14 @@
           },
           "note": "Shutdown of the cloud model from <https://blog.github.com/changelog/2026-11-17-upcoming-deprecation-of-mai-code-1-1-flash-in-december/>.",
           "source": "https://blog.github.com/changelog/2026-11-17-upcoming-deprecation-of-mai-code-1-1-flash-in-december/"
+        },
+        {
+          "prefix": "kimi-k3",
+          "during": {
+            "until": "2026-12-18"
+          },
+          "note": "GitHub moved Kimi K3's deprecation from 2026-12-14 to 2026-12-18 (<https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/>).",
+          "source": "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/"
         }
       ],
       "note": "Shares Copilot's model table under its own slug, so discovered metadata\nfor one account never lands on the other."

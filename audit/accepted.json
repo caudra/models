@@ -414,6 +414,13 @@
       "reason": "Synthetic lists Inkling 2 Mini on its own models endpoint (https://api.synthetic.new/openai/v1/models) and maps `syn:small:vision` to it; models.dev has not added it yet."
     },
     {
+      "provider": "synthetic",
+      "model": "hf:deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "field": "missing",
+      "catalog": "-",
+      "reason": "Synthetic lists DeepSeek V4.1 Flash 12/14 on its own models endpoint (https://api.synthetic.new/openai/v1/models), where it replaces the 10/17 snapshot and backs `syn:large:text`; models.dev has not added it yet."
+    },
+    {
       "provider": "openai",
       "model": "gpt-6.3-astra-healthcare",
       "field": "unlisted",

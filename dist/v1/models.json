@@ -1,8 +1,8 @@
 {
   "$schema": "schema.json",
   "format": 1,
-  "updated_at": "2026-12-17T07:02:48.225645564Z",
-  "content_sha256": "3fe488b55cc8d84b776df30c6f11b7f2a48eb77bad0b1bb361c8ef82b5c75698",
+  "updated_at": "2026-12-17T07:05:15.811606045Z",
+  "content_sha256": "38712bdb9ea789e05874d5d4456e48016ce57734c996a4dba2b22837eb9d4a86",
   "providers": [
     {
       "slug": "anthropic",
@@ -4305,7 +4305,7 @@
         },
         {
           "prefixes": [
-            "hf:deepseek-ai/DeepSeek-V4.1-Flash-1017"
+            "hf:deepseek-ai/DeepSeek-V4.1-Flash-1214"
           ],
           "small": false,
           "default": false,
@@ -4330,7 +4330,8 @@
                 "max"
               ]
             }
-          ]
+          ],
+          "source": "https://api.synthetic.new/openai/v1/models"
         },
         {
           "prefixes": [

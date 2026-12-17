@@ -98,7 +98,7 @@
     },
     {
       "prefixes": [
-        "hf:deepseek-ai/DeepSeek-V4.1-Flash-1017"
+        "hf:deepseek-ai/DeepSeek-V4.1-Flash-1214"
       ],
       "small": false,
       "default": false,
@@ -123,7 +123,8 @@
             "max"
           ]
         }
-      ]
+      ],
+      "source": "https://api.synthetic.new/openai/v1/models"
     },
     {
       "prefixes": [

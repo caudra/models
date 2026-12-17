@@ -474,5 +474,42 @@
       "reason": "xAI documents no text output limit for Grok 4.5 and later (docs.x.ai/developers/grok-4-7), so the table asks for at most this many."
     }
   ],
-  "routing": []
+  "routing": [
+    {
+      "provider": "lilac",
+      "field": "api",
+      "catalog": "-",
+      "reason": "models.dev dropped Lilac. getlilac.com now sells GPU cluster operations software with no inference API, and https://api.getlilac.com/v1 returns HTTP 410 Gone (checked 2026-12-17)."
+    },
+    {
+      "provider": "lilac",
+      "field": "env",
+      "catalog": "-",
+      "reason": "models.dev dropped Lilac. getlilac.com now sells GPU cluster operations software with no inference API, and https://api.getlilac.com/v1 returns HTTP 410 Gone (checked 2026-12-17)."
+    },
+    {
+      "provider": "lilac",
+      "field": "npm",
+      "catalog": "-",
+      "reason": "models.dev dropped Lilac. getlilac.com now sells GPU cluster operations software with no inference API, and https://api.getlilac.com/v1 returns HTTP 410 Gone (checked 2026-12-17)."
+    },
+    {
+      "provider": "llmtech",
+      "field": "api",
+      "catalog": "-",
+      "reason": "models.dev dropped LLM Tech. https://llmtech.eu says the LLM Tech API was shut down on 31 October 2026, and https://api.llmtech.eu/v1 returns HTTP 410 Gone (checked 2026-12-17)."
+    },
+    {
+      "provider": "llmtech",
+      "field": "env",
+      "catalog": "-",
+      "reason": "models.dev dropped LLM Tech. https://llmtech.eu says the LLM Tech API was shut down on 31 October 2026, and https://api.llmtech.eu/v1 returns HTTP 410 Gone (checked 2026-12-17)."
+    },
+    {
+      "provider": "llmtech",
+      "field": "npm",
+      "catalog": "-",
+      "reason": "models.dev dropped LLM Tech. https://llmtech.eu says the LLM Tech API was shut down on 31 October 2026, and https://api.llmtech.eu/v1 returns HTTP 410 Gone (checked 2026-12-17)."
+    }
+  ]
 }

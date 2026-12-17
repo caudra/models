@@ -40,14 +40,14 @@
       "model": "gemini-3.1-pro-preview",
       "field": "unlisted",
       "catalog": "2026-02-19",
-      "reason": "A preview overtaken by stable gemini-4-argon, which costs less and which Google calls its most capable model (https://ai.google.dev/gemini-api/docs/pricing)."
+      "reason": "A preview superseded by stable gemini-4-carbon, which Google calls its most capable reasoning model (https://ai.google.dev/gemini-api/docs/pricing)."
     },
     {
       "provider": "google",
       "model": "gemini-3.1-pro-preview-customtools",
       "field": "unlisted",
       "catalog": "2026-02-19",
-      "reason": "A preview overtaken by stable gemini-4-argon, which costs less and which Google calls its most capable model (https://ai.google.dev/gemini-api/docs/pricing)."
+      "reason": "A preview superseded by stable gemini-4-carbon, which Google calls its most capable reasoning model (https://ai.google.dev/gemini-api/docs/pricing)."
     },
     {
       "provider": "google",

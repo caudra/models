@@ -181,6 +181,34 @@
         }
       ],
       "note": "The output limit of every Gemini model in the table. On Gemini 4 it is the\nmost one streaming request returns. Asking for more starts long decode,\nwhich stops with `CONTINUATION` and expects the client to resume."
+    },
+    {
+      "prefixes": [
+        "gemini-3.1-flash-lite"
+      ],
+      "small": true,
+      "vision": true,
+      "family": "gemini",
+      "pricing": {
+        "input": 0.25,
+        "output": 1.5,
+        "cache_write": 0.0,
+        "cache_read": 0.025
+      },
+      "max_output_tokens": 65536,
+      "context_window": 1048576,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "minimal",
+            "low",
+            "medium",
+            "high"
+          ]
+        }
+      ],
+      "note": "Stable model Google shuts down on 2027-05-07 in favor of gemini-3.5-flash-lite\n(<https://ai.google.dev/gemini-api/docs/deprecations>). Text, image and video\nrates from <https://ai.google.dev/gemini-api/docs/pricing>."
     }
   ],
   "price_periods": [
@@ -253,6 +281,16 @@
       },
       "note": "From 2027-01-12 Google bills Gemini 4 cache writes at 1.25 times the base\ninput rate. Cache reads stay at 0.05 times\n(<https://ai.google.dev/gemini-api/docs/caching#gemini-4-caching-pricing-changes>).",
       "source": "https://ai.google.dev/gemini-api/docs/caching#gemini-4-caching-pricing-changes"
+    }
+  ],
+  "availability": [
+    {
+      "prefix": "gemini-3.1-flash-lite",
+      "during": {
+        "until": "2027-05-07"
+      },
+      "note": "Shutdown date from <https://ai.google.dev/gemini-api/docs/deprecations>.",
+      "source": "https://ai.google.dev/gemini-api/docs/deprecations"
     }
   ]
 }

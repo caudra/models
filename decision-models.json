@@ -52,10 +52,23 @@
     {
       "protocol": "typesafe",
       "prefixes": [
+        "jev-1.16",
+        "jev-preview"
+      ],
+      "pricing": {
+        "input": 0.021,
+        "output": 0.0,
+        "cache_write": 0.0,
+        "cache_read": 0.0
+      },
+      "source": "https://docs.typesafe.ai/models"
+    },
+    {
+      "protocol": "typesafe",
+      "prefixes": [
         "jev-1.14",
         "jev-1.13",
-        "jev-latest",
-        "jev-preview"
+        "jev-latest"
       ],
       "pricing": {
         "input": 0.042,

@@ -1,8 +1,8 @@
 {
   "$schema": "schema.json",
   "format": 1,
-  "updated_at": "2026-12-17T07:06:03.398463976Z",
-  "content_sha256": "97fca3e7907cff3ee42f286635ce5924999a933dd1ce95ccd4ad75321303cd87",
+  "updated_at": "2026-12-17T07:06:31.055621434Z",
+  "content_sha256": "8e3706ee568a63a7ecaa1517ba8ee36972b9c35b42ee4cc59daaaa8e3093be43",
   "providers": [
     {
       "slug": "anthropic",
@@ -4864,10 +4864,23 @@
     {
       "protocol": "typesafe",
       "prefixes": [
+        "jev-1.16",
+        "jev-preview"
+      ],
+      "pricing": {
+        "input": 0.021,
+        "output": 0.0,
+        "cache_write": 0.0,
+        "cache_read": 0.0
+      },
+      "source": "https://docs.typesafe.ai/models"
+    },
+    {
+      "protocol": "typesafe",
+      "prefixes": [
         "jev-1.14",
         "jev-1.13",
-        "jev-latest",
-        "jev-preview"
+        "jev-latest"
       ],
       "pricing": {
         "input": 0.042,

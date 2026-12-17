@@ -38,6 +38,12 @@
         "$ref": "#/$defs/ImageModel"
       }
     },
+    "embedding_models": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/EmbeddingModel"
+      }
+    },
     "catalog": {
       "type": "object",
       "additionalProperties": {
@@ -601,6 +607,13 @@
         "pricing": {
           "$ref": "#/$defs/Pricing"
         },
+        "price_periods": {
+          "description": "A price for a span of days. At most one per entry.",
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/PricingPeriod"
+          }
+        },
         "source": {
           "type": "string"
         }
@@ -609,6 +622,35 @@
         "protocol",
         "pricing",
         "source"
+      ]
+    },
+    "PricingPeriod": {
+      "description": "A price an entry has for a span of UTC days. Outside `during`, the entry's\nown `pricing` applies.",
+      "type": "object",
+      "properties": {
+        "during": {
+          "$ref": "#/$defs/Period"
+        },
+        "pricing": {
+          "$ref": "#/$defs/Pricing"
+        },
+        "note": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "source": {
+          "description": "The page that announces the price.",
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "during",
+        "pricing"
       ]
     },
     "ImageModel": {
@@ -632,6 +674,13 @@
         },
         "pricing": {
           "$ref": "#/$defs/ImagePricing"
+        },
+        "price_periods": {
+          "description": "A price for a span of days. At most one per entry.",
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ImagePricingPeriod"
+          }
         },
         "max_references": {
           "description": "How many reference images one call may carry. 0 means text only.",
@@ -769,6 +818,151 @@
             "type"
           ]
         }
+      ]
+    },
+    "ImagePricingPeriod": {
+      "description": "A price an entry has for a span of UTC days. Outside `during`, the entry's\nown `pricing` applies.",
+      "type": "object",
+      "properties": {
+        "during": {
+          "$ref": "#/$defs/Period"
+        },
+        "pricing": {
+          "$ref": "#/$defs/ImagePricing"
+        },
+        "note": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "source": {
+          "description": "The page that announces the price.",
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "during",
+        "pricing"
+      ]
+    },
+    "EmbeddingModel": {
+      "description": "A model an embedding endpoint serves. Caudra uses these prices for\nestimates only.",
+      "type": "object",
+      "properties": {
+        "backend": {
+          "description": "The embedding preset that serves it, such as `openai`, `gemini` or\n`voyage`.",
+          "type": "string"
+        },
+        "prefixes": {
+          "description": "Model ids this entry prices. The longest prefix an id starts with\nwins, so a dated snapshot is priced by its model's entry.",
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "display_name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "pricing": {
+          "$ref": "#/$defs/EmbeddingPricing"
+        },
+        "dimensions": {
+          "description": "The default vector width.",
+          "type": [
+            "integer",
+            "null"
+          ],
+          "format": "uint32",
+          "minimum": 0
+        },
+        "max_input_tokens": {
+          "description": "The most tokens one input may hold.",
+          "type": [
+            "integer",
+            "null"
+          ],
+          "format": "uint32",
+          "minimum": 0
+        },
+        "price_periods": {
+          "description": "A price for a span of days. At most one per entry.",
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/EmbeddingPricingPeriod"
+          }
+        },
+        "note": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "source": {
+          "description": "The provider page that states the prices.",
+          "type": "string"
+        }
+      },
+      "required": [
+        "backend",
+        "pricing",
+        "source"
+      ]
+    },
+    "EmbeddingPricing": {
+      "description": "What embedding input costs, in US dollars per million tokens.",
+      "type": "object",
+      "properties": {
+        "input": {
+          "type": "number",
+          "format": "double"
+        },
+        "batch_input": {
+          "description": "The rate through the provider's batch API, when it has one.",
+          "type": [
+            "number",
+            "null"
+          ],
+          "format": "double"
+        }
+      },
+      "required": [
+        "input"
+      ]
+    },
+    "EmbeddingPricingPeriod": {
+      "description": "A price an entry has for a span of UTC days. Outside `during`, the entry's\nown `pricing` applies.",
+      "type": "object",
+      "properties": {
+        "during": {
+          "$ref": "#/$defs/Period"
+        },
+        "pricing": {
+          "$ref": "#/$defs/EmbeddingPricing"
+        },
+        "note": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "source": {
+          "description": "The page that announces the price.",
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "during",
+        "pricing"
       ]
     },
     "CatalogProvider": {

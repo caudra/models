@@ -24,7 +24,7 @@ const condition = [
   `The model-watch survey of ${today} is finished.`,
   "Start on main with a clean tree: run git fetch origin, and stop to report if local main has diverged from origin/main.",
   `Then follow .caudra/skills/model-updates/SKILL.md for every change since ${since}:`,
-  `run make import and make audit SINCE=${since}, read every source the skill lists and every decision-model source,`,
+  `run make import and make audit SINCE=${since}, read every source the skill lists and every decision-model and embedding-model source,`,
   "and apply each confirmed change with make build and make check, one commit per provider, as the skill says.",
   `Write the expanded report to reports/${today}.md.`,
   "Do not push. End with a summary of the commits and of every finding left for a person.",

@@ -232,13 +232,6 @@
       "reason": "Deprecated on 2026-10-19 in most Copilot experiences, with Grok 4.7 as the suggested alternative (https://github.blog/changelog/2026-10-19-github-copilot-models-deprecated-on-october-19-2026/). Copilot's live listing still covers it wherever it is served."
     },
     {
-      "provider": "google",
-      "model": "gemini-4-argon",
-      "field": "max_output",
-      "catalog": "32768",
-      "reason": "Google's model page (ai.google.dev/gemini-api/docs/models) gives Gemini 4 Argon 65,536 output tokens."
-    },
-    {
       "provider": "xai",
       "model": "grok-4.7",
       "field": "tiers",

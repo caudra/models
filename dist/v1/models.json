@@ -1,8 +1,8 @@
 {
   "$schema": "schema.json",
   "format": 1,
-  "updated_at": "2026-12-17T07:01:44.784189652Z",
-  "content_sha256": "41dd73e214a1f8298e454f39db476c212de1a80638b03e1050eeeccdab8475dd",
+  "updated_at": "2026-12-17T07:02:48.225645564Z",
+  "content_sha256": "3fe488b55cc8d84b776df30c6f11b7f2a48eb77bad0b1bb361c8ef82b5c75698",
   "providers": [
     {
       "slug": "anthropic",
@@ -1622,34 +1622,6 @@
         },
         {
           "prefixes": [
-            "gemini-4-argon"
-          ],
-          "small": false,
-          "default": false,
-          "vision": true,
-          "family": "gemini",
-          "pricing": {
-            "input": 2.0,
-            "output": 10.0,
-            "cache_write": 0.0,
-            "cache_read": 0.1
-          },
-          "max_output_tokens": 65536,
-          "context_window": 1048576,
-          "reasoning_options": [
-            {
-              "type": "effort",
-              "values": [
-                "low",
-                "medium",
-                "high"
-              ]
-            }
-          ],
-          "note": "The output limit of every Gemini model in the table. On Gemini 4 it is the\nmost one streaming request returns. Asking for more starts long decode,\nwhich stops with `CONTINUATION` and expects the client to resume.\n\nGemini 4 and 3 take a `thinkingLevel` and cannot turn thinking off, so\n`off` runs at the lowest level. Argon and 3.8 Flash reject `minimal`.\n\nIntroductory through 2026-11-30, see `PRICE_CHANGES`."
-        },
-        {
-          "prefixes": [
             "gemini-3.8-flash"
           ],
           "small": false,
@@ -1674,7 +1646,7 @@
               ]
             }
           ],
-          "note": "The output limit of every Gemini model in the table. On Gemini 4 it is the\nmost one streaming request returns. Asking for more starts long decode,\nwhich stops with `CONTINUATION` and expects the client to resume.\n\nGemini 4 and 3 take a `thinkingLevel` and cannot turn thinking off, so\n`off` runs at the lowest level. Argon and 3.8 Flash reject `minimal`.\n\nIntroductory through 2026-12-31, see `PRICE_CHANGES`."
+          "note": "The output limit of every Gemini model in the table. On Gemini 4 it is the\nmost one streaming request returns. Asking for more starts long decode,\nwhich stops with `CONTINUATION` and expects the client to resume.\n\nGemini 4 and 3 take a `thinkingLevel` and cannot turn thinking off, so\n`off` runs at the lowest level. 3.8 Flash rejects `minimal`.\n\nIntroductory through 2026-12-31, see `PRICE_CHANGES`."
         },
         {
           "prefixes": [
@@ -1736,20 +1708,6 @@
         }
       ],
       "price_periods": [
-        {
-          "prefix": "gemini-4-argon",
-          "during": {
-            "from": "2026-12-01"
-          },
-          "pricing": {
-            "input": 4.0,
-            "output": 20.0,
-            "cache_write": 0.0,
-            "cache_read": 0.2
-          },
-          "note": "Introductory rates Google ends on a set day, from\n<https://ai.google.dev/gemini-api/docs/pricing>.",
-          "source": "https://ai.google.dev/gemini-api/docs/pricing"
-        },
         {
           "prefix": "gemini-3.8-flash",
           "during": {
@@ -1819,16 +1777,6 @@
           },
           "note": "From 2027-01-12 Google bills Gemini 4 cache writes at 1.25 times the base\ninput rate. Cache reads stay at 0.05 times\n(<https://ai.google.dev/gemini-api/docs/caching#gemini-4-caching-pricing-changes>).",
           "source": "https://ai.google.dev/gemini-api/docs/caching#gemini-4-caching-pricing-changes"
-        }
-      ],
-      "availability": [
-        {
-          "prefix": "gemini-4-argon",
-          "during": {
-            "until": "2026-12-15"
-          },
-          "note": "Google deprecated Gemini 4 Argon on 2026-12-01. From 2026-12-15 its API requests route to Gemini 4 Carbon at Carbon's rates.",
-          "source": "https://ai.google.dev/gemini-api/docs/deprecations"
         }
       ]
     },

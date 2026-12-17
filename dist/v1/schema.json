@@ -549,15 +549,18 @@
       ]
     },
     "Period": {
+      "description": "A span of UTC days.",
       "type": "object",
       "properties": {
         "from": {
+          "description": "The first day in the span. Without it, the span has no start.",
           "type": [
             "string",
             "null"
           ]
         },
         "until": {
+          "description": "The first day after the span. Without it, the span has no end.",
           "type": [
             "string",
             "null"
@@ -629,6 +632,7 @@
       "type": "object",
       "properties": {
         "during": {
+          "description": "The days this price applies. Needs a `from` or an `until` date.",
           "$ref": "#/$defs/Period"
         },
         "pricing": {
@@ -825,6 +829,7 @@
       "type": "object",
       "properties": {
         "during": {
+          "description": "The days this price applies. Needs a `from` or an `until` date.",
           "$ref": "#/$defs/Period"
         },
         "pricing": {
@@ -941,6 +946,7 @@
       "type": "object",
       "properties": {
         "during": {
+          "description": "The days this price applies. Needs a `from` or an `until` date.",
           "$ref": "#/$defs/Period"
         },
         "pricing": {

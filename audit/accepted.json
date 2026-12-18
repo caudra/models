@@ -232,6 +232,13 @@
       "reason": "Deprecated on 2026-10-19 in most Copilot experiences, with Grok 4.7 as the suggested alternative (https://github.blog/changelog/2026-10-19-github-copilot-models-deprecated-on-october-19-2026/). Copilot's live listing still covers it wherever it is served."
     },
     {
+      "provider": "copilot",
+      "model": "mai-code-1.1-flash",
+      "field": "unlisted",
+      "catalog": "2026-08-11",
+      "reason": "GitHub retired the cloud model on 2026-12-18, with the latest MAI Code Flash model as the alternative (https://blog.github.com/changelog/2026-11-17-upcoming-deprecation-of-mai-code-1-1-flash-in-december/). Only the local model remains."
+    },
+    {
       "provider": "xai",
       "model": "grok-4.7",
       "field": "tiers",

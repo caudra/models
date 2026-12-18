@@ -105,35 +105,6 @@
     },
     {
       "prefixes": [
-        "mai-code-1.1-flash"
-      ],
-      "small": true,
-      "default": false,
-      "vision": true,
-      "family": "generic",
-      "pricing": {
-        "input": 0.2,
-        "output": 1.2,
-        "cache_write": 0.0,
-        "cache_read": 0.02
-      },
-      "max_output_tokens": 100000,
-      "context_window": 200000,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "low",
-            "medium",
-            "high"
-          ]
-        }
-      ],
-      "source": "https://docs.github.com/en/copilot/reference/copilot-billing/models-and-pricing",
-      "note": "GitHub's Models and pricing page lists $0.20 input, $0.02 cached and $1.20\noutput for MAI-Code 1.1 Flash, with no cache-write charge."
-    },
-    {
-      "prefixes": [
         "mai-code-2-flash"
       ],
       "small": true,
@@ -853,52 +824,6 @@
         }
       ],
       "source": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/"
-    },
-    {
-      "prefixes": [
-        "kimi-k3"
-      ],
-      "small": false,
-      "default": false,
-      "vision": true,
-      "family": "generic",
-      "pricing": {
-        "input": 3.0,
-        "output": 15.0,
-        "cache_write": 0.0,
-        "cache_read": 0.3
-      },
-      "max_output_tokens": 100000,
-      "context_window": 200000,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "low",
-            "high",
-            "max"
-          ]
-        }
-      ],
-      "source": "https://docs.github.com/en/copilot/reference/copilot-billing/models-and-pricing"
-    }
-  ],
-  "availability": [
-    {
-      "prefix": "mai-code-1.1-flash",
-      "during": {
-        "until": "2026-12-18"
-      },
-      "note": "Shutdown of the cloud model from <https://blog.github.com/changelog/2026-11-17-upcoming-deprecation-of-mai-code-1-1-flash-in-december/>.",
-      "source": "https://blog.github.com/changelog/2026-11-17-upcoming-deprecation-of-mai-code-1-1-flash-in-december/"
-    },
-    {
-      "prefix": "kimi-k3",
-      "during": {
-        "until": "2026-12-18"
-      },
-      "note": "GitHub moved Kimi K3's deprecation from 2026-12-14 to 2026-12-18 (<https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/>).",
-      "source": "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/"
     }
   ]
 }

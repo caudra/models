@@ -1,8 +1,8 @@
 {
   "$schema": "schema.json",
   "format": 1,
-  "updated_at": "2026-12-18T07:01:43.89254566Z",
-  "content_sha256": "6ab068bb9c596ed930aa8bb030874c28ee0e9eaa04cb0740404592ecd8eab217",
+  "updated_at": "2026-12-18T07:08:39.619395444Z",
+  "content_sha256": "b6c7ee30107beb543b4f6debb99533599eebc233bb53bf7d8a36148f7e755795",
   "providers": [
     {
       "slug": "anthropic",
@@ -3794,10 +3794,10 @@
             "input": 1.4,
             "output": 4.4,
             "cache_write": 0.0,
-            "cache_read": 0.14
+            "cache_read": 0.18
           },
           "context_window": 1000000,
-          "note": "Z.AI GLM-5.4, hosted by Mistral since 2026-12-02\n(<https://docs.mistral.ai/models/zai-glm-5-4>). Mistral says \"up to 128K\"\noutput without an exact figure, so the entry leaves `max_output_tokens` to\nthe provider fallback."
+          "note": "Z.AI GLM-5.4, hosted by Mistral since 2026-12-02\n(<https://docs.mistral.ai/models/zai-glm-5-4>). Cached input is $0.18 per\nmillion tokens there as of 2026-12-18, up from $0.14. Mistral says \"up to 128K\"\noutput without an exact figure, so the entry leaves `max_output_tokens` to\nthe provider fallback."
         },
         {
           "prefixes": [
@@ -3869,6 +3869,46 @@
             "cache_read": 0.007
           },
           "context_window": 1000000
+        },
+        {
+          "prefixes": [
+            "mistral-5-flash",
+            "mistral-5-0-flash"
+          ],
+          "small": false,
+          "default": false,
+          "vision": true,
+          "family": "generic",
+          "pricing": {
+            "input": 0.21,
+            "output": 0.6,
+            "cache_write": 0.0,
+            "cache_read": 0.025
+          },
+          "max_output_tokens": 256000,
+          "context_window": 1000000,
+          "note": "Mistral 5 Flash, an open-weight 422B (24B active) mixture-of-experts model in public preview since\n2026-12-17 (<https://docs.mistral.ai/models/mistral-5-flash>). It takes text and images,\nreturns reasoning, and supports function calling. Mistral's reasoning page does\nnot list its `reasoning_effort` values yet, so the entry sets no reasoning options.",
+          "source": "https://docs.mistral.ai/models/mistral-5-flash"
+        },
+        {
+          "prefixes": [
+            "mistral-5-nano",
+            "mistral-5-0-nano"
+          ],
+          "small": true,
+          "default": false,
+          "vision": true,
+          "family": "generic",
+          "pricing": {
+            "input": 0.105,
+            "output": 0.3,
+            "cache_write": 0.0,
+            "cache_read": 0.0125
+          },
+          "max_output_tokens": 256000,
+          "context_window": 1000000,
+          "note": "Mistral 5 Nano, an open-weight 95B (6.7B active) mixture-of-experts model in public preview since\n2026-12-17 (<https://docs.mistral.ai/models/mistral-5-nano>). It takes text and images,\nreturns reasoning, and supports function calling. Mistral's reasoning page does\nnot list its `reasoning_effort` values yet, so the entry sets no reasoning options.",
+          "source": "https://docs.mistral.ai/models/mistral-5-nano"
         },
         {
           "prefixes": [

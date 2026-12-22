@@ -95,8 +95,8 @@ goal to a survey that follows the `model-updates` skill: it imports and audits m
 skill's sources, commits confirmed changes on `main` one provider at a time, and writes
 `reports/<UTC date>.md`. Once `make build` leaves no diff and `make check` passes, the session
 pushes `main` with `git push origin main` and checks that the `publish` run succeeds.
-`.caudra/permissions.toml` denies force pushes and every other way of pushing `main`. Review the
-report's findings for a person after each run.
+`.caudra/permissions.toml` denies force pushes, and a push that no rule allows or denies asks
+first. Review the report's findings for a person after each run.
 
 A hook belongs to one session and fires only while that session is open. Arm it from a Caudra
 session in this checkout, in Auto or autopilot so the survey's commands run without prompts:

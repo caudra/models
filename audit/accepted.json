@@ -23,13 +23,6 @@
     },
     {
       "provider": "google",
-      "model": "gemini-3.1-flash-lite-image",
-      "field": "unlisted",
-      "catalog": "2026-06-30",
-      "reason": "Nano Banana 2 Lite, an image generation model (https://ai.google.dev/gemini-api/docs/models)."
-    },
-    {
-      "provider": "google",
       "model": "gemini-3.1-flash-live-preview",
       "field": "unlisted",
       "catalog": "2026-03-26",
@@ -363,6 +356,48 @@
       "field": "unlisted",
       "catalog": "2026-09-02",
       "reason": "A floating alias Google hot-swaps with each release (https://ai.google.dev/gemini-api/docs/models#latest); the table lists the models themselves."
+    },
+    {
+      "provider": "google",
+      "model": "gemini-3.8-flash",
+      "field": "input",
+      "catalog": "1.5",
+      "reason": "Google's pricing page lists $0.75 input through 2026-12-31 and $1.50 from 2027-01-01 (https://ai.google.dev/gemini-api/docs/pricing). The table holds the standard rate, and the introductory rate runs as a price period until 2027-01-01, when this acceptance goes stale."
+    },
+    {
+      "provider": "google",
+      "model": "gemini-3.8-flash",
+      "field": "output",
+      "catalog": "7.5",
+      "reason": "Google's pricing page lists $3.75 output through 2026-12-31 and $7.50 from 2027-01-01 (https://ai.google.dev/gemini-api/docs/pricing). The table holds the standard rate, and the introductory rate runs as a price period until 2027-01-01, when this acceptance goes stale."
+    },
+    {
+      "provider": "google",
+      "model": "gemini-3.8-flash",
+      "field": "cache_read",
+      "catalog": "0.15",
+      "reason": "Google's pricing page lists $0.075 cached input through 2026-12-31 and $0.15 from 2027-01-01 (https://ai.google.dev/gemini-api/docs/pricing). The table holds the standard rate, and the introductory rate runs as a price period until 2027-01-01, when this acceptance goes stale."
+    },
+    {
+      "provider": "google",
+      "model": "gemini-3.6-flash",
+      "field": "input",
+      "catalog": "1.5",
+      "reason": "Google's pricing page lists $0.75 input through 2026-12-31 and $1.50 from 2027-01-01 (https://ai.google.dev/gemini-api/docs/pricing). The table holds the standard rate, and the introductory rate runs as a price period until 2027-01-01, when this acceptance goes stale."
+    },
+    {
+      "provider": "google",
+      "model": "gemini-3.6-flash",
+      "field": "output",
+      "catalog": "7.5",
+      "reason": "Google's pricing page lists $3.75 output through 2026-12-31 and $7.50 from 2027-01-01 (https://ai.google.dev/gemini-api/docs/pricing). The table holds the standard rate, and the introductory rate runs as a price period until 2027-01-01, when this acceptance goes stale."
+    },
+    {
+      "provider": "google",
+      "model": "gemini-3.6-flash",
+      "field": "cache_read",
+      "catalog": "0.15",
+      "reason": "Google's pricing page lists $0.075 cached input through 2026-12-31 and $0.15 from 2027-01-01 (https://ai.google.dev/gemini-api/docs/pricing). The table holds the standard rate, and the introductory rate runs as a price period until 2027-01-01, when this acceptance goes stale."
     },
     {
       "provider": "openai",

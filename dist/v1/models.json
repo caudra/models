@@ -1,8 +1,8 @@
 {
   "$schema": "schema.json",
   "format": 1,
-  "updated_at": "2026-12-22T12:16:43.659224304Z",
-  "content_sha256": "2df599556cc39144b7f89013a3fe12d0a84d1accb50418a147701c7c27034625",
+  "updated_at": "2026-12-22T12:16:49.688414818Z",
+  "content_sha256": "2d2365c98b58ca904806c665d9e91be38d865845b6cb7692bbbff23e7d0626fa",
   "providers": [
     {
       "slug": "anthropic",
@@ -1657,6 +1657,37 @@
         },
         {
           "prefixes": [
+            "gemini-helium"
+          ],
+          "small": false,
+          "default": false,
+          "vision": true,
+          "family": "gemini",
+          "pricing": {
+            "input": 1.5,
+            "output": 7.5,
+            "cache_write": 0.0,
+            "cache_read": 0.075
+          },
+          "max_output_tokens": 65536,
+          "context_window": 1048576,
+          "reasoning_options": [
+            {
+              "type": "effort",
+              "values": [
+                "minimal",
+                "low",
+                "medium",
+                "high",
+                "xhigh"
+              ]
+            }
+          ],
+          "note": "Gemini Helium succeeds Gemini 4 Hydrogen at the same price: $1.50 input,\n$7.50 output and $0.075 cached input. It caches implicitly only, so there\nare no cache writes to bill. The output limit is the 65,536-token default\nper request, out of a shared 1M-token window.\n\nIt takes five thinking levels, from minimal to xhigh, and cannot turn\nthinking off, so `off` runs at minimal.",
+          "source": "https://ai.google.dev/gemini-api/docs/models/gemini-helium"
+        },
+        {
+          "prefixes": [
             "gemini-4-hydrogen"
           ],
           "small": false,
@@ -1693,10 +1724,10 @@
           "vision": true,
           "family": "gemini",
           "pricing": {
-            "input": 0.75,
-            "output": 3.75,
+            "input": 1.5,
+            "output": 7.5,
             "cache_write": 0.0,
-            "cache_read": 0.075
+            "cache_read": 0.15
           },
           "max_output_tokens": 65536,
           "context_window": 1048576,
@@ -1710,7 +1741,7 @@
               ]
             }
           ],
-          "note": "The output limit of every Gemini model in the table. On Gemini 4 it is the\nmost one streaming request returns. Asking for more starts long decode,\nwhich stops with `CONTINUATION` and expects the client to resume.\n\nGemini 4 and 3 take a `thinkingLevel` and cannot turn thinking off, so\n`off` runs at the lowest level. 3.8 Flash rejects `minimal`.\n\nIntroductory through 2026-12-31, see `PRICE_CHANGES`."
+          "note": "The output limit of every Gemini model in the table. On Gemini 4 it is the\nmost one streaming request returns. Asking for more starts long decode,\nwhich stops with `CONTINUATION` and expects the client to resume.\n\nGemini 4 and 3 take a `thinkingLevel` and cannot turn thinking off, so\n`off` runs at the lowest level. 3.8 Flash rejects `minimal`.\n\nThe table holds the standard rate from 2027-01-01. The introductory rate\nruns until then as a price period."
         },
         {
           "prefixes": [
@@ -1721,10 +1752,10 @@
           "vision": true,
           "family": "gemini",
           "pricing": {
-            "input": 0.75,
-            "output": 3.75,
+            "input": 1.5,
+            "output": 7.5,
             "cache_write": 0.0,
-            "cache_read": 0.075
+            "cache_read": 0.15
           },
           "max_output_tokens": 65536,
           "context_window": 1048576,
@@ -1739,7 +1770,7 @@
               ]
             }
           ],
-          "note": "The output limit of every Gemini model in the table. On Gemini 4 it is the\nmost one streaming request returns. Asking for more starts long decode,\nwhich stops with `CONTINUATION` and expects the client to resume.\n\nIntroductory through 2026-12-31, see `PRICE_CHANGES`."
+          "note": "The output limit of every Gemini model in the table. On Gemini 4 it is the\nmost one streaming request returns. Asking for more starts long decode,\nwhich stops with `CONTINUATION` and expects the client to resume.\n\nThe table holds the standard rate from 2027-01-01. The introductory rate\nruns until then as a price period."
         },
         {
           "prefixes": [
@@ -1804,29 +1835,29 @@
         {
           "prefix": "gemini-3.8-flash",
           "during": {
-            "from": "2027-01-01"
+            "until": "2027-01-01"
           },
           "pricing": {
-            "input": 1.5,
-            "output": 7.5,
+            "input": 0.75,
+            "output": 3.75,
             "cache_write": 0.0,
-            "cache_read": 0.15
+            "cache_read": 0.075
           },
-          "note": "Introductory rates Google ends on a set day, from\n<https://ai.google.dev/gemini-api/docs/pricing>.",
+          "note": "Introductory rate through 2026-12-31. Google's standard rate applies from\n2027-01-01 (<https://ai.google.dev/gemini-api/docs/pricing>).",
           "source": "https://ai.google.dev/gemini-api/docs/pricing"
         },
         {
           "prefix": "gemini-3.6-flash",
           "during": {
-            "from": "2027-01-01"
+            "until": "2027-01-01"
           },
           "pricing": {
-            "input": 1.5,
-            "output": 7.5,
+            "input": 0.75,
+            "output": 3.75,
             "cache_write": 0.0,
-            "cache_read": 0.15
+            "cache_read": 0.075
           },
-          "note": "Introductory rates Google ends on a set day, from\n<https://ai.google.dev/gemini-api/docs/pricing>.",
+          "note": "Introductory rate through 2026-12-31. Google's standard rate applies from\n2027-01-01 (<https://ai.google.dev/gemini-api/docs/pricing>).",
           "source": "https://ai.google.dev/gemini-api/docs/pricing"
         },
         {

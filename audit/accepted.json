@@ -527,24 +527,10 @@
     },
     {
       "provider": "mistral",
-      "model": "mistral-5-flash",
-      "field": "max_output",
-      "catalog": "262144",
-      "reason": "Mistral's model page gives a 256K maximum output, 256000 in its data (https://docs.mistral.ai/models/mistral-5-flash); models.dev rounds to a power of two."
-    },
-    {
-      "provider": "mistral",
       "model": "mistral-5-nano",
       "field": "context",
       "catalog": "1048576",
       "reason": "Mistral's model page gives a 1M-token context window, 1000000 in its data (https://docs.mistral.ai/models/mistral-5-nano); models.dev rounds to a power of two."
-    },
-    {
-      "provider": "mistral",
-      "model": "mistral-5-nano",
-      "field": "max_output",
-      "catalog": "262144",
-      "reason": "Mistral's model page gives a 256K maximum output, 256000 in its data (https://docs.mistral.ai/models/mistral-5-nano); models.dev rounds to a power of two."
     }
   ],
   "caps": [

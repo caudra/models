@@ -1,8 +1,8 @@
 {
   "$schema": "schema.json",
   "format": 1,
-  "updated_at": "2026-12-22T12:16:54.617176721Z",
-  "content_sha256": "d43b2d703a47bbe241e4255eea7e31f5f19de399ff8567af3d88c2273fae8819",
+  "updated_at": "2026-12-22T12:16:58.468050781Z",
+  "content_sha256": "3ac08ad1a4daa57e96588e74bbd4fb55168e86e4df983a0aa26e4e80f9c0627c",
   "providers": [
     {
       "slug": "anthropic",
@@ -5078,11 +5078,26 @@
         "jev-preview"
       ],
       "pricing": {
-        "input": 0.021,
+        "input": 0.042,
         "output": 0.0,
         "cache_write": 0.0,
         "cache_read": 0.0
       },
+      "price_periods": [
+        {
+          "during": {
+            "until": "2027-01-01"
+          },
+          "pricing": {
+            "input": 0.021,
+            "output": 0.0,
+            "cache_write": 0.0,
+            "cache_read": 0.0
+          },
+          "note": "Introductory rate for jev-1.16.0. TypeSafe's standard rate of $0.042 per million input tokens applies from 2027-01-01 00:00 UTC.",
+          "source": "https://docs.typesafe.ai/models"
+        }
+      ],
       "source": "https://docs.typesafe.ai/models"
     },
     {
@@ -5409,6 +5424,204 @@
       "max_references": 8,
       "seed": true,
       "source": "https://fal.ai/models/fal-ai/flux-2-pro"
+    }
+  ],
+  "embedding_models": [
+    {
+      "backend": "openai",
+      "prefixes": [
+        "text-embedding-3-small"
+      ],
+      "display_name": "text-embedding-3-small",
+      "pricing": {
+        "input": 0.02
+      },
+      "source": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+      "backend": "openai",
+      "prefixes": [
+        "text-embedding-3-large"
+      ],
+      "display_name": "text-embedding-3-large",
+      "pricing": {
+        "input": 0.13
+      },
+      "source": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+      "backend": "openai",
+      "prefixes": [
+        "text-embedding-ada-002"
+      ],
+      "display_name": "text-embedding-ada-002",
+      "pricing": {
+        "input": 0.1
+      },
+      "note": "OpenAI calls it an older embedding model.",
+      "source": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+      "backend": "gemini",
+      "prefixes": [
+        "gemini-embedding-2"
+      ],
+      "display_name": "Gemini Embedding 2",
+      "pricing": {
+        "input": 0.2,
+        "batch_input": 0.1
+      },
+      "max_input_tokens": 8192,
+      "note": "These are text rates. Image input costs $0.45, audio $6.50 and video $12.00 per 1M tokens ($0.225, $3.25 and $6.00 through batch). Output width is 128 to 3072.",
+      "source": "https://ai.google.dev/gemini-api/docs/models/gemini-embedding-2"
+    },
+    {
+      "backend": "gemini",
+      "prefixes": [
+        "gemini-embedding-001"
+      ],
+      "display_name": "Gemini Embedding",
+      "pricing": {
+        "input": 0.15,
+        "batch_input": 0.075
+      },
+      "max_input_tokens": 2048,
+      "note": "Google shuts it down on 2028-05-14 in favor of gemini-embedding-2 (<https://ai.google.dev/gemini-api/docs/deprecations>). Output width is 128 to 3072.",
+      "source": "https://ai.google.dev/gemini-api/docs/models/gemini-embedding-001"
+    },
+    {
+      "backend": "mistral",
+      "prefixes": [
+        "mistral-embed"
+      ],
+      "display_name": "Mistral Embed",
+      "pricing": {
+        "input": 0.1
+      },
+      "max_input_tokens": 8192,
+      "note": "Covers the dated ids mistral-embed-23-12 and mistral-embed-2312. Mistral's pricing FAQ says batch costs 50% less, without a per-model rate.",
+      "source": "https://docs.mistral.ai/models/mistral-embed-23-12"
+    },
+    {
+      "backend": "mistral",
+      "prefixes": [
+        "codestral-embed"
+      ],
+      "display_name": "Codestral Embed",
+      "pricing": {
+        "input": 0.15
+      },
+      "max_input_tokens": 8192,
+      "note": "Covers the dated ids codestral-embed-25-05 and codestral-embed-2505. Mistral's pricing FAQ says batch costs 50% less, without a per-model rate.",
+      "source": "https://docs.mistral.ai/models/codestral-embed-25-05"
+    },
+    {
+      "backend": "voyage",
+      "prefixes": [
+        "voyage-4"
+      ],
+      "display_name": "voyage-4",
+      "pricing": {
+        "input": 0.06
+      },
+      "note": "Voyage gives each account 200 million free tokens for this model. Its Batch API costs 33% less, and Voyage gives no batch rate per model.",
+      "source": "https://docs.voyageai.com/docs/pricing"
+    },
+    {
+      "backend": "voyage",
+      "prefixes": [
+        "voyage-4-large"
+      ],
+      "display_name": "voyage-4-large",
+      "pricing": {
+        "input": 0.12
+      },
+      "note": "Voyage gives each account 200 million free tokens for this model. Its Batch API costs 33% less, and Voyage gives no batch rate per model.",
+      "source": "https://docs.voyageai.com/docs/pricing"
+    },
+    {
+      "backend": "voyage",
+      "prefixes": [
+        "voyage-4-lite"
+      ],
+      "display_name": "voyage-4-lite",
+      "pricing": {
+        "input": 0.02
+      },
+      "note": "Voyage gives each account 200 million free tokens for this model. Its Batch API costs 33% less, and Voyage gives no batch rate per model.",
+      "source": "https://docs.voyageai.com/docs/pricing"
+    },
+    {
+      "backend": "voyage",
+      "prefixes": [
+        "voyage-context-4"
+      ],
+      "display_name": "voyage-context-4",
+      "pricing": {
+        "input": 0.12
+      },
+      "note": "Voyage gives each account 200 million free tokens for this model. Its Batch API costs 33% less, and Voyage gives no batch rate per model.",
+      "source": "https://docs.voyageai.com/docs/pricing"
+    },
+    {
+      "backend": "voyage",
+      "prefixes": [
+        "voyage-code-4"
+      ],
+      "display_name": "voyage-code-4",
+      "pricing": {
+        "input": 0.12
+      },
+      "note": "Voyage gives each account 200 million free tokens for this model. Its Batch API costs 33% less, and Voyage gives no batch rate per model.",
+      "source": "https://docs.voyageai.com/docs/pricing"
+    },
+    {
+      "backend": "voyage",
+      "prefixes": [
+        "voyage-finance-2"
+      ],
+      "display_name": "voyage-finance-2",
+      "pricing": {
+        "input": 0.12
+      },
+      "note": "Voyage gives each account 50 million free tokens for this model. Its Batch API costs 33% less, and Voyage gives no batch rate per model.",
+      "source": "https://docs.voyageai.com/docs/pricing"
+    },
+    {
+      "backend": "voyage",
+      "prefixes": [
+        "voyage-law-2"
+      ],
+      "display_name": "voyage-law-2",
+      "pricing": {
+        "input": 0.12
+      },
+      "note": "Voyage gives each account 50 million free tokens for this model. Its Batch API costs 33% less, and Voyage gives no batch rate per model.",
+      "source": "https://docs.voyageai.com/docs/pricing"
+    },
+    {
+      "backend": "voyage",
+      "prefixes": [
+        "voyage-multimodal-3"
+      ],
+      "display_name": "voyage-multimodal-3",
+      "pricing": {
+        "input": 0.12
+      },
+      "note": "This is the text rate. Images cost $0.60 per billion pixels. Voyage gives each account 200 million free text tokens and 150 billion free pixels. Covers voyage-multimodal-3.5.",
+      "source": "https://docs.voyageai.com/docs/pricing"
+    },
+    {
+      "backend": "jina",
+      "prefixes": [
+        "jina-embeddings-v5"
+      ],
+      "display_name": "Jina Embeddings v5",
+      "pricing": {
+        "input": 0.05
+      },
+      "note": "Jina sells prepaid tokens shared by all its API products: 1 billion tokens for $50 ($0.050 per 1M) or 11 billion for $500 ($0.045 per 1M). This uses the smaller pack. New API keys come with 10 million free tokens. Customers on auto-recharge from before 2025-05-06 keep their old rate.",
+      "source": "https://jina.ai/pricing"
     }
   ],
   "catalog": {

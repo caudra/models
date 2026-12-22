@@ -56,12 +56,27 @@
         "jev-preview"
       ],
       "pricing": {
-        "input": 0.021,
+        "input": 0.042,
         "output": 0.0,
         "cache_write": 0.0,
         "cache_read": 0.0
       },
-      "source": "https://docs.typesafe.ai/models"
+      "source": "https://docs.typesafe.ai/models",
+      "price_periods": [
+        {
+          "during": {
+            "until": "2027-01-01"
+          },
+          "pricing": {
+            "input": 0.021,
+            "output": 0.0,
+            "cache_write": 0.0,
+            "cache_read": 0.0
+          },
+          "note": "Introductory rate for jev-1.16.0. TypeSafe's standard rate of $0.042 per million input tokens applies from 2027-01-01 00:00 UTC.",
+          "source": "https://docs.typesafe.ai/models"
+        }
+      ]
     },
     {
       "protocol": "typesafe",

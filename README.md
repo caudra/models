@@ -66,8 +66,9 @@ The tool never accesses the network.
 
 The report compares prices, reachable long-prompt tiers, input budgets or total context windows,
 output limits, deprecations, and scheduled retirements. It also finds missing and unlisted models,
-including versions that an older prefix would otherwise swallow. Decision models appear with
-their source pages for manual review because models.dev does not list them.
+including versions that an older prefix would otherwise swallow. Decision and image models
+appear with their source pages for manual review because models.dev does not list them.
+The audit compares embedding models with models.dev where it lists them and restates the rest.
 
 Confirm findings on the provider's own page before editing data. `audit/accepted.json` keeps
 deliberate differences in `accepted` and working-window or fallback limits in `caps`. Each row
@@ -207,6 +208,7 @@ To rotate the key:
 | `providers/<slug>.json` | One provider. `models_from` copies another provider's models, generations, price periods, and availability |
 | `decision-models.json` | The models behind decision endpoints |
 | `image-models.json` | The models behind `image_generate`, with their prices and capabilities, per image backend |
+| `embedding-models.json` | Embedding model prices per embedding backend |
 | `import/models-dev.json` | The reviewed models.dev import |
 | `audit/accepted.json` | Accepted catalog differences, routing changes, and deliberate caps, each with a reason |
 | `.caudra/permissions.toml` | Shell rules that allow a plain `git push origin main` and deny other pushes to `main`, deleting `main`, force pushes, and merges |

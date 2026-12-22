@@ -113,6 +113,38 @@
     },
     {
       "prefixes": [
+        "claude-sonnet-5-6"
+      ],
+      "small": false,
+      "default": false,
+      "vision": true,
+      "family": "claude",
+      "pricing": {
+        "input": 2.0,
+        "output": 10.0,
+        "cache_write": 2.5,
+        "cache_read": 0.1
+      },
+      "max_output_tokens": 128000,
+      "context_window": 372000,
+      "window_excludes_output": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
+      "source": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "note": "Sonnet 5.6 lists at the Sonnet 5.5 price: $2/$10, cache writes $2.50\nand cache reads $0.10. It takes a 1M window, 128k output and five effort\nlevels, with medium as the API default (Sonnet 5.5 defaults to high).\n\nThinking is always on. The API rejects `between_tools`, which Sonnet 5.5\ntakes as off, so the entry declares no toggle and Caudra sends the lowest\neffort for off.\n\nThinking blocks are bound to the account and to the turns before them, and\nediting an earlier turn returns a 400 by default. Caudra already sends\n`prefix_mismatch_behavior: drop_block` with the binding beta header for\nadaptive thinking, which the migration guide accepts as a stopgap that can\nraise output tokens. This entry does not change the transport.\n\nLong-context models accept 1M tokens natively, with no beta header. This is\nthe working window we run them at, capped well below that ceiling to bound\ncost and latency, and aligned with `WIDE_PLAN_CONTEXT_WINDOW`. Unlike the\n200k entries, it is an *input* budget: `max_output_tokens` is granted on top\nof it rather than carved out of it."
+    },
+    {
+      "prefixes": [
         "claude-sonnet-5-5"
       ],
       "small": false,
@@ -308,10 +340,42 @@
     },
     {
       "prefixes": [
-        "claude-opus-5-5"
+        "claude-opus-5-6"
       ],
       "small": false,
       "default": true,
+      "vision": true,
+      "family": "claude",
+      "pricing": {
+        "input": 4.0,
+        "output": 20.0,
+        "cache_write": 5.0,
+        "cache_read": 0.2
+      },
+      "max_output_tokens": 128000,
+      "context_window": 372000,
+      "window_excludes_output": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
+      "source": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "note": "Opus 5.6 lists at the Opus 5.5 price: $4/$20, cache writes $5 and cache\nreads $0.20. It takes a 1M window, 128k output, always-on thinking and\nfive effort levels, with medium as the API default. The models overview\nnames it the model to start with, so it takes the default from Opus 5.5.\n\nFast mode ($8/$40) runs only on Claude Models on Google Cloud for now and\nis listed as coming soon to the Claude API, where a fast request fails. The\nentry carries no fast pricing until the Claude API serves it.\n\nThinking blocks are bound to the account and to the turns before them, and\nediting an earlier turn returns a 400 by default. Caudra already sends\n`prefix_mismatch_behavior: drop_block` with the binding beta header for\nadaptive thinking, which the migration guide accepts as a stopgap that can\nraise output tokens. This entry does not change the transport.\n\nLong-context models accept 1M tokens natively, with no beta header. This is\nthe working window we run them at, capped well below that ceiling to bound\ncost and latency, and aligned with `WIDE_PLAN_CONTEXT_WINDOW`. Unlike the\n200k entries, it is an *input* budget: `max_output_tokens` is granted on top\nof it rather than carved out of it."
+    },
+    {
+      "prefixes": [
+        "claude-opus-5-5"
+      ],
+      "small": false,
+      "default": false,
       "vision": true,
       "family": "claude",
       "pricing": {

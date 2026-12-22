@@ -5,8 +5,9 @@ version = 2
 # plain `git push origin main` and stop other forms of pushing main, force
 # pushing and merging before they reach GitHub. Deleting a branch with
 # `git push origin --delete <branch>` asks first. Deleting main is denied.
+# Locally, `git branch -d` may delete merged branches; `git branch -D` is denied.
 [shell]
-allow = ["git push origin main"]
+allow = ["git push origin main", "git branch -d *", "git branch --delete *"]
 ask = ["git push *"]
 deny = [
     "git push",
@@ -36,8 +37,6 @@ deny = [
     "git push origin --delete refs/heads/main *",
     "git push origin -d *",
     "git branch -D *",
-    "git branch -d *",
-    "git branch --delete *",
     "gh pr merge *",
     "gh api *",
 ]

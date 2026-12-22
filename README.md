@@ -93,9 +93,10 @@ routing for protected rows, so only a person accepts their changes.
 `.caudra/hooks/model-watch.ts` is a Caudra hook. Once a day at 07:00 UTC it sets the session's
 goal to a survey that follows the `model-updates` skill: it imports and audits models.dev, reads the
 skill's sources, commits confirmed changes on `main` one provider at a time, and writes
-`reports/<UTC date>.md`. The goal tells the session not to push, but `.caudra/permissions.toml`
-allows `git push origin main`, so only that instruction stops it. Review the commits, then push
-`main` yourself.
+`reports/<UTC date>.md`. Once `make build` leaves no diff and `make check` passes, the session
+pushes `main` with `git push origin main` and checks that the `publish` run succeeds.
+`.caudra/permissions.toml` denies force pushes and every other way of pushing `main`. Review the
+report's findings for a person after each run.
 
 A hook belongs to one session and fires only while that session is open. Arm it from a Caudra
 session in this checkout, in Auto or autopilot so the survey's commands run without prompts:
@@ -211,7 +212,7 @@ To rotate the key:
 | `embedding-models.json` | Embedding model prices per embedding backend |
 | `import/models-dev.json` | The reviewed models.dev import |
 | `audit/accepted.json` | Accepted catalog differences, routing changes, and deliberate caps, each with a reason |
-| `.caudra/permissions.toml` | Shell rules that allow a plain `git push origin main` and deny other pushes to `main`, deleting `main`, force pushes, and merges |
+| `.caudra/permissions.toml` | Shell rules that allow a plain `git push origin main` and `git branch -d`, and deny `git branch -D`, other pushes to `main`, deleting `main`, force pushes, and merges |
 | `.caudra/skills/model-updates/SKILL.md` | Provider sources, survey instructions, and apply rules |
 | `.caudra/hooks/model-watch.ts` | The hook that starts the daily survey |
 | `reports/` | Ignored audit and survey reports |

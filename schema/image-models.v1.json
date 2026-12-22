@@ -42,6 +42,13 @@
         "pricing": {
           "$ref": "#/$defs/ImagePricing"
         },
+        "price_periods": {
+          "description": "A price for a span of days. At most one per entry.",
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ImagePricingPeriod"
+          }
+        },
         "max_references": {
           "description": "How many reference images one call may carry. 0 means text only.",
           "type": "integer",
@@ -179,6 +186,56 @@
           ]
         }
       ]
+    },
+    "ImagePricingPeriod": {
+      "description": "A price an entry has for a span of UTC days. Outside `during`, the entry's\nown `pricing` applies.",
+      "type": "object",
+      "properties": {
+        "during": {
+          "description": "The days this price applies. Needs a `from` or an `until` date.",
+          "$ref": "#/$defs/Period"
+        },
+        "pricing": {
+          "$ref": "#/$defs/ImagePricing"
+        },
+        "note": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "source": {
+          "description": "The page that announces the price.",
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "during",
+        "pricing"
+      ]
+    },
+    "Period": {
+      "description": "A span of UTC days.",
+      "type": "object",
+      "properties": {
+        "from": {
+          "description": "The first day in the span. Without it, the span has no start.",
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "until": {
+          "description": "The first day after the span. Without it, the span has no end.",
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
     }
   }
 }
